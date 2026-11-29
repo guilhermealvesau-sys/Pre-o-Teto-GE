@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-28T10:10:59+00:00",
+ "gerado_em": "2026-11-29T09:25:44+00:00",
  "fonte": "B3 – COTAHIST (arquivo diário)",
  "ref": "2026-11-27",
  "cotacoes": {
@@ -189,7 +189,7 @@
  "macro": {
   "selic": {
    "valor": 13.75,
-   "data": "2026-11-28",
+   "data": "2026-11-29",
    "descricao": "Meta Selic definida pelo Copom (% a.a.)",
    "serie": 432,
    "vigente_desde": "2026-09-17"
