@@ -1,21 +1,10 @@
 {
- "verificado_em": "2026-11-23T12:45:43+00:00",
- "referencias_de": "2026-11-23T12:44:26+00:00",
- "coleta_de": "2026-11-22T09:19:45+00:00",
- "pregao": "2026-11-19",
+ "verificado_em": "2026-11-30T12:45:37+00:00",
+ "referencias_de": "2026-11-30T12:44:23+00:00",
+ "coleta_de": "2026-11-29T09:25:43+00:00",
+ "pregao": "2026-11-27",
  "comparacoes": 221,
- "divergencias_novas": [
-  {
-   "papel": "ENGI3",
-   "campo": "preco",
-   "nosso": 12.91,
-   "referencia": 12.3,
-   "fonte": "Yahoo",
-   "diferenca_pct": 4.96,
-   "obs": "",
-   "conhecida": null
-  }
- ],
+ "divergencias_novas": [],
  "conhecidas": [
   {
    "papel": "TIMS3",
