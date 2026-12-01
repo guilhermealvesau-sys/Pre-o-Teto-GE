@@ -1,4 +1,4 @@
-# Coleta de 2026-11-29T09:25:43+00:00
+# Coleta de 2026-12-01T11:32:22+00:00
 
 ## Empresas na CVM
 
@@ -44,7 +44,7 @@
 | BBDC3 | 11,175.56 | 25,664.4 | 2026-09 | 16.86 | 0.591 | 0.0657 | 0.946 | 1.00 | 8.49 | ações atualizadas pelo cadastro da B3: aumento de capital (subscrição de 2026-09-04) ainda fora do formulário da CVM de 2026-09-30 |
 | BBDC4 | 11,175.56 | 25,664.4 | 2026-09 | 16.86 | 0.591 | 0.0636 | 1.040 | 1.00 | 9.99 | ações atualizadas pelo cadastro da B3: aumento de capital (subscrição de 2026-09-04) ainda fora do formulário da CVM de 2026-09-30 |
 | BBAS3 | 5,709.02 | 12,665.1 | 2026-09 | 31.75 | 0.388 | 0.0795 | 1.673 | 0.85 | 4.50 |  |
-| BPAC11 | 11,587.65 | 18,199.4 | 2026-06 | 20.60 | 0.301 | 0.0244 | 0.731 | 1.00 | 11.24 |  |
+| BPAC11 | 11,587.65 | 18,953.6 | 2026-09 | 21.14 | 0.301 | 0.0244 | 0.731 | 1.00 | 11.24 |  |
 | CXSE3 | 3,000.00 | 4,561.7 | 2026-09 | 4.67 | 0.861 | 0.0722 | 0.708 | 0.00 | 10.41 | composição do capital informada em milhares (corrigida) |
 | CMIG4 | 2,860.68 | 5,515.3 | 2026-09 | 10.74 | 0.534 | 0.1097 | 1.088 | 0.60 | 6.04 | composição do capital informada em milhares (corrigida) |
 | CMIG3 | 2,860.68 | 5,515.3 | 2026-09 | 10.74 | 0.534 | 0.0832 | 1.088 | 0.60 | 6.98 | composição do capital informada em milhares (corrigida) |

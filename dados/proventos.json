@@ -21068,6 +21068,24 @@
    "pagamento": "2026-09-30",
    "ano_ref": 2026,
    "referente": "Anual/2025"
+  },
+  {
+   "classe": "ON",
+   "tipo": "JCP",
+   "valor": 0.16834337873,
+   "data_com": "2026-11-30",
+   "pagamento": "2026-12-23",
+   "ano_ref": 2026,
+   "referente": "1º Semestre/2026"
+  },
+  {
+   "classe": "ON",
+   "tipo": "JCP",
+   "valor": 0.12491078702,
+   "data_com": "2026-11-30",
+   "pagamento": "9999-12-31",
+   "ano_ref": 2026,
+   "referente": "1º Semestre/2026"
   }
  ],
  "CSMG": [
@@ -26270,7 +26288,7 @@
   {
    "classe": "ON",
    "tipo": "DIVIDENDO",
-   "valor": 0.006,
+   "valor": 0.0024,
    "data_com": "1997-03-03",
    "pagamento": null,
    "ano_ref": 1997,
@@ -26279,7 +26297,7 @@
   {
    "classe": "ON",
    "tipo": "DIVIDENDO",
-   "valor": 0.0024,
+   "valor": 0.006,
    "data_com": "1997-03-03",
    "pagamento": null,
    "ano_ref": 1997,
@@ -30574,18 +30592,18 @@
    "tipo": "JCP",
    "valor": 0.0235295,
    "data_com": "2025-11-28",
-   "pagamento": "2026-01-02",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "4º Trimestre/2025"
+   "referente": ""
   },
   {
    "classe": "PN",
    "tipo": "JCP",
    "valor": 0.0235295,
    "data_com": "2025-11-28",
-   "pagamento": "2026-01-02",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "4º Trimestre/2025"
+   "referente": ""
   },
   {
    "classe": "ON",
@@ -30712,6 +30730,24 @@
    "pagamento": "2026-10-01",
    "ano_ref": 2026,
    "referente": "3º Trimestre/2026"
+  },
+  {
+   "classe": "ON",
+   "tipo": "JCP",
+   "valor": 0.0242425,
+   "data_com": "2026-11-30",
+   "pagamento": "2027-01-04",
+   "ano_ref": 2026,
+   "referente": "4º Trimestre/2026"
+  },
+  {
+   "classe": "PN",
+   "tipo": "JCP",
+   "valor": 0.0242425,
+   "data_com": "2026-11-30",
+   "pagamento": "2027-01-04",
+   "ano_ref": 2026,
+   "referente": "4º Trimestre/2026"
   }
  ],
  "ITUB": [
@@ -31240,15 +31276,6 @@
   {
    "classe": "PN",
    "tipo": "JCP",
-   "valor": 11.94,
-   "data_com": "1997-12-22",
-   "pagamento": null,
-   "ano_ref": 1997,
-   "referente": ""
-  },
-  {
-   "classe": "PN",
-   "tipo": "JCP",
    "valor": 6.0,
    "data_com": "1997-12-22",
    "pagamento": null,
@@ -31256,6 +31283,15 @@
    "referente": ""
   },
   {
+   "classe": "PN",
+   "tipo": "JCP",
+   "valor": 11.94,
+   "data_com": "1997-12-22",
+   "pagamento": null,
+   "ano_ref": 1997,
+   "referente": ""
+  },
+  {
    "classe": "ON",
    "tipo": "JCP",
    "valor": 0.65,
@@ -39072,18 +39108,18 @@
    "tipo": "JCP",
    "valor": 0.01765,
    "data_com": "2025-11-28",
-   "pagamento": "2026-01-02",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "Mensal/2025"
+   "referente": ""
   },
   {
    "classe": "PN",
    "tipo": "JCP",
    "valor": 0.01765,
    "data_com": "2025-11-28",
-   "pagamento": "2026-01-02",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "Mensal/2025"
+   "referente": ""
   },
   {
    "classe": "ON",
@@ -39352,6 +39388,24 @@
    "valor": 0.018182,
    "data_com": "2026-10-30",
    "pagamento": "2026-12-01",
+   "ano_ref": 2026,
+   "referente": "Mensal/2026"
+  },
+  {
+   "classe": "ON",
+   "tipo": "JCP",
+   "valor": 0.018182,
+   "data_com": "2026-11-30",
+   "pagamento": "2027-01-04",
+   "ano_ref": 2026,
+   "referente": "Mensal/2026"
+  },
+  {
+   "classe": "PN",
+   "tipo": "JCP",
+   "valor": 0.018182,
+   "data_com": "2026-11-30",
+   "pagamento": "2027-01-04",
    "ano_ref": 2026,
    "referente": "Mensal/2026"
   }
@@ -40856,6 +40910,24 @@
   {
    "classe": "ON",
    "tipo": "DIVIDENDO",
+   "valor": 0.47,
+   "data_com": "1997-03-21",
+   "pagamento": null,
+   "ano_ref": 1997,
+   "referente": ""
+  },
+  {
+   "classe": "ON",
+   "tipo": "DIVIDENDO",
+   "valor": 0.47,
+   "data_com": "1997-03-21",
+   "pagamento": null,
+   "ano_ref": 1997,
+   "referente": ""
+  },
+  {
+   "classe": "ON",
+   "tipo": "DIVIDENDO",
    "valor": 0.4996,
    "data_com": "1997-03-21",
    "pagamento": null,
@@ -40863,18 +40935,18 @@
    "referente": ""
   },
   {
-   "classe": "ON",
+   "classe": "PN",
    "tipo": "DIVIDENDO",
-   "valor": 0.47,
+   "valor": 2.0,
    "data_com": "1997-03-21",
    "pagamento": null,
    "ano_ref": 1997,
    "referente": ""
   },
   {
-   "classe": "ON",
+   "classe": "PN",
    "tipo": "DIVIDENDO",
-   "valor": 0.47,
+   "valor": 2.0,
    "data_com": "1997-03-21",
    "pagamento": null,
    "ano_ref": 1997,
@@ -40884,24 +40956,6 @@
    "classe": "PN",
    "tipo": "DIVIDENDO",
    "valor": 2.1263,
-   "data_com": "1997-03-21",
-   "pagamento": null,
-   "ano_ref": 1997,
-   "referente": ""
-  },
-  {
-   "classe": "PN",
-   "tipo": "DIVIDENDO",
-   "valor": 2.0,
-   "data_com": "1997-03-21",
-   "pagamento": null,
-   "ano_ref": 1997,
-   "referente": ""
-  },
-  {
-   "classe": "PN",
-   "tipo": "DIVIDENDO",
-   "valor": 2.0,
    "data_com": "1997-03-21",
    "pagamento": null,
    "ano_ref": 1997,
