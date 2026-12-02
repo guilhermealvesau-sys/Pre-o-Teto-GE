@@ -3726,9 +3726,9 @@
    "tipo": "JCP",
    "valor": 0.07192713139,
    "data_com": "2025-12-01",
-   "pagamento": "2025-12-11",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "3º Trimestre/2025"
+   "referente": ""
   },
   {
    "classe": "ON",
@@ -11720,18 +11720,18 @@
    "tipo": "JCP",
    "valor": 0.017249826,
    "data_com": "2025-12-01",
-   "pagamento": "2026-01-02",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "Mensal/2025"
+   "referente": ""
   },
   {
    "classe": "PN",
    "tipo": "JCP",
    "valor": 0.018974809,
    "data_com": "2025-12-01",
-   "pagamento": "2026-01-02",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "Mensal/2025"
+   "referente": ""
   },
   {
    "classe": "ON",
@@ -12000,6 +12000,24 @@
    "valor": 0.018974809,
    "data_com": "2026-11-03",
    "pagamento": "2026-12-01",
+   "ano_ref": 2026,
+   "referente": "Mensal/2026"
+  },
+  {
+   "classe": "ON",
+   "tipo": "JCP",
+   "valor": 0.017249826,
+   "data_com": "2026-12-01",
+   "pagamento": "2027-01-04",
+   "ano_ref": 2026,
+   "referente": "Mensal/2026"
+  },
+  {
+   "classe": "PN",
+   "tipo": "JCP",
+   "valor": 0.018974809,
+   "data_com": "2026-12-01",
+   "pagamento": "2027-01-04",
    "ano_ref": 2026,
    "referente": "Mensal/2026"
   }
@@ -53735,7 +53753,7 @@
    "tipo": "JCP",
    "valor": 0.06258593142,
    "data_com": "2026-03-25",
-   "pagamento": "2027-04-30",
+   "pagamento": "2026-12-15",
    "ano_ref": 2026,
    "referente": "1º Trimestre/2026"
   },
