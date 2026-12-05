@@ -24156,6 +24156,15 @@
    "pagamento": "2026-12-30",
    "ano_ref": 2025,
    "referente": "Complementar/2025"
+  },
+  {
+   "classe": "ON",
+   "tipo": "JCP",
+   "valor": 0.23,
+   "data_com": "2026-12-03",
+   "pagamento": "2027-12-29",
+   "ano_ref": 2026,
+   "referente": "Anual/2026"
   }
  ],
  "ISAE": [
