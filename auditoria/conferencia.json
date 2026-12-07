@@ -1,9 +1,9 @@
 {
- "verificado_em": "2026-11-30T12:45:37+00:00",
- "referencias_de": "2026-11-30T12:44:23+00:00",
- "coleta_de": "2026-11-29T09:25:43+00:00",
- "pregao": "2026-11-27",
- "comparacoes": 221,
+ "verificado_em": "2026-12-07T14:36:22+00:00",
+ "referencias_de": "2026-12-07T14:35:02+00:00",
+ "coleta_de": "2026-12-06T09:25:48+00:00",
+ "pregao": "2026-12-04",
+ "comparacoes": 223,
  "divergencias_novas": [],
  "conhecidas": [
   {
@@ -67,16 +67,6 @@
    "conhecida": "Consequência da diferença no número de ações da Vale"
   }
  ],
- "informativo": [
-  {
-   "papel": "BPAC11",
-   "campo": "trimestre",
-   "nosso": "2026-06",
-   "referencia": "2026-09",
-   "fonte": "Fundamentus",
-   "obs": "balanços de trimestres diferentes (não comparados)",
-   "conhecida": "informativo"
-  }
- ],
+ "informativo": [],
  "erros_referencias": []
 }
