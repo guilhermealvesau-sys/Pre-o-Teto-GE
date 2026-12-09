@@ -24153,7 +24153,7 @@
    "tipo": "JCP",
    "valor": 0.1332926295,
    "data_com": "2025-12-29",
-   "pagamento": "2026-12-30",
+   "pagamento": "2026-12-11",
    "ano_ref": 2025,
    "referente": "Complementar/2025"
   },
@@ -44000,6 +44000,24 @@
    "valor": 0.67407131,
    "data_com": "2026-08-21",
    "pagamento": "2026-11-23",
+   "ano_ref": 2026,
+   "referente": "Anual/2026"
+  },
+  {
+   "classe": "ON",
+   "tipo": "DIVIDENDO",
+   "valor": 1.21035949,
+   "data_com": "2026-12-07",
+   "pagamento": "2026-12-23",
+   "ano_ref": 2026,
+   "referente": "Anual/2026"
+  },
+  {
+   "classe": "PN",
+   "tipo": "DIVIDENDO",
+   "valor": 1.21035949,
+   "data_com": "2026-12-07",
+   "pagamento": "2026-12-23",
    "ano_ref": 2026,
    "referente": "Anual/2026"
   }
