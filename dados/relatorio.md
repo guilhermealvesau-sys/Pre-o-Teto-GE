@@ -1,4 +1,4 @@
-# Coleta de 2026-12-09T11:06:10+00:00
+# Coleta de 2026-12-10T11:08:21+00:00
 
 ## Empresas na CVM
 
@@ -37,7 +37,7 @@
 
 | Papel | Ações (mi) | Lucro 12M (R$ mi) | Até | VPA | Payout | DY médio | Div. médio | % JCP | P/L médio | Avisos |
 |---|---|---|---|---|---|---|---|---|---|---|
-| ABCB4 | 266.96 | 1,036.7 | 2026-09 | 28.17 | 0.431 | 0.0745 | 1.442 | 1.00 | 5.38 | ações atualizadas pelo cadastro da B3: aumento de capital (subscrição de 2026-07-31) ainda fora do formulário da CVM de 2026-09-30; proventos da ON estimados pelos da PN (ON não negociada) |
+| ABCB4 | 258.29 | 1,036.7 | 2026-09 | 29.12 | 0.431 | 0.0745 | 1.442 | 1.00 | 5.38 | proventos da ON estimados pelos da PN (ON não negociada) |
 | ALUP11 | 988.88 | 1,030.7 | 2026-09 | 29.33 | 0.411 | 0.0434 | 1.170 | 0.00 | 8.30 |  |
 | BRSR6 | 408.97 | 1,360.9 | 2026-09 | 28.42 | 0.431 | 0.0838 | 1.001 | 0.91 | 5.50 | composição do capital informada em milhares (corrigida); 3 devolução(ões) de capital fora das médias |
 | BBSE3 | 1,941.25 | 9,188.3 | 2026-09 | 6.94 | 0.867 | 0.0865 | 2.692 | 0.00 | 8.34 | 1 devolução(ões) de capital fora das médias |
