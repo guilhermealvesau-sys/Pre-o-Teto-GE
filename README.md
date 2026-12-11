@@ -65,7 +65,8 @@ As páginas recebem os dados como arquivos publicados junto com cada uma (o banc
 
 - página principal: `oficial/dados.json`, `oficial/noticias.json`, `oficial/historico.json` (da coleta), `resumos.json`
   (panoramas) e `base.json` (consenso, regras e parâmetros do usuário; o banco da página continua sendo onde ele edita);
-- dashboard público e página de visualização: `dados.json` (sem o consenso bruto; leva o dividendo-base já calculado).
+- dashboard público: `dados.json` (sem o consenso bruto; leva o dividendo-base já calculado). A página usa o payout médio
+  de 5–6 anos e tem a aba "Entenda o modelo", com a teoria do método e um exemplo calculado com os dados do dia.
 
 Ferramentas:
 
@@ -73,7 +74,6 @@ Ferramentas:
 - `ferramentas/conferir_base.py` — confere por SHA-256 a cópia da base que o botão de publicação grava em `publicacao/base`;
 - `ferramentas/mesclar_resumos.py` — junta panoramas novos ao `resumos.json`, recusando os incompletos;
 - `ferramentas/embrulhar.py` — transforma `paginas/*.html` no `index.html` publicado;
-- `ferramentas/gerar_visualizacao.py` — gera `paginas/ranking-visualizacao.html` a partir do dashboard público.
 
 ## Conferências periódicas
 

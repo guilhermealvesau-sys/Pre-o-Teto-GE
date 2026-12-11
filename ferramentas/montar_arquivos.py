@@ -8,7 +8,7 @@ Uso:
                     (consenso e regras do usuário; a página principal o exporta pelo botão de publicação)
   RESUMOS_JSON      resumos.json publicado na página principal: {"itens": {código: panorama}}
   SAIDA_DIR         recebe oficial/dados.json, oficial/noticias.json e oficial/historico.json (página principal)
-                    e dados.json (dashboard público e página de visualização)
+                    e dados.json (dashboard público)
   OFICIAL_ANTERIOR  oficial/dados.json publicado antes (opcional), para listar só os avisos novos
 
 Imprime um resumo em JSON (pregão, papéis, resumos, avisos novos).

@@ -1,4 +1,4 @@
-<title>Dashboard Preço Teto GE</title>
+<title>Dashboard Publico Preço Teto GE</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -139,6 +139,30 @@ footer.aviso{background:var(--surface);border:1px solid var(--line);border-radiu
 footer.aviso b{color:var(--ink)}
 footer.aviso ul{margin:0;padding-left:18px;display:grid;gap:4px}
 @media (max-width:560px){h1{font-size:21px}.controls{gap:10px 14px}.hb{grid-template-columns:84px 1fr 64px}}
+/* aba Entenda o modelo */
+.teo{display:grid;gap:18px}
+.teo .txt{padding:14px 16px 16px;font-size:14px;line-height:1.6;display:grid;gap:10px}
+.teo .txt>*{max-width:80ch}
+.teo .txt p{margin:0}
+.teo .txt ul{margin:0;padding-left:20px;display:grid;gap:6px}
+.teo .txt h2{margin:0}
+.teo-lead{font-size:15px}
+.teo-passos{list-style:none;margin:0;padding:14px 16px 6px;display:grid;gap:12px;max-width:80ch}
+.teo-passos li{display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:start}
+.teo-passos .n{width:24px;height:24px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-family:var(--font-num);font-size:12.5px;font-weight:600;display:grid;place-items:center}
+.teo-passos b{font-weight:600}
+.teo-passos p{margin:2px 0 0;color:var(--muted);font-size:13px;line-height:1.5}
+.teo-pad{padding:4px 16px 14px;margin:0}
+.teo .disc{font-size:12px;color:var(--muted)}
+.teo-juro{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:6px;overflow:hidden;margin-top:4px}
+.teo-juro div{background:var(--surface);padding:8px 10px;min-width:0}
+.teo-juro span{display:block;font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.teo-juro b{display:block;font-family:var(--font-num);font-size:16px;font-weight:600}
+.teo-juro small{color:var(--muted);font-size:11.5px}
+.teo table{border-collapse:collapse;width:auto;min-width:0}
+.teo th,.teo td{padding:6px 14px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+.teo th:first-child,.teo td:first-child{text-align:left}
+@media (max-width:560px){.teo-juro{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 
@@ -155,11 +179,12 @@ footer.aviso ul{margin:0;padding-left:18px;display:grid;gap:4px}
   <nav class="tabs" role="tablist" aria-label="Seções" id="tabs">
     <button role="tab" id="t-dash" aria-controls="p-dash" aria-selected="true" data-tab="dash">Dashboard</button>
     <button role="tab" id="t-setores" aria-controls="p-setores" aria-selected="false" data-tab="setores" tabindex="-1">Comparação por setor</button>
+    <button role="tab" id="t-teoria" aria-controls="p-teoria" aria-selected="false" data-tab="teoria" tabindex="-1">Entenda o modelo</button>
   </nav>
 
   <section role="tabpanel" id="p-dash" aria-labelledby="t-dash">
   <div class="controls" role="group" aria-label="Opções do painel">
-    <span class="small"><b>Base projetada</b> · <b>payout dos últimos 12 meses</b> <span class="muted">(commodities: payout da política)</span></span>
+    <span class="small"><b>Base projetada</b> · <b>payout médio de 5–6 anos</b> <span class="muted">(commodities: payout da política)</span></span>
     <label class="ctl" for="dymin"><span class="muted">Simular DY mínimo</span> <input type="number" id="dymin" step="0.5" min="1" max="20" inputmode="decimal"> %</label>
     <span class="muted small" id="ctlNote"></span>
   </div>
@@ -192,8 +217,125 @@ footer.aviso ul{margin:0;padding-left:18px;display:grid;gap:4px}
   </section>
   </section>
 
+  <section role="tabpanel" id="p-teoria" aria-labelledby="t-teoria" hidden>
+  <div class="teo">
+    <section class="panel" aria-labelledby="hT0">
+      <div class="txt">
+        <h2 id="hT0">Entenda o modelo</h2>
+        <p class="teo-lead">O painel responde a uma pergunta: <b>até quanto faz sentido pagar por uma ação para que o dividendo esperado renda pelo menos 6% ao ano sobre o valor pago?</b> Esse valor é o <b>preço teto</b>.</p>
+        <ul>
+          <li><b>Preço teto</b>: dividendo esperado por ação ÷ 6%.</li>
+          <li><b>Desconto</b>: quanto a cotação de hoje está abaixo do preço teto.</li>
+          <li><b>DY (dividend yield)</b>: dividendo por ação dividido pelo preço da ação, em % ao ano.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="hT1">
+      <div class="panel-head"><h2 id="hT1">Exemplo com os números de hoje</h2><p>A conta é refeita com os dados desta página</p></div>
+      <div class="inner"><label class="ctl" for="teoEmp"><span class="muted">Empresa</span> <select id="teoEmp"></select></label></div>
+      <div id="teoEx"><div class="empty">Carregando…</div></div>
+    </section>
+
+    <section class="panel" aria-labelledby="hT2">
+      <div class="txt">
+        <h2 id="hT2">De onde vem a ideia</h2>
+        <ul>
+          <li><b>Décio Bazin</b>, investidor e jornalista, publicou em 1992 o livro <i>Faça Fortuna com Ações Antes que Seja Tarde</i>. O critério central: só comprar ações que paguem pelo menos 6% ao ano em dividendos. Daí vem a conta do preço teto, dividendo ÷ 0,06.</li>
+          <li><b>Luiz Barsi Filho</b>, conhecido como o maior investidor pessoa física da bolsa brasileira, popularizou a preferência por setores "perenes", resumidos na sigla <b>BESST</b>: Bancos, Energia, Saneamento, Seguros e Telecomunicações.</li>
+          <li><b>Benjamin Graham</b>, autor de <i>O Investidor Inteligente</i> (1949), chamou de <b>margem de segurança</b> a distância entre o valor estimado de uma ação e o preço pago por ela.</li>
+        </ul>
+        <p><b>O que este painel muda:</b> Bazin olhava os dividendos que a empresa já tinha pago. Aqui o dividendo é <b>projetado</b>: o lucro que os analistas esperam para o ano, multiplicado pela fatia do lucro que a empresa costuma distribuir (o payout).</p>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="hT3">
+      <div class="txt">
+        <h2 id="hT3">Por que os setores BESST</h2>
+        <p>O que esses setores têm em comum:</p>
+        <ul>
+          <li><b>Demanda estável</b>: luz, água, telefone, seguros e serviços bancários continuam sendo usados mesmo em crises.</li>
+          <li><b>Receita previsível</b>: boa parte vem de contratos longos ou de tarifas reguladas, como as concessões de energia e saneamento.</li>
+          <li><b>Negócios maduros</b>: precisam reinvestir menos que empresas em crescimento acelerado, então costuma sobrar mais lucro para distribuir.</li>
+        </ul>
+        <p>O outro lado:</p>
+        <ul>
+          <li>Demanda estável não garante dividendo estável: revisões de tarifa, renovação de concessões e mudanças de regra mexem no lucro.</li>
+          <li>Empresas controladas pelo governo podem mudar a política de dividendos por decisão do controlador.</li>
+          <li>Bancos dependem do ciclo de crédito: quando a inadimplência sobe, o lucro cai.</li>
+          <li>Como pagam uma renda constante, essas ações costumam cair quando os juros sobem, de forma parecida com os títulos de prazo longo.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="hT4">
+      <div class="txt">
+        <h2 id="hT4">Por que o modelo prefere preços abaixo do teto</h2>
+        <ul>
+          <li><b>O preço pago define o rendimento.</b> Uma ação que paga R$ 2,00 por ano rende 8% para quem pagou R$ 25,00 e 5% para quem pagou R$ 40,00. O dividendo é o mesmo; o que muda é o preço de entrada.</li>
+          <li><b>Projeções erram.</b> Comprar abaixo do teto deixa uma folga, a margem de segurança, caso o lucro ou o payout venham menores que o esperado.</li>
+          <li><b>O cuidado: preço baixo pode ser sinal de problema.</b> Às vezes a ação parece barata porque o mercado espera dividendos menores; é a chamada armadilha de valor. Por isso o painel mostra alertas, como DY projetado muito acima do histórico, P/L fora da média e mudança anunciada na política de dividendos.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="hT5">
+      <div class="txt">
+        <h2 id="hT5">Por que 6%</h2>
+        <p>Bazin escolheu 6% comparando com o que a renda fixa pagava na época. Hoje, a comparação mais justa é com o <b>juro real</b>, o quanto um investimento rende acima da inflação, e não com a Selic.</p>
+        <ul>
+          <li>O dividendo de uma empresa tende a acompanhar a inflação e o crescimento do lucro. A Selic é uma taxa nominal: já inclui a inflação.</li>
+          <li>Se o dividendo crescer junto com a inflação, os 6% funcionam como um ganho real, e o crescimento do lucro acima da inflação vem por cima.</li>
+          <li>No Tesouro Direto, o título que paga juro real é o Tesouro IPCA+. Como a ação tem mais risco que um título público, faz sentido esperar dela um rendimento real parecido com o desses títulos, somado ao crescimento do dividendo.</li>
+          <li>Os 6% são uma âncora de longo prazo: não mudam a cada reunião do Copom, mas podem ser ajustados no campo "Simular DY mínimo".</li>
+        </ul>
+        <div id="teoJuro"></div>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="hT6">
+      <div class="txt">
+        <h2 id="hT6">O que acontece no longo prazo</h2>
+        <p><b>Reinvestir os dividendos faz o dinheiro render em cima do próprio rendimento</b> (juros compostos). R$ 10.000 rendendo 6% ao ano, com tudo reinvestido:</p>
+        <table>
+          <thead><tr><th>Prazo</th><th>Valor acumulado</th></tr></thead>
+          <tbody>
+            <tr><td>10 anos</td><td class="num">R$ 17.908</td></tr>
+            <tr><td>20 anos</td><td class="num">R$ 32.071</td></tr>
+            <tr><td>30 anos</td><td class="num">R$ 57.435</td></tr>
+          </tbody>
+        </table>
+        <p class="disc">Conta simplificada: não considera variação do preço da ação, crescimento do dividendo nem impostos.</p>
+        <p><b>Se o dividendo crescer, o rendimento sobre o preço pago cresce junto.</b> Quem pagou R$ 25,00 numa ação que paga R$ 2,00 recebe 8% ao ano; se anos depois o dividendo chegar a R$ 3,00, passa a receber 12% sobre o que pagou. Esse indicador se chama <i>yield on cost</i>.</p>
+        <p><b>Impostos (regras de 2026)</b></p>
+        <ul>
+          <li>Dividendos seguem isentos até R$ 50 mil por mês recebidos de uma mesma empresa. Acima disso, há retenção de 10% sobre o valor total (Lei 15.270/2025). Quem tem renda total acima de R$ 600 mil por ano também passou a ter uma tributação mínima.</li>
+          <li>Juros sobre capital próprio (JCP): o imposto retido na fonte subiu de 15% para 17,5% em 2026 (Lei Complementar 224/2025). Bancos e elétricas costumam pagar boa parte dos proventos como JCP.</li>
+          <li>O DY projetado do painel é bruto, antes desses impostos.</li>
+        </ul>
+        <p><b>Um alerta:</b> as histórias conhecidas de quem enriqueceu com dividendos são de quem deu certo. Também houve empresas que cortaram dividendos ou quebraram.</p>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="hT7">
+      <div class="txt">
+        <h2 id="hT7">Limites do modelo</h2>
+        <ul>
+          <li>Depende do consenso dos analistas, que pode estar desatualizado ou errar.</li>
+          <li>O payout do passado não garante o do futuro.</li>
+          <li>Não avalia a dívida, a qualidade da gestão nem os riscos específicos de cada empresa.</li>
+          <li>Petrobras, Vale e Klabin seguem outra conta, baseada na política de dividendos de cada empresa, e têm ranking separado.</li>
+          <li>É uma ferramenta de estudo: não substitui a análise própria nem a orientação de um profissional.</li>
+        </ul>
+        <p class="disc"><b>Fontes:</b> Décio Bazin, <i>Faça Fortuna com Ações Antes que Seja Tarde</i> (1992); Benjamin Graham, <i>O Investidor Inteligente</i> (1949); <a href="https://planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm" target="_blank" rel="noopener noreferrer">Lei 15.270/2025</a>; <a href="https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/estudos/notas-cetad/notas-tecnicas/2026/nota-cetad-coest-no-009-2026" target="_blank" rel="noopener noreferrer">Receita Federal, nota sobre a Lei Complementar 224/2025</a>; <a href="https://www.tesourodireto.com.br/" target="_blank" rel="noopener noreferrer">Tesouro Direto</a>.</p>
+        <p class="disc">Conteúdo educativo. Não é recomendação de compra ou venda de valores mobiliários.</p>
+      </div>
+    </section>
+  </div>
+  </section>
+
   <footer class="aviso">
-    <div><b>Como ler.</b> BESST: dividendo projetado = lucro de consenso por ação × payout dos últimos 12 meses (proventos dos últimos 12 meses ÷ lucro dos últimos 12 meses). Commodities: payout da política × (consenso − CAPEX) por ação. Preço teto = dividendo projetado ÷ DY mínimo; desconto = 1 − cotação ÷ preço teto. O simulador de DY mínimo refaz o cálculo só na sua tela. O payout de 12 meses oscila com distribuições extraordinárias.</div>
+    <div><b>Como ler.</b> BESST: dividendo projetado = lucro de consenso por ação × payout médio de 5–6 anos (média simples dos payouts anuais dos 6 últimos anos completos; 5, se faltar um ano). Commodities: payout da política × (consenso − CAPEX) por ação. Preço teto = dividendo projetado ÷ DY mínimo; desconto = 1 − cotação ÷ preço teto. O simulador de DY mínimo refaz o cálculo só na sua tela.</div>
     <div><b>Fontes.</b> Cotações de fechamento da B3; balanços entregues à CVM; proventos e preços históricos da B3; câmbio PTAX, Selic e IPCA do Banco Central; documentos eventuais da CVM e manchetes do Google Notícias. O panorama de cada empresa é montado por IA a partir do site de RI e das fontes citadas nele. O consenso de lucro é uma premissa do autor.</div>
     <div><b>Aviso.</b> Conteúdo informativo, gerado por um modelo a partir de dados públicos e premissas próprias. Não é recomendação de compra ou venda de valores mobiliários. Os números podem conter erros ou estar desatualizados; confira nas fontes.</div>
   </footer>
@@ -223,7 +365,7 @@ footer.aviso ul{margin:0;padding-left:18px;display:grid;gap:4px}
   const setRot = (s) => SETOR_ROT[s] || s;
 
   const S = {
-    D: null, ativos: new Map(), base: "PROJETADO", payBase: "ATUAL", uma: false, tab: "dash",
+    D: null, ativos: new Map(), base: "PROJETADO", payBase: "MEDIA", uma: false, tab: "dash",
     dymin: store.get("dymin", null), setores: store.get("setores", null), metrica: store.get("metrica", "pl"),
     sel: null, selTk: null, picked: false,
   };
@@ -357,7 +499,7 @@ footer.aviso ul{margin:0;padding-left:18px;display:grid;gap:4px}
         <div class="kpi"><span>Desconto</span><b class="${r.descB >= 0 ? "var-pos" : "var-neg"}">${fPct(r.descB, 0)}</b></div>
         <div class="kpi"><span>DY proj.</span><b>${fPct(r.dy, 1)}</b></div>
       </div>
-      <div class="pad small muted pay" style="padding-bottom:0">${a.modelo === "POLITICA" ? `Payout: ${payCell(a)}` : `Payout 12 meses <b>${fPct(a.payout_12m, 0)}</b> · mediano 3 anos ${fPct(a.payout, 0)} · média 5–6 anos ${fPct(a.payout_media, 0)}`} · P/L ${fNum(r.pl, 1)} (médio ${fNum(a.pl_medio, 1)})</div>
+      <div class="pad small muted pay" style="padding-bottom:0">${a.modelo === "POLITICA" ? `Payout: ${payCell(a)}` : `Payout médio 5–6 anos <b>${fPct(a.payout_media, 0)}</b> · mediano 3 anos ${fPct(a.payout, 0)} · 12 meses ${fPct(a.payout_12m, 0)}`} · P/L ${fNum(r.pl, 1)} (médio ${fNum(a.pl_medio, 1)})</div>
       ${r.alerts.length ? `<div class="pad" style="padding-bottom:0">${r.alerts.map(([t, k]) => `<span class="tag ${k || ""}">${esc(t)}</span>`).join("")}</div>` : ""}
       <div class="subh">Panorama da empresa</div>
       <div class="resumo">${R ? txtResumo(R.texto) + `<div class="disc">${R.formato === 2 ? `${R.referencia ? `Dados de ${esc(R.referencia)} · ` : ""}atualizado em ${fDateTime(R.gerado_em)}${fontesHtml(R.fontes) ? ` · Fontes: ${fontesHtml(R.fontes)}` : ""}. Texto informativo montado por IA a partir das fontes citadas; confira nas fontes.` : `Resumo de ${fDateTime(R.gerado_em)}, feito só com títulos de manchetes.`}</div>` : '<p class="muted">Ainda não há panorama publicado para esta empresa.</p>'}</div>
@@ -431,11 +573,86 @@ footer.aviso ul{margin:0;padding-left:18px;display:grid;gap:4px}
     $("subC").textContent = c.length < 10 ? `Maior desconto ao preço teto · todos os ${c.length} papéis` : "Maior desconto ao preço teto";
     renderSide();
     renderSetores();
+    renderTeoria();
   }
 
+  function teoCtx() {
+    const p = S.D?.params || {};
+    const lista = [...S.ativos.values()].filter((a) => a.grupo === "BESST").sort((x, y) => (x.ordem || 0) - (y.ordem || 0));
+    return {
+      lista, macro: S.D?.macro || {}, dymin: isNum(S.dymin) ? S.dymin : (p.dy_min ?? 0.06),
+      padrao: S.picked && S.ativos.get(S.selTk)?.grupo === "BESST" ? S.selTk : lista[0]?.ticker,
+      linha(a) {
+        const r = calc(a), pu = payUsado(a);
+        return { lpa: a.div_base, pay: pu.v, payK: pu.k, div: isNum(a.div_base) && isNum(pu.v) ? a.div_base * pu.v : null,
+          pt: r.ptB, price: r.price, dy: r.dy, desc: r.descB, dyMedio: a.dy_medio, gap: p.dy_gap ?? 0.04, ref: S.D?.cotacoes?.[a.ticker]?.ref };
+      },
+    };
+  }
+  // ---------- entenda o modelo ----------
+  const PAYROT = { "média": "payout médio de 5–6 anos", mediano: "payout mediano dos últimos 3 anos", "12M": "payout dos últimos 12 meses", manual: "payout ajustado manualmente", "política": "payout da política da empresa" };
+  const mesAno = (d) => { const m = String(d || "").slice(0, 7).split("-"); return m.length === 2 && m[1] ? `${m[1]}/${m[0]}` : ""; };
+  const pctTxt = (v) => fPct(v, Number.isInteger(Math.round(v * 10000) / 100) ? 0 : 1);
+  function renderTeoJuro(macro, dymin) {
+    const el = $("teoJuro");
+    if (!el) return;
+    const s = macro?.selic?.valor, i = macro?.ipca12m?.valor;
+    if (!isNum(s) || !isNum(i)) { el.innerHTML = ""; return; }
+    const real = (1 + s / 100) / (1 + i / 100) - 1, d = pctTxt(dymin);
+    const desde = macro.selic.vigente_desde ? `desde ${fDate(macro.selic.vigente_desde)}` : "";
+    el.innerHTML = `<div class="teo-juro">
+      <div><span>Selic</span><b>${fNum(s, 2)}%</b><small>${esc(desde)}</small></div>
+      <div><span>Inflação (IPCA) 12 meses</span><b>${fNum(i, 2)}%</b><small>${esc(mesAno(macro.ipca12m.data))}</small></div>
+      <div><span>Juro real aproximado</span><b>${fPct(real, 1)}</b><small>Selic descontada a inflação</small></div>
+    </div>
+    <p>${real > dymin
+      ? `Hoje o juro real de curto prazo está acima de ${d}: o critério de ${d} deixa menos folga em relação à renda fixa. Quem quiser exigir mais pode aumentar o DY mínimo no campo "Simular DY mínimo" e ver o preço teto cair na hora. Esse juro acompanha o ciclo da Selic, enquanto a ação é um investimento de longo prazo.`
+      : `Hoje o juro real de curto prazo está abaixo de ${d}: o critério de ${d} fica mais exigente do que a renda fixa, o que aumenta a margem de segurança.`}</p>`;
+  }
+  function renderTeoria() {
+    const sel = $("teoEmp"), box = $("teoEx");
+    if (!sel || !box) return;
+    const ctx = teoCtx();
+    renderTeoJuro(ctx.macro, ctx.dymin);
+    if (!ctx.lista.length) { box.innerHTML = '<div class="empty">Carregando…</div>'; return; }
+    if (!S.teoTk || !ctx.lista.some((a) => a.ticker === S.teoTk)) S.teoTk = ctx.padrao || ctx.lista[0].ticker;
+    const chave = ctx.lista.map((a) => a.ticker).join(",");
+    if (sel.dataset.k !== chave) {
+      sel.innerHTML = ctx.lista.map((a) => `<option value="${esc(a.ticker)}">${esc(a.ticker)} · ${esc(a.nome)}</option>`).join("");
+      sel.dataset.k = chave;
+    }
+    sel.value = S.teoTk;
+    const a = ctx.lista.find((x) => x.ticker === S.teoTk), L = ctx.linha(a), d = pctTxt(ctx.dymin);
+    if (!isNum(L.lpa) || !isNum(L.div) || !isNum(L.pt)) { box.innerHTML = '<div class="empty">Este papel ainda não tem consenso de lucro cadastrado.</div>'; return; }
+    const passos = [
+      [`Lucro esperado por ação: ${fBRL(L.lpa)}`, "Estimativa média dos analistas (o consenso) para o lucro do ano, dividida pelo número de ações."],
+      [`Quanto vira dividendo: ${fPct(L.pay, 0)} do lucro, ou ${fBRL(L.div)} por ação`, `É a fatia do lucro que a empresa costuma distribuir (${PAYROT[L.payK] || "payout"}).`],
+      [`Preço teto: ${fBRL(L.div)} ÷ ${d} = ${fBRL(L.pt)}`, `Pagando até esse valor, o dividendo esperado rende pelo menos ${d} ao ano sobre o que foi pago.`],
+    ];
+    if (isNum(L.price)) {
+      const quando = L.ref ? `O fechamento de ${fDate(L.ref)}` : "A cotação";
+      passos.push([`Hoje: cotação de ${fBRL(L.price)} e DY projetado de ${fPct(L.dy, 1)}`,
+        !isNum(L.desc) ? "Não foi possível calcular o desconto para este papel."
+          : L.desc >= 0 ? `${quando} está ${fPct(L.desc, 0)} abaixo do preço teto: essa diferença é a margem de segurança.`
+          : `${quando} está ${fPct(-L.desc, 0)} acima do preço teto: pagando o preço de hoje, o dividendo esperado renderia menos de ${d} ao ano.`]);
+    } else {
+      passos.push(["Hoje: sem cotação disponível para este papel", "Sem a cotação, não dá para calcular o desconto nem o DY projetado."]);
+    }
+    if (isNum(L.dy) && isNum(L.dyMedio)) {
+      const dif = L.dy - L.dyMedio;
+      passos.push([`Comparação com o histórico: DY médio de ${fPct(L.dyMedio, 1)} nos últimos 6 anos`,
+        dif > L.gap ? `O DY projetado está mais de ${fNum(L.gap * 100, 0)} pontos acima do histórico. O painel acende um alerta, porque a projeção pode estar otimista demais.`
+          : dif >= 0 ? "O DY projetado está acima do que a ação rendeu em média: isso dá alguma folga à projeção."
+          : "O DY projetado está abaixo do que a ação rendeu em média nos últimos 6 anos."]);
+    }
+    box.innerHTML = `<ol class="teo-passos">${passos.map(([t, p], k) => `<li><span class="n">${k + 1}</span><div><b>${esc(t)}</b><p>${esc(p)}</p></div></li>`).join("")}</ol>
+      <p class="disc teo-pad">Exemplo educativo, calculado com os dados desta página. Não é recomendação de compra ou venda.</p>`;
+  }
+  $("teoEmp").addEventListener("change", (e) => { S.teoTk = e.target.value; renderTeoria(); });
+
   // ---------- controles ----------
-  document.addEventListener("click", (e) => { const row = e.target.closest("tr.pickrow[data-tk]"); if (row) { S.selTk = row.dataset.tk; S.picked = true; render(); } });
-  const TABS = ["dash", "setores"];
+  document.addEventListener("click", (e) => { const row = e.target.closest("tr.pickrow[data-tk]"); if (row) { S.selTk = row.dataset.tk; S.picked = true; if (S.ativos.get(S.selTk)?.grupo === "BESST") S.teoTk = S.selTk; render(); } });
+  const TABS = ["dash", "setores", "teoria"];
   function showTab(t, focus) {
     if (!TABS.includes(t)) t = "dash";
     S.tab = t;
@@ -444,7 +661,7 @@ footer.aviso ul{margin:0;padding-left:18px;display:grid;gap:4px}
     try { history.replaceState(null, "", "#" + t); } catch {}
   }
   $("tabs").addEventListener("click", (e) => { const b = e.target.closest("[data-tab]"); if (b) showTab(b.dataset.tab); });
-  $("tabs").addEventListener("keydown", (e) => { if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); showTab(S.tab === "dash" ? "setores" : "dash", true); } });
+  $("tabs").addEventListener("keydown", (e) => { if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); const i = TABS.indexOf(S.tab); showTab(TABS[(i + (e.key === "ArrowRight" ? 1 : TABS.length - 1)) % TABS.length], true); } });
   window.addEventListener("hashchange", () => { const h = location.hash.slice(1); if (TABS.includes(h) && h !== S.tab) showTab(h); });
   showTab(TABS.includes(location.hash.slice(1)) ? location.hash.slice(1) : "dash");
   $("dymin").addEventListener("change", (e) => { const v = parseFloat(String(e.target.value).replace(",", ".")); S.dymin = isNum(v) && v > 0 ? v / 100 : null; store.set("dymin", S.dymin); render(); });
