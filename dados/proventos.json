@@ -644,18 +644,18 @@
    "tipo": "JCP",
    "valor": 1.532,
    "data_com": "2025-12-29",
-   "pagamento": null,
+   "pagamento": "2026-02-11",
    "ano_ref": 2025,
-   "referente": ""
+   "referente": "2º Semestre/2025"
   },
   {
    "classe": "PN",
    "tipo": "JCP",
    "valor": 1.168,
    "data_com": "2026-06-29",
-   "pagamento": null,
+   "pagamento": "2026-08-12",
    "ano_ref": 2026,
-   "referente": ""
+   "referente": "1º Semestre/2026"
   }
  ],
  "ALUP": [
@@ -30637,36 +30637,36 @@
    "tipo": "DIVIDENDO",
    "valor": 0.775364,
    "data_com": "2025-12-09",
-   "pagamento": "2025-12-19",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "Anual/2025"
+   "referente": ""
   },
   {
    "classe": "ON",
    "tipo": "JCP",
    "valor": 0.0182,
    "data_com": "2025-12-09",
-   "pagamento": "2026-03-06",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "Anual/2025"
+   "referente": ""
   },
   {
    "classe": "PN",
    "tipo": "DIVIDENDO",
    "valor": 0.775364,
    "data_com": "2025-12-09",
-   "pagamento": "2025-12-19",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "Anual/2025"
+   "referente": ""
   },
   {
    "classe": "PN",
    "tipo": "JCP",
    "valor": 0.0182,
    "data_com": "2025-12-09",
-   "pagamento": "2026-03-06",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "Anual/2025"
+   "referente": ""
   },
   {
    "classe": "ON",
@@ -39153,36 +39153,36 @@
    "tipo": "DIVIDENDO",
    "valor": 1.868223,
    "data_com": "2025-12-09",
-   "pagamento": "2025-12-19",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "Complementar/2025"
+   "referente": ""
   },
   {
    "classe": "ON",
    "tipo": "JCP",
    "valor": 0.36975,
    "data_com": "2025-12-09",
-   "pagamento": "2026-03-06",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "2º Semestre/2025"
+   "referente": ""
   },
   {
    "classe": "PN",
    "tipo": "DIVIDENDO",
    "valor": 1.868223,
    "data_com": "2025-12-09",
-   "pagamento": "2025-12-19",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "Complementar/2025"
+   "referente": ""
   },
   {
    "classe": "PN",
    "tipo": "JCP",
    "valor": 0.36975,
    "data_com": "2025-12-09",
-   "pagamento": "2026-03-06",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "2º Semestre/2025"
+   "referente": ""
   },
   {
    "classe": "ON",
