@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Preço Teto GE</title>
+<meta name="claude:search" content="Site do projeto Preço Teto GE: preço teto pelo método de Bazin projetivo para ações pagadoras de dividendos da B3. Mostra todos os papéis num eixo de desconto ao preço teto, um ranking filtrável com simulador de DY mínimo, o panorama e as notícias de cada empresa, a comparação por setor e o método explicado com uma conta real. Visual de página de jornal financeiro, com serifa nos títulos, branco, vermelho e azul-ardósia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap">
+<style>
+/* VOICE work: a financial newspaper's weekly dividend page, dense and exact
+   IDEA the "market on one line" graphic a graphics desk would print: every stock placed by its distance to the ceiling price
+   PICTURE beeswarm of all papers on a discount axis, zero line = preço teto, extremes labelled, live with the DY slider
+   COLOUR white ground, ink #121212, red #e3120b tab and selection, slate #2e6f8e for marks, pale #e3ecf0 panels; night #10191e
+   TYPE Source Serif 4 600 headlines + Inter text and figures
+   LAYOUT masthead + nav, headline across the top with four figures beside, chart full width beneath; phone stacks title, chart, figures */
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#10191e);--ink:light-dark(#121212,#e9eef1);--muted:light-dark(#5a636b,#9aa8b2);
+  --line:light-dark(#d5dde2,#2a3a44);--panel:light-dark(#e3ecf0,#172630);--panel2:light-dark(#f2f6f8,#13212a);
+  --red:light-dark(#e3120b,#ff5a4f);--slate:light-dark(#2e6f8e,#6fb0cf);--slate-soft:light-dark(#d4e5ee,#1c3a4a);
+  --neg:light-dark(#c0170f,#ff7a70);--neg-soft:light-dark(#fbe3e1,#3d1c1a);--warn:light-dark(#8a5a00,#f0b95a);--warn-soft:light-dark(#fff0d0,#33290f);
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip}
+a{color:var(--slate)}
+h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,4.6vw,52px)}
+h2{font-size:clamp(26px,3vw,34px)}
+h3{font-size:20px}
+p{margin:0}
+.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.mut{color:var(--muted)}
+.sm{font-size:14px}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1240px;margin:0 auto}
+.tint{background:var(--panel2);border-block:1px solid var(--line)}
+/* masthead */
+.mast{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.mast .in{display:flex;align-items:center;gap:8px 24px;flex-wrap:wrap;min-height:56px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:var(--serif);font-size:20px;font-weight:600}
+.brand i{display:block;width:22px;height:30px;background:var(--red)}
+.mast nav{display:flex;gap:2px;flex-wrap:wrap;margin-left:auto}
+.mast nav a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:500;padding:12px 10px;border-bottom:2px solid transparent}
+.mast nav a:hover{border-bottom-color:var(--red)}
+/* hero */
+.hero .top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px 48px;align-items:end}
+.dek{font-size:18px;margin-top:14px;max-width:62ch;color:var(--muted)}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:2px solid var(--ink)}
+.fg{padding:12px 0 12px;border-bottom:1px solid var(--line)}
+.fg:nth-child(odd){padding-right:16px;border-right:1px solid var(--line)}
+.fg:nth-child(even){padding-left:16px}
+.fg b{display:block;font-family:var(--serif);font-weight:600;font-size:clamp(26px,3vw,34px);line-height:1.1;letter-spacing:-.01em}
+.fg>span{font-size:14px;color:var(--muted)}
+.chart{margin-top:28px}
+.chart-h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;align-items:baseline;border-top:1px solid var(--ink);padding-top:10px}
+.key{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--muted)}
+.key i{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:-1px;margin-right:6px}
+.key .k1{background:var(--slate)}
+.key .k2{border:2px solid var(--ink)}
+.key .k3{border:2.5px solid var(--red)}
+.fig{position:relative;height:clamp(280px,34vw,360px)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.fig text{font:13px var(--sans);fill:var(--ink)}
+.fig .ax{fill:var(--muted)}
+.fig circle{cursor:pointer;transition:r .15s}
+.fig circle:hover{stroke:var(--red);stroke-width:2.5}
+svg text{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+/* controls */
+.sec-h{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 32px;align-items:end;margin-bottom:20px}
+.sec-h p{max-width:64ch;margin-top:8px;color:var(--muted)}
+.ctrls{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;padding:14px 16px;background:var(--panel);border-radius:4px;margin-bottom:14px}
+.ctl{display:flex;align-items:center;gap:8px;font-size:15px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--bg)}
+.seg button{border:0;background:transparent;color:var(--ink);font:inherit;font-size:15px;padding:0 14px;min-height:44px;cursor:pointer}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:600}
+select,input[type=search]{font:inherit;font-size:16px;min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink)}
+input[type=search]{width:180px}
+.dyc{display:flex;align-items:center;gap:10px}
+input[type=range]{appearance:none;width:160px;height:44px;background:transparent;cursor:pointer;margin:0}
+input[type=range]::-webkit-slider-runnable-track{height:4px;background:var(--ink);border-radius:2px}
+input[type=range]::-moz-range-track{height:4px;background:var(--ink);border-radius:2px}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:22px;height:22px;border-radius:50%;background:var(--red);border:3px solid var(--bg);margin-top:-9px;box-shadow:0 0 0 1px var(--red)}
+input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:var(--red);border:3px solid var(--bg)}
+.dyv{font-weight:700;font-size:18px;min-width:3.4em}
+.ck{display:inline-flex;align-items:center;gap:8px;font-size:15px;min-height:44px;cursor:pointer}
+.ck input{width:18px;height:18px;accent-color:var(--red);margin:0}
+button.rs{font:inherit;font-size:14px;border:0;background:none;color:var(--slate);text-decoration:underline;cursor:pointer;min-height:44px;padding:0 4px}
+:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+/* table */
+.scroll{overflow-x:auto;border-top:2px solid var(--ink)}
+table{border-collapse:collapse;width:100%;min-width:900px;font-size:15px}
+th,td{padding:9px 10px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-size:13px;font-weight:600;color:var(--muted);vertical-align:bottom}
+th button{font:inherit;color:inherit;background:none;border:0;padding:6px 0;cursor:pointer}
+th button[aria-sort]{color:var(--ink)}
+th button[aria-sort=descending]::after{content:" ↓"}
+th button[aria-sort=ascending]::after{content:" ↑"}
+.l{text-align:left}
+tbody tr{cursor:pointer}
+tbody tr:hover td{background:var(--panel2)}
+tbody tr.sel td{background:var(--slate-soft)}
+tbody tr.sel td:first-child{box-shadow:inset 3px 0 0 var(--red)}
+.tk{font-weight:700}
+.nm{display:block;font-size:13px;color:var(--muted)}
+.up{color:var(--slate)}
+.dn{color:var(--neg)}
+.dbar{display:flex;align-items:center;justify-content:flex-end;gap:10px}
+.dbar .t{position:relative;width:90px;height:10px;background:var(--panel)}
+.dbar .t::before{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--ink)}
+.dbar .t span{position:absolute;top:0;bottom:0}
+.dbar .p{left:50%;background:var(--slate)}
+.dbar .q{right:50%;background:var(--neg)}
+.dbar .n{min-width:3.2em;font-weight:600}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 8px;border-radius:3px;background:var(--warn-soft);color:var(--warn)}
+.tag.bad{background:var(--neg-soft);color:var(--neg)}
+.empty{padding:28px 0;color:var(--muted)}
+.foot{margin-top:10px;font-size:14px;color:var(--muted)}
+/* company */
+.co{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px 48px}
+.co-h{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;align-items:end;border-bottom:2px solid var(--ink);padding-bottom:14px}
+.co-h p{color:var(--muted);margin-top:6px}
+.kp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--line)}
+.kp div{padding:12px 12px 12px 0}
+.kp div+div{padding-left:12px;border-left:1px solid var(--line)}
+.kp span{display:block;font-size:13px;color:var(--muted)}
+.kp b{display:block;font-size:22px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.pan{margin-top:18px;max-width:68ch}
+.pan h4{font:600 17px/1.3 var(--serif);margin:18px 0 6px}
+.pan h4:first-child{margin-top:0}
+.pan ul{margin:0;padding-left:20px;display:grid;gap:6px}
+.pan p+p{margin-top:8px}
+.disc{font-size:13.5px;color:var(--muted);margin-top:14px}
+.side h3{font-size:18px;padding-bottom:8px;border-bottom:1px solid var(--ink);margin-top:22px}
+.side h3:first-child{margin-top:0}
+.it{padding:10px 0;border-bottom:1px solid var(--line)}
+.it .m{display:block;font-size:13.5px;color:var(--muted)}
+.it a{color:var(--ink);text-decoration:none;font-weight:500}
+.it a:hover{color:var(--slate);text-decoration:underline}
+.lk{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.lk a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:4px;text-decoration:none;font-size:15px;font-weight:600;color:var(--ink)}
+.lk a:hover{border-color:var(--ink)}
+/* sectors */
+.strips{display:grid;gap:0;border-top:2px solid var(--ink)}
+.sr{display:grid;grid-template-columns:minmax(120px,190px) minmax(0,1fr) 84px;gap:16px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.sr .nm2{font-weight:600}
+.sr .nm2 small{display:block;font-weight:400;font-size:13px;color:var(--muted)}
+.tr{position:relative;height:30px}
+.tr::before{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:var(--line)}
+.tr .z{position:absolute;top:0;bottom:0;width:1px;background:var(--ink)}
+.tr .md{position:absolute;top:2px;bottom:2px;width:3px;margin-left:-1.5px;background:var(--red)}
+.tr button{position:absolute;top:50%;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;border:2px solid var(--bg);background:var(--slate);padding:0;cursor:pointer;opacity:.85}
+.tr button.cm{background:var(--bg);border-color:var(--ink)}
+.tr button:hover,.tr button.on{outline:2.5px solid var(--red);opacity:1}
+.sr .v{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.axis{display:grid;grid-template-columns:minmax(120px,190px) minmax(0,1fr) 84px;gap:16px;font-size:13px;color:var(--muted)}
+.axis div{position:relative;height:20px}
+.axis div span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+/* method */
+.eq{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:2px solid var(--ink);margin-top:8px}
+.st{padding:18px 20px 20px 0}
+.st+.st{padding-left:20px;border-left:1px solid var(--line)}
+.st .f{font-family:var(--serif);font-size:19px;line-height:1.3}
+.st .r{display:block;font-family:var(--serif);font-weight:600;font-size:clamp(28px,3vw,38px);margin:10px 0 6px;color:var(--slate)}
+.st p{font-size:15px;color:var(--muted)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:32px}
+.cols h3{border-top:1px solid var(--ink);padding-top:10px;margin-bottom:8px}
+.cols p,.cols li{font-size:15.5px}
+.cols ul{margin:0;padding-left:18px;display:grid;gap:6px}
+/* footer */
+footer{background:#121212;color:#e9eef1}
+footer a{color:#9fd0e6}
+footer .in{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px 56px}
+footer h2{color:#fff}
+footer p{color:#b9c3c9;font-size:15px;margin-top:10px;max-width:62ch}
+.cta{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;margin-top:20px;background:var(--red);color:#fff;text-decoration:none;font-weight:600;border-radius:4px}
+.cta:hover{filter:brightness(1.1)}
+.small{font-size:13.5px;color:#9aa6ad;border-top:1px solid #333;margin-top:28px;padding-top:16px;grid-column:1/-1}
+@media(max-width:900px){.hero .top,.co{grid-template-columns:1fr}.cols{grid-template-columns:1fr}}
+@media(max-width:720px){.eq{grid-template-columns:1fr}.st+.st{padding-left:0;border-left:0;border-top:1px solid var(--line)}footer .in{grid-template-columns:1fr}.sec-h{grid-template-columns:1fr}}
+@media(max-width:600px){.mast nav{margin-left:0;overflow-x:auto;flex-wrap:nowrap;width:100%}.mast nav a{flex:none;padding:10px 8px}.kp{grid-template-columns:repeat(2,minmax(0,1fr))}.kp div:nth-child(3){padding-left:0;border-left:0}.sr,.axis{grid-template-columns:86px minmax(0,1fr) 62px;gap:10px}.fg b{font-size:24px}input[type=search]{width:100%}.ctl.s{flex:1 1 100%}table{font-size:14px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="mast"><div class="in">
+  <a class="brand" href="#topo"><i></i>Preço Teto GE</a>
+  <nav aria-label="Seções"><a href="#ranking">Ranking</a><a href="#empresa">Empresas</a><a href="#setores">Setores</a><a href="#metodo">Método</a><a href="#fontes">Fontes</a></nav>
+</div></header>
+
+<main>
+<section class="band hero" id="topo"><div class="in">
+  <div class="top">
+    <div>
+      <h1 id="hl">Ações pagadoras de dividendos da B3 e o seu preço teto</h1>
+      <p class="dek" id="dek">Preço teto pelo método de Bazin projetivo: o dividendo esperado para os próximos 12 meses dividido pelo DY mínimo exigido. Carregando os dados…</p>
+    </div>
+    <div class="figs" id="figs"></div>
+  </div>
+  <div class="chart">
+    <div class="chart-h">
+      <h3 id="ch">Cada papel no eixo do desconto ao preço teto</h3>
+      <div class="key"><span><i class="k1"></i>BESST</span><span><i class="k2"></i>Commodities</span><span><i class="k3"></i>Empresa em foco</span></div>
+    </div>
+    <div class="fig" id="fig" role="img" aria-label="Papéis distribuídos pelo desconto ao preço teto"><svg id="sv"></svg></div>
+    <p class="foot" id="cfoot">À direita da linha, a cotação está abaixo do preço teto. Toque num ponto para abrir a empresa.</p>
+  </div>
+</div></section>
+
+<section class="band tint" id="ranking"><div class="in">
+  <div class="sec-h"><div><h2 id="rkh">Ranking pelo desconto ao preço teto</h2><p>BESST (bancos, energia, saneamento, seguros e telefonia) e commodities seguem modelos de dividendo diferentes; compare dentro de cada grupo.</p></div></div>
+  <div class="ctrls" role="group" aria-label="Filtros do ranking">
+    <div class="seg" id="grp"><button type="button" data-g="" aria-pressed="true">Todos</button><button type="button" data-g="BESST" aria-pressed="false">BESST</button><button type="button" data-g="COMMODITIES" aria-pressed="false">Commodities</button></div>
+    <label class="ctl" for="setor"><span class="mut">Setor</span><select id="setor"><option value="">Todos</option></select></label>
+    <label class="ctl s" for="q"><input type="search" id="q" placeholder="Buscar papel ou empresa" autocomplete="off"></label>
+    <label class="ck" for="uma"><input type="checkbox" id="uma">Uma ação por empresa</label>
+    <div class="ctl dyc"><label for="dy" class="mut">DY mínimo</label><input type="range" id="dy" min="4" max="12" step="0.5"><output id="dyo" for="dy" class="dyv n"></output><button type="button" class="rs" id="dyr" hidden>padrão</button></div>
+  </div>
+  <div class="scroll" id="tbl"><div class="empty">Carregando…</div></div>
+  <p class="foot" id="tfoot"></p>
+</div></section>
+
+<section class="band" id="empresa"><div class="in" id="co"><div class="empty">Carregando…</div></div></section>
+
+<section class="band tint" id="setores"><div class="in">
+  <div class="sec-h"><div><h2 id="seh">Setores lado a lado</h2><p>Cada ponto é um papel; o traço vermelho é a mediana do setor. Valores extremos ficam na borda do eixo.</p></div>
+    <label class="ctl" for="met"><span class="mut">Comparar</span><select id="met"></select></label></div>
+  <div id="strips"></div>
+</div></section>
+
+<section class="band" id="metodo"><div class="in">
+  <div class="sec-h"><div><h2>Como o preço teto é calculado</h2><p id="mex">A conta abaixo usa os números do papel em foco.</p></div></div>
+  <div class="eq" id="eq"></div>
+  <div class="cols">
+    <div><h3>Dividendo projetado</h3><p>BESST: lucro de consenso por ação × payout dos últimos 12 meses (proventos ÷ lucro, ambos em 12 meses). Commodities: payout da política de dividendos × (consenso − CAPEX) por ação, porque o lucro dessas empresas oscila com o preço da matéria-prima.</p></div>
+    <div><h3>Alertas</h3><ul><li>P/L atual fora de 1,5× o P/L médio de 6 anos.</li><li>DY projetado 4 pontos acima do DY médio.</li><li>Payout de 12 meses 15 pontos longe da mediana de 3 anos.</li><li>Consenso com mais de 180 dias ou mudança de política anunciada.</li></ul></div>
+    <div><h3>Limites</h3><p>O payout de 12 meses reage rápido a mudanças de política, mas oscila com distribuições extraordinárias. O consenso de lucro é uma premissa do autor. Preço teto não é preço-alvo: indica só até onde o dividendo esperado paga o retorno mínimo exigido.</p></div>
+  </div>
+</div></section>
+</main>
+
+<footer class="band" id="fontes"><div class="in">
+  <div>
+    <h2>Dados públicos, conferidos toda semana</h2>
+    <p>Cotações de fechamento da B3; balanços entregues à CVM (ITR e DFP); proventos e preços históricos da B3; câmbio PTAX, Selic e IPCA do Banco Central; documentos eventuais da CVM e manchetes do Google Notícias. O panorama de cada empresa é montado por IA a partir do site de RI e das fontes citadas nele. Um robô coleta tudo nos dias úteis e uma auditoria semanal compara com referências independentes.</p>
+    <a class="cta" href="https://claude.ai/artifact/6AEHjj4Ehhx8B4amCrBrh5">Abrir o dashboard completo</a>
+  </div>
+  <div>
+    <h2>Aviso</h2>
+    <p>Conteúdo informativo, gerado a partir de dados públicos e premissas próprias. Não é recomendação de compra ou venda de valores mobiliários. Os números podem conter erros ou estar desatualizados; confira nas fontes.</p>
+    <p id="upd"></p>
+  </div>
+  <div class="small">Preço Teto GE · método de Bazin projetivo para ações da B3.</div>
+</div></footer>
+
+<script>
+{
+const $ = (id) => document.getElementById(id);
+const isN = (v) => typeof v === "number" && isFinite(v);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const brl = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" });
+const fB = (v) => (isN(v) ? brl.format(v) : "–");
+const fP = (v, d = 1) => (isN(v) ? (v * 100).toLocaleString("pt-BR", { minimumFractionDigits: d, maximumFractionDigits: d }) + "%" : "–");
+const fN = (v, d = 2) => (isN(v) ? v.toLocaleString("pt-BR", { minimumFractionDigits: d, maximumFractionDigits: d }) : "–");
+const fD = (iso) => { if (!iso) return "–"; const [y, m, d] = String(iso).slice(0, 10).split("-"); return d ? `${d}/${m}/${y}` : String(iso); };
+const fDT = (iso) => { const t = new Date(iso); return isNaN(t) ? "–" : t.toLocaleString("pt-BR", { day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" }); };
+const safe = (u) => (/^https?:\/\//i.test(u || "") ? u : null);
+const med = (xs) => { const v = xs.filter(isN).sort((a, b) => a - b); if (!v.length) return null; const m = v.length >> 1; return v.length % 2 ? v[m] : (v[m - 1] + v[m]) / 2; };
+const st = { get(k, d) { try { const v = localStorage.getItem("ptge-site:" + k); return v === null ? d : JSON.parse(v); } catch { return d; } }, set(k, v) { try { localStorage.setItem("ptge-site:" + k, JSON.stringify(v)); } catch {} } };
+const em = (t) => String(t).slice(0, 4);
+const NOMES = { TAEE: "Taesa", VIVT: "Vivo (Telefônica Brasil)", ITUB: "Itaú Unibanco", ITSA: "Itaúsa", TIMS: "TIM Brasil", ISAE: "ISA Energia", CPFE: "CPFL Energia", EGIE: "Engie Brasil", EQTL: "Equatorial", SANB: "Santander Brasil" };
+const SROT = { Petroleo: "Petróleo" };
+const sr = (s) => SROT[s] || s || "Outros";
+const nome = (a) => NOMES[em(a.tk)] || a.nome;
+
+const S = { D: null, A: [], dy: st.get("dy", null), g: "", setor: "", q: "", uma: st.get("uma", false), sort: st.get("sort", ["desc", -1]), met: st.get("met", "desc"), sel: null };
+
+function dyMin() { return isN(S.dy) ? S.dy : (S.D?.params?.dy_min ?? 0.06); }
+function pay(a) {
+  if (a.modelo === "POLITICA") return a.payout;
+  if (isN(a.payout_manual)) return a.payout_manual;
+  return isN(a.payout_12m) ? a.payout_12m : a.payout;
+}
+const recente = (v) => v.novo && (Date.now() - new Date(v.detectado_em || v.data).getTime()) / 864e5 < 30;
+function calc(a) {
+  const p = S.D.params || {}, c = S.D.cotacoes?.[a.tk];
+  const price = c && isN(c.preco) && c.preco > 0 ? c.preco : null;
+  const pv = pay(a), div = isN(a.div_base) && isN(pv) ? a.div_base * pv : null;
+  let pl = price && isN(a.lpa) && a.lpa !== 0 ? price / a.lpa : null;
+  if (pl === null && a.modelo === "POLITICA" && isN(a.pl_fixo)) pl = a.pl_fixo;
+  const pvp = price && isN(a.vpa) && a.vpa > 0 ? price / a.vpa : null;
+  const roe = isN(a.lpa) && isN(a.vpa) && a.vpa > 0 ? a.lpa / a.vpa : null;
+  const dy = price && div !== null ? div / price : null;
+  const pt = div !== null ? div / dyMin() : null;
+  const desc = price && pt > 0 ? 1 - price / pt : null;
+  const al = [];
+  if (!price) al.push(["Sem cotação", 1]);
+  if (pl !== null && isN(a.pl_medio) && a.pl_medio > 0) { const r = pl / a.pl_medio, f = p.pl_faixa ?? 1.5; if (r > f || r < 1 / f) al.push(["P/L fora da média"]); }
+  if (dy !== null && isN(a.dy_medio) && dy - a.dy_medio > (p.dy_gap ?? 0.04)) al.push(["DY proj. acima do médio"]);
+  if (a.modelo !== "POLITICA" && isN(a.payout) && isN(a.payout_12m) && Math.abs(a.payout_12m - a.payout) > (p.payout_gap ?? 0.15)) al.push([`Payout 12M ${a.payout_12m > a.payout ? "acima" : "abaixo"} da mediana`]);
+  if ((S.D.avisos || []).some((v) => v.emissor === em(a.tk) && recente(v))) al.push(["Mudança de política anunciada", 1]);
+  if (a.consenso_data && (Date.now() - new Date(a.consenso_data + "T12:00:00").getTime()) / 864e5 > (p.consenso_max_dias ?? 180)) al.push(["Consenso de " + fD(a.consenso_data), 1]);
+  return { price, chg: c ? c.var : null, div, pv, dy, pl, pvp, roe, pt, desc, al };
+}
+function all() { return S.A.map((a) => ({ a, r: calc(a) })); }
+function umaPor(rows) { if (!S.uma) return rows; const seen = new Set(); return [...rows].sort((x, y) => (y.r.desc ?? -9) - (x.r.desc ?? -9)).filter((x) => (seen.has(em(x.a.tk)) ? false : (seen.add(em(x.a.tk)), true))); }
+
+/* ---------- hero ---------- */
+function hero(rows) {
+  const ok = rows.filter((x) => isN(x.r.desc)), below = ok.filter((x) => x.r.desc > 0);
+  const besst = ok.filter((x) => x.a.grupo === "BESST");
+  const best = [...besst].sort((x, y) => y.r.desc - x.r.desc)[0];
+  $("hl").textContent = `${below.length} de ${ok.length} ações pagadoras de dividendos estão abaixo do preço teto`;
+  const ref = S.D.status?.cotacoes_ref;
+  $("dek").textContent = `Preço teto pelo método de Bazin projetivo: dividendo esperado para os próximos 12 meses dividido pelo DY mínimo de ${fP(dyMin(), 1)}. Cotações de fechamento de ${fD(ref)}.`;
+  const mc = S.D.macro || {};
+  const figs = [
+    [best ? `${esc(best.a.tk)} <span class="up n">${fP(best.r.desc, 0)}</span>` : "–", "maior desconto entre as BESST"],
+    [`<span class="n">${fP(med(besst.map((x) => x.r.desc)), 0)}</span>`, "desconto mediano das BESST"],
+    [`<span class="n">${fP(med(ok.map((x) => x.r.dy)), 1)}</span>`, "DY projetado mediano"],
+    [`<span class="n">${mc.selic ? fN(mc.selic.valor, 2) + "%" : "–"}</span>`, `Selic${mc.ipca12m ? `; IPCA 12 meses ${fN(mc.ipca12m.valor, 2)}%` : ""}`],
+  ];
+  $("figs").innerHTML = figs.map(([b, s]) => `<div class="fg"><b>${b}</b><span>${s}</span></div>`).join("");
+  draw();
+}
+const sv = $("sv");
+function draw() {
+  if (!S.D) return;
+  const W = sv.clientWidth, H = sv.clientHeight; if (!W || !H) return;
+  const pts = all().filter((x) => isN(x.r.desc));
+  const small = W < 520, r = small ? 6 : 8.5, mL = 8, mR = 8, top = 44, bot = 44;
+  const lo = Math.max(-1, Math.floor(Math.min(-0.2, ...pts.map((x) => x.r.desc)) * 5) / 5), hi = Math.min(1, Math.ceil(Math.max(0.2, ...pts.map((x) => x.r.desc)) * 5) / 5);
+  const clipL = pts.some((x) => x.r.desc < lo), clipR = pts.some((x) => x.r.desc > hi);
+  const X = (v) => mL + ((Math.max(lo, Math.min(hi, v)) - lo) / (hi - lo)) * (W - mL - mR);
+  const y0 = top + (H - top - bot) / 2, d = r * 2 + 1.5, placed = [];
+  for (const p of [...pts].sort((a, b) => b.r.desc - a.r.desc)) {
+    const x = X(p.r.desc); let y = y0;
+    for (let k = 0; k < 60; k++) {
+      const off = Math.ceil(k / 2) * d * (k % 2 ? -1 : 1); y = y0 + off;
+      if (!placed.some((q) => (q.x - x) ** 2 + (q.y - y) ** 2 < d * d)) break;
+    }
+    placed.push({ x, y, p });
+  }
+  let s = "";
+  for (let t = lo; t <= hi + 1e-9; t += small ? 0.4 : 0.2) {
+    const x = X(t), z = Math.abs(t) < 1e-9;
+    s += `<line x1="${x}" x2="${x}" y1="${top - 6}" y2="${H - bot + 6}" stroke="${z ? "var(--ink)" : "var(--line)"}" stroke-width="${z ? 1.5 : 1}"/>`;
+    s += `<text class="ax" x="${x}" y="${H - bot + 24}" text-anchor="middle">${z ? "no teto" : (t <= lo + 1e-9 && clipL ? "≤ " : t >= hi - 1e-9 && clipR ? "≥ +" : t > 0 ? "+" : "") + Math.round(t * 100) + "%"}</text>`;
+  }
+  s += `<text class="ax" x="${X(0) - 10}" y="${top - 14}" text-anchor="end">← acima do teto</text><text class="ax" x="${X(0) + 10}" y="${top - 14}">abaixo do teto →</text>`;
+  for (const { x, y, p } of placed) {
+    const on = em(p.a.tk) === S.sel, cm = p.a.grupo !== "BESST";
+    s += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r}" data-tk="${esc(p.a.tk)}" fill="${cm ? "var(--bg)" : "var(--slate)"}" stroke="${on ? "var(--red)" : cm ? "var(--ink)" : "var(--bg)"}" stroke-width="${on ? 3 : cm ? 2 : 1}"><title>${esc(`${p.a.tk} · ${nome(p.a)} · desconto ${fP(p.r.desc, 0)}`)}</title></circle>`;
+  }
+  const lab = (list, dir) => {
+    const L = list.map((o) => ({ ...o, w: o.p.a.tk.length * 8.5 + 6, lx: o.x })).sort((a, b) => a.lx - b.lx);
+    L.forEach((o, i) => { o.lx = Math.max(o.lx, i ? L[i - 1].lx + (L[i - 1].w + o.w) / 2 + 4 : o.w / 2 + 2); });
+    const over = L.length ? L[L.length - 1].lx + L[L.length - 1].w / 2 - (W - 2) : 0;
+    if (over > 0) for (const o of L) o.lx -= over;
+    return L.map((o) => {
+      const ly = dir < 0 ? top + 4 : H - bot - 4;
+      return `<line x1="${o.lx}" y1="${dir < 0 ? ly + 4 : ly - 14}" x2="${o.x}" y2="${dir < 0 ? o.y - r : o.y + r}" stroke="var(--muted)" stroke-width="1"/><text x="${o.lx}" y="${ly}" text-anchor="middle" font-weight="700">${esc(o.p.a.tk)}</text>`;
+    }).join("");
+  };
+  const bySorted = [...placed].sort((a, b) => b.p.r.desc - a.p.r.desc);
+  const nTop = small ? 3 : 5;
+  const topL = bySorted.slice(0, nTop), botL = [];
+  const nClip = pts.filter((x) => x.r.desc < lo).length;
+  $("cfoot").textContent = `À direita da linha, a cotação está abaixo do preço teto.${nClip ? ` Na borda esquerda, ${nClip} ${nClip > 1 ? "papéis cotados" : "papel cotado"} acima de ${Math.round(1 - lo)}× o teto.` : ""} Toque num ponto para abrir a empresa.`;
+  const selO = placed.find((o) => em(o.p.a.tk) === S.sel);
+  if (selO && !topL.includes(selO) && !botL.includes(selO)) (selO.p.r.desc >= 0 || !botL.length ? topL : botL).push(selO);
+  s += lab(topL, -1) + lab(botL, 1);
+  sv.innerHTML = s;
+}
+const ro = new ResizeObserver(draw); ro.observe(sv);
+sv.addEventListener("click", (e) => { const c = e.target.closest("circle[data-tk]"); if (c) pick(c.dataset.tk, true); });
+
+/* ---------- ranking ---------- */
+const COLS = [
+  ["rk", "#", null], ["tk", "Papel", (x) => x.a.tk, 1], ["setor", "Setor", (x) => sr(x.a.setor), 1], ["price", "Cotação", (x) => x.r.price],
+  ["pt", "Preço teto", (x) => x.r.pt], ["desc", "Desconto", (x) => x.r.desc], ["dy", "DY proj.", (x) => x.r.dy],
+  ["dym", "DY médio 6a", (x) => x.a.dy_medio], ["pl", "P/L", (x) => x.r.pl], ["al", "Alertas", (x) => x.r.al.length, 1],
+];
+function rows() {
+  const q = S.q.trim().toLowerCase();
+  let R = all().filter((x) => (!S.g || x.a.grupo === S.g) && (!S.setor || x.a.setor === S.setor) && (!q || (x.a.tk + " " + nome(x.a) + " " + x.a.nome).toLowerCase().includes(q)));
+  R = umaPor(R);
+  const [k, dir] = S.sort, col = COLS.find((c) => c[0] === k) || COLS[5];
+  R.sort((x, y) => { const a = col[2](x), b = col[2](y); if (!isN(a) && typeof a !== "string") return 1; if (!isN(b) && typeof b !== "string") return -1; return (typeof a === "string" ? a.localeCompare(b, "pt-BR") : a - b) * dir; });
+  return R;
+}
+function bar(d) {
+  if (!isN(d)) return "–";
+  const w = Math.min(Math.abs(d), 1) * 50;
+  return `<div class="dbar"><span class="t" aria-hidden="true"><span class="${d >= 0 ? "p" : "q"}" style="width:${w}%"></span></span><span class="n ${d >= 0 ? "up" : "dn"}">${fP(d, 0)}</span></div>`;
+}
+function table() {
+  const R = rows();
+  $("rkh").textContent = S.g === "COMMODITIES" ? "Commodities pelo desconto ao preço teto" : S.g === "BESST" ? "BESST pelo desconto ao preço teto" : "Ranking pelo desconto ao preço teto";
+  if (!R.length) { $("tbl").innerHTML = '<div class="empty">Nenhum papel com esses filtros.</div>'; $("tfoot").textContent = ""; return; }
+  const [k, dir] = S.sort;
+  const head = COLS.map(([id, t, f, l]) => `<th class="${l ? "l" : ""}" scope="col">${f ? `<button type="button" data-s="${id}" ${id === k ? `aria-sort="${dir < 0 ? "descending" : "ascending"}"` : ""}>${t}</button>` : t}</th>`).join("");
+  const body = R.map(({ a, r }, i) => {
+    const bad = r.al.some((x) => x[1]);
+    const al = r.al.length ? `<span class="tag ${bad ? "bad" : ""}" title="${esc(r.al.map((x) => x[0]).join(" · "))}">${r.al.length} alerta${r.al.length > 1 ? "s" : ""}</span>` : "";
+    const chg = isN(r.chg) ? `<span class="nm ${r.chg >= 0 ? "up" : "dn"}">${r.chg >= 0 ? "+" : ""}${fP(r.chg, 2)}</span>` : "";
+    return `<tr class="${em(a.tk) === S.sel ? "sel" : ""}" data-tk="${esc(a.tk)}" tabindex="0"><td class="n mut">${i + 1}</td><td class="l"><span class="tk">${esc(a.tk)}</span><span class="nm">${esc(nome(a))}</span></td><td class="l">${esc(sr(a.setor))}</td><td class="n">${fB(r.price)}${chg}</td><td class="n">${fB(r.pt)}</td><td>${bar(r.desc)}</td><td class="n">${fP(r.dy, 2)}</td><td class="n">${fP(a.dy_medio, 2)}</td><td class="n">${fN(r.pl, 1)}</td><td class="l">${al}</td></tr>`;
+  }).join("");
+  $("tbl").innerHTML = `<table><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table>`;
+  const n = R.filter((x) => x.r.desc > 0).length;
+  $("tfoot").textContent = `${R.length} papéis · ${n} abaixo do preço teto com DY mínimo de ${fP(dyMin(), 1)}. Clique numa linha para ver a empresa.`;
+}
+$("tbl").addEventListener("click", (e) => { const s = e.target.closest("button[data-s]"); if (s) { const k = s.dataset.s; S.sort = [k, S.sort[0] === k ? -S.sort[1] : (["tk", "setor"].includes(k) ? 1 : -1)]; st.set("sort", S.sort); table(); return; } const tr = e.target.closest("tr[data-tk]"); if (tr) pick(tr.dataset.tk, true); });
+$("tbl").addEventListener("keydown", (e) => { const tr = e.target.closest("tr[data-tk]"); if (tr && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); pick(tr.dataset.tk, true); } });
+$("grp").addEventListener("click", (e) => { const b = e.target.closest("button[data-g]"); if (!b) return; S.g = b.dataset.g; for (const x of $("grp").children) x.setAttribute("aria-pressed", String(x === b)); table(); });
+$("setor").addEventListener("change", (e) => { S.setor = e.target.value; table(); });
+$("q").addEventListener("input", (e) => { S.q = e.target.value; table(); });
+$("uma").addEventListener("change", (e) => { S.uma = e.target.checked; st.set("uma", S.uma); table(); strips(); });
+$("dy").addEventListener("input", (e) => { S.dy = parseFloat(e.target.value) / 100; st.set("dy", S.dy); render(); });
+$("dyr").addEventListener("click", () => { S.dy = null; st.set("dy", null); render(); });
+
+/* ---------- empresa ---------- */
+function resumo(t) {
+  const L = esc(t).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").split(/\n+/).map((l) => l.trim()).filter(Boolean);
+  let h = "", li = false;
+  for (const l of L) {
+    const hh = l.match(/^#{1,4}\s+(.*)$/), m = l.match(/^[-•*]\s+(.*)$/);
+    if (hh) { if (li) { h += "</ul>"; li = false; } h += `<h4>${hh[1]}</h4>`; }
+    else if (m) { if (!li) { h += "<ul>"; li = true; } h += `<li>${m[1]}</li>`; }
+    else { if (li) { h += "</ul>"; li = false; } h += `<p>${l}</p>`; }
+  }
+  return h + (li ? "</ul>" : "");
+}
+function fontes(fs) { return (fs || []).filter((f) => safe(f.url)).slice(0, 6).map((f) => { let h = ""; try { h = new URL(f.url).hostname.replace(/^www\./, ""); } catch {} return `<a href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${f.tipo ? esc(f.tipo) + ": " : ""}${esc(h)}</a>`; }).join(" · "); }
+function empresas() { const m = new Map(); for (const a of [...S.A].sort((x, y) => (x.ordem || 0) - (y.ordem || 0))) { const e = em(a.tk); if (!m.has(e)) m.set(e, { e, nome: nome(a), setor: a.setor, tks: [] }); m.get(e).tks.push(a.tk); } return [...m.values()].sort((x, y) => x.nome.localeCompare(y.nome, "pt-BR")); }
+function company() {
+  const E = empresas(), e = E.find((x) => x.e === S.sel);
+  if (!e) { $("co").innerHTML = '<div class="empty">Escolha uma empresa no ranking.</div>'; return; }
+  const R = all().filter((x) => em(x.a.tk) === e.e).sort((x, y) => (y.r.desc ?? -9) - (x.r.desc ?? -9));
+  const { a, r } = R[0];
+  const N = S.D.noticias?.[e.e] || {}, Rs = S.D.resumos?.[e.e];
+  const it = (d, m, t, l) => { const u = safe(l); return `<div class="it"><span class="m"><span class="n">${fD(d)}</span> · ${esc(m)}</span>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(t)}</a>` : esc(t)}</div>`; };
+  const nots = (N.noticias || []).slice(0, 5), fat = (N.fatos || []).slice(0, 4);
+  const ref = e.tks.find((t) => /11$/.test(t)) || e.tks.find((t) => /4$/.test(t)) || e.tks[0];
+  const q = `"${e.nome.replace(/\s*\(.*\)$/, "")}" OR ${ref}`;
+  const links = [];
+  if (safe(N.site)) links.push([N.site, "Site de RI"]);
+  links.push([`https://news.google.com/search?q=${encodeURIComponent(q)}&hl=pt-BR&gl=BR&ceid=BR%3Apt-419`, "Google Notícias"], [`https://statusinvest.com.br/acoes/${ref.toLowerCase()}`, "Status Invest"], [`https://investidor10.com.br/acoes/${ref.toLowerCase()}/`, "Investidor10"]);
+  const others = R.length > 1 ? ` · ${R.slice(1).map((x) => `${esc(x.a.tk)} ${fP(x.r.desc, 0)}`).join(" · ")}` : "";
+  $("co").innerHTML = `<div class="co">
+    <div class="co-h"><div><h2>${esc(e.nome)}</h2><p>${esc(sr(e.setor))} · ${a.grupo === "BESST" ? "BESST" : "Commodities"} · ${esc(e.tks.join(", "))}</p></div>
+      <label class="ctl" for="cosel"><span class="mut">Empresa</span><select id="cosel">${E.map((x) => `<option value="${esc(x.e)}" ${x.e === e.e ? "selected" : ""}>${esc(x.nome)}</option>`).join("")}</select></label></div>
+    <div>
+      <div class="kp"><div><span>${esc(a.tk)}</span><b>${fB(r.price)}</b></div><div><span>Preço teto</span><b>${fB(r.pt)}</b></div><div><span>Desconto</span><b class="${r.desc >= 0 ? "up" : "dn"}">${fP(r.desc, 0)}</b></div><div><span>DY projetado</span><b>${fP(r.dy, 1)}</b></div></div>
+      <p class="sm mut" style="margin-top:10px">${a.modelo === "POLITICA" ? `Payout da política ${fP(a.payout, 0)}` : `Payout 12 meses <b>${fP(a.payout_12m, 0)}</b> · mediano 3 anos ${fP(a.payout, 0)} · média 6 anos ${fP(a.payout_media, 0)}`} · P/L ${fN(r.pl, 1)} (médio ${fN(a.pl_medio, 1)}) · DY médio 6 anos ${fP(a.dy_medio, 1)}${others}</p>
+      ${r.al.length ? `<div class="tags">${r.al.map(([t, b]) => `<span class="tag ${b ? "bad" : ""}">${esc(t)}</span>`).join("")}</div>` : ""}
+      <div class="pan">${Rs ? resumo(Rs.texto) + `<p class="disc">${Rs.referencia ? `Dados de ${esc(Rs.referencia)} · ` : ""}panorama de ${fDT(Rs.gerado_em)}${fontes(Rs.fontes) ? ` · Fontes: ${fontes(Rs.fontes)}` : ""}. Texto montado por IA a partir das fontes citadas; confira nelas.</p>` : '<p class="mut">Ainda não há panorama publicado para esta empresa.</p>'}</div>
+    </div>
+    <aside class="side">
+      <h3>Manchetes recentes</h3>${nots.length ? nots.map((n) => it(n.data, n.fonte, n.titulo, n.link)).join("") : '<p class="empty">Nenhuma manchete nos últimos 14 dias.</p>'}
+      <h3>Documentos na CVM</h3>${fat.length ? fat.map((f) => it(f.data, f.categoria, f.assunto, f.link)).join("") : '<p class="empty">Nenhum documento recente.</p>'}
+      <div class="lk">${links.map(([u, t]) => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(t)} ↗</a>`).join("")}</div>
+    </aside></div>`;
+  $("cosel").addEventListener("change", (ev) => pick(ev.target.value, false));
+  method(a, r);
+}
+function method(a, r) {
+  const pol = a.modelo === "POLITICA";
+  $("mex").textContent = `A conta abaixo usa os números de ${a.tk} (${nome(a)}), o papel em foco. Troque a empresa no ranking ou no gráfico.`;
+  $("eq").innerHTML = `
+    <div class="st"><div class="f">${pol ? "(Consenso − CAPEX) por ação × payout da política" : "Lucro de consenso por ação × payout de 12 meses"}</div><span class="r n">${fB(r.div)}</span><p>${fB(a.div_base)} × ${fP(r.pv, 0)} = dividendo projetado por ação para os próximos 12 meses.</p></div>
+    <div class="st"><div class="f">Dividendo projetado ÷ DY mínimo</div><span class="r n">${fB(r.pt)}</span><p>${fB(r.div)} ÷ ${fP(dyMin(), 1)} = preço teto: o máximo a pagar para receber o DY mínimo.</p></div>
+    <div class="st"><div class="f">1 − cotação ÷ preço teto</div><span class="r n ${r.desc >= 0 ? "" : "dn"}">${fP(r.desc, 1)}</span><p>1 − ${fB(r.price)} ÷ ${fB(r.pt)}. Positivo: a cotação está abaixo do preço teto.</p></div>`;
+}
+function pick(tk, go) {
+  S.sel = em(tk); st.set("sel", S.sel);
+  company(); table(); draw(); strips();
+  if (go) $("empresa").scrollIntoView({ block: "start" });
+}
+
+/* ---------- setores ---------- */
+const MET = [
+  ["desc", "Desconto ao preço teto", (x) => x.r.desc, (v) => fP(v, 0), 1],
+  ["dy", "DY projetado", (x) => x.r.dy, (v) => fP(v, 1)],
+  ["dym", "DY médio (6 anos)", (x) => x.a.dy_medio, (v) => fP(v, 1)],
+  ["pl", "P/L (12 meses)", (x) => x.r.pl, (v) => fN(v, 1) + "×"],
+  ["pvp", "P/VP", (x) => x.r.pvp, (v) => fN(v, 2) + "×"],
+  ["roe", "ROE (12 meses)", (x) => x.r.roe, (v) => fP(v, 1)],
+];
+$("met").innerHTML = MET.map(([k, t]) => `<option value="${k}">${t}</option>`).join("");
+$("met").addEventListener("change", (e) => { S.met = e.target.value; st.set("met", S.met); strips(); });
+function strips() {
+  const M = MET.find((m) => m[0] === S.met) || MET[0]; $("met").value = M[0];
+  const R = umaPor(all()).map((x) => ({ x, v: M[2](x) })).filter((o) => isN(o.v));
+  if (!R.length) { $("strips").innerHTML = '<div class="empty">Sem dados.</div>'; return; }
+  const vs = R.map((o) => o.v).sort((a, b) => a - b), q = (p) => vs[Math.round(p * (vs.length - 1))];
+  const iq = q(0.75) - q(0.25);
+  let lo = Math.max(vs[0], q(0.25) - 2.5 * iq), hi = Math.min(vs[vs.length - 1], q(0.75) + 2.5 * iq);
+  if (lo > 0 && M[4]) lo = 0;
+  if (M[4]) { lo = Math.max(lo, -1); hi = Math.min(hi, 1); }
+  const pad = (hi - lo) * 0.06 || 0.1; lo -= pad; hi += pad;
+  const P = (v) => ((Math.max(lo, Math.min(hi, v)) - lo) / (hi - lo)) * 100;
+  const grp = new Map(); for (const o of R) { const s = o.x.a.setor || "Outros"; if (!grp.has(s)) grp.set(s, []); grp.get(s).push(o); }
+  const G = [...grp.entries()].map(([s, L]) => ({ s, L, m: med(L.map((o) => o.v)) })).sort((a, b) => b.m - a.m);
+  $("seh").textContent = M[4] ? `${sr(G[0].s)} tem o maior desconto mediano ao preço teto` : `${M[1]} por setor`;
+  const ticks = []; const step = niceStep(hi - lo); for (let t = Math.ceil(lo / step) * step; t <= hi; t += step) ticks.push(t);
+  const ax = `<div class="axis" aria-hidden="true"><span></span><div>${ticks.map((t) => `<span style="left:${P(t)}%">${M[3](t)}</span>`).join("")}</div><span></span></div>`;
+  $("strips").innerHTML = `<div class="strips">${G.map(({ s, L, m }) => `<div class="sr"><div class="nm2">${esc(sr(s))}<small>${L.length} ${L.length > 1 ? "papéis" : "papel"}</small></div><div class="tr">${lo < 0 && hi > 0 ? `<span class="z" style="left:${P(0)}%"></span>` : ""}${L.map((o) => `<button type="button" class="${o.x.a.grupo !== "BESST" ? "cm" : ""} ${em(o.x.a.tk) === S.sel ? "on" : ""}" style="left:${P(o.v)}%" data-tk="${esc(o.x.a.tk)}" title="${esc(`${o.x.a.tk} · ${nome(o.x.a)}: ${M[3](o.v)}`)}" aria-label="${esc(`${o.x.a.tk}: ${M[3](o.v)}`)}"></button>`).join("")}<span class="md" style="left:${P(m)}%"></span></div><div class="v">${esc(M[3](m))}</div></div>`).join("")}</div>${ax}`;
+}
+function niceStep(span) { const r = span / (innerWidth < 600 ? 3 : 5), p = 10 ** Math.floor(Math.log10(r)), n = r / p; return (n < 1.5 ? 1 : n < 3 ? 2 : n < 7 ? 5 : 10) * p; }
+$("strips").addEventListener("click", (e) => { const b = e.target.closest("button[data-tk]"); if (b) pick(b.dataset.tk, true); });
+
+/* ---------- geral ---------- */
+function render() {
+  const pd = S.D?.params?.dy_min ?? 0.06;
+  $("dy").value = String(+(dyMin() * 100).toFixed(1));
+  $("dyo").textContent = fP(dyMin(), 1);
+  $("dyr").hidden = !(isN(S.dy) && Math.abs(S.dy - pd) > 1e-9);
+  if (!S.D) return;
+  hero(all()); table(); company(); strips();
+}
+$("uma").checked = !!S.uma;
+render();
+fetch("dados.json", { cache: "no-store" })
+  .then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+  .then((d) => {
+    S.D = d; S.A = Object.entries(d.ativos || {}).map(([tk, a]) => ({ ...a, tk }));
+    const sets = [...new Set(S.A.map((a) => a.setor || "Outros"))].sort((a, b) => sr(a).localeCompare(sr(b), "pt-BR"));
+    $("setor").innerHTML = '<option value="">Todos</option>' + sets.map((s) => `<option value="${esc(s)}">${esc(sr(s))}</option>`).join("");
+    const saved = st.get("sel", null);
+    if (saved && S.A.some((a) => em(a.tk) === saved)) S.sel = saved;
+    else { const b = all().filter((x) => x.a.grupo === "BESST" && isN(x.r.desc)).sort((x, y) => y.r.desc - x.r.desc)[0]; S.sel = b ? em(b.a.tk) : null; }
+    const s = d.status || {};
+    $("upd").textContent = `Cotações de ${fD(s.cotacoes_ref)} · balanços até ${s.contabil_ate ? fD(s.contabil_ate + "-01").slice(3) : "–"} · dados publicados em ${fDT(d.publicado_em)}.`;
+    render();
+  })
+  .catch(() => {
+    $("dek").textContent = "Não foi possível carregar os dados. Tente abrir a página de novo em instantes.";
+    $("tbl").innerHTML = $("co").innerHTML = '<div class="empty">Os dados não carregaram.</div>';
+  });
+}
+</script>
+</body>
+</html>
