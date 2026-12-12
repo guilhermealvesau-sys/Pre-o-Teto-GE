@@ -26201,6 +26201,24 @@
    "pagamento": "2026-12-07",
    "ano_ref": 2026,
    "referente": "1º Semestre/2026"
+  },
+  {
+   "classe": "ON",
+   "tipo": "JCP",
+   "valor": 0.302575,
+   "data_com": "2026-12-10",
+   "pagamento": "2026-12-22",
+   "ano_ref": 2026,
+   "referente": "Anual/2026"
+  },
+  {
+   "classe": "PN",
+   "tipo": "JCP",
+   "valor": 0.302575,
+   "data_com": "2026-12-10",
+   "pagamento": "2026-12-22",
+   "ano_ref": 2026,
+   "referente": "Anual/2026"
   }
  ],
  "ITSA": [
