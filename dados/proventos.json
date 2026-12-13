@@ -644,18 +644,18 @@
    "tipo": "JCP",
    "valor": 1.532,
    "data_com": "2025-12-29",
-   "pagamento": "2026-02-11",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "2º Semestre/2025"
+   "referente": ""
   },
   {
    "classe": "PN",
    "tipo": "JCP",
    "valor": 1.168,
    "data_com": "2026-06-29",
-   "pagamento": "2026-08-12",
+   "pagamento": null,
    "ano_ref": 2026,
-   "referente": "1º Semestre/2026"
+   "referente": ""
   }
  ],
  "ALUP": [
@@ -1312,7 +1312,7 @@
    "tipo": "DIVIDENDO",
    "valor": 0.07,
    "data_com": "2026-11-12",
-   "pagamento": "2027-01-04",
+   "pagamento": "2027-01-05",
    "ano_ref": 2026,
    "referente": "3º Trimestre/2026"
   },
@@ -1321,7 +1321,7 @@
    "tipo": "DIVIDENDO",
    "valor": 0.07,
    "data_com": "2026-11-12",
-   "pagamento": "2027-01-04",
+   "pagamento": "2027-01-05",
    "ano_ref": 2026,
    "referente": "3º Trimestre/2026"
   }
@@ -19416,7 +19416,7 @@
    "tipo": "DIVIDENDO",
    "valor": 3.731536204,
    "data_com": "2026-04-29",
-   "pagamento": "2026-12-31",
+   "pagamento": "2026-12-22",
    "ano_ref": 2026,
    "referente": "Anual/2025"
   }
@@ -51447,27 +51447,27 @@
    "tipo": "DIVIDENDO",
    "valor": 1.244102486,
    "data_com": "2025-12-11",
-   "pagamento": "2026-01-07",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "2º Semestre/2025"
+   "referente": ""
   },
   {
    "classe": "ON",
    "tipo": "DIVIDENDO",
    "valor": 0.768133538,
    "data_com": "2025-12-11",
-   "pagamento": "2026-03-04",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "2º Semestre/2025"
+   "referente": ""
   },
   {
    "classe": "ON",
    "tipo": "JCP",
    "valor": 1.569535033,
    "data_com": "2025-12-11",
-   "pagamento": "2026-03-04",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "2º Semestre/2025"
+   "referente": ""
   },
   {
    "classe": "ON",
