@@ -12,7 +12,8 @@ import zipfile
 from datetime import date
 from pathlib import Path
 
-ANO = date.today().year
+HOJE = date(2026, 11, 30)  # data de referência fixa: os dados abaixo são fictícios e o resultado não pode depender do dia da execução
+ANO = HOJE.year
 TMP = Path(tempfile.mkdtemp(prefix="coletor_teste_"))
 
 import coletor.util as util  # noqa: E402
@@ -21,6 +22,17 @@ util.CACHE = TMP / "cache"
 util.CACHE.mkdir()
 
 from coletor import avisos, b3, bcb, cvm, indicadores, main, noticias  # noqa: E402
+
+
+class DataFixa(date):
+    """date cujo today() é a data de referência do teste."""
+    @classmethod
+    def today(cls):
+        return HOJE
+
+
+for _m in (avisos, b3, bcb, cvm, indicadores, main):
+    _m.date = DataFixa
 
 EMP = {  # cnpj, cd_cvm, razão social, ações ON/PN por ano (None = constante)
     "TAEE": ("07.859.971/0001-30", "20257", "TRANSMISSORA ALIANCA DE ENERGIA ELETRICA S.A.", 590e6, 443e6),
@@ -256,6 +268,7 @@ def teste_acoes_hoje():
 
 
 def main_teste():
+    global HOJE
     teste_proventos_parcelas()
     teste_acoes_hoje()
     arq = fixtures()
@@ -326,6 +339,12 @@ def main_teste():
     print("ok  VALE3 sem dados é sinalizado")
     # payout 12 meses: um dividendo de junho (0,5) e um JCP de dezembro (0,2) em qualquer janela de 365 dias
     ok("TAEE payout 12M", t11["payout_12m"], 0.7 * 1033 / 1100)
+    # depois de 15/12, o JCP do ano (0,2) já é pago na base nova da PETR (desdobramento de 01/10): só o dividendo de junho é ÷2
+    ref, HOJE = HOJE, date(ANO, 12, 16)
+    D = main.completo()["ativos"]
+    HOJE = ref
+    ok("PETR payout 12M com provento posterior ao desdobramento", D["PETR4"]["payout_12m"], (0.5 / 2 + 0.2) * 26000 / 95000)
+    ok("TAEE payout 12M igual depois de 15/12", D["TAEE11"]["payout_12m"], 0.7 * 1033 / 1100)
     # avisos: a primeira varredura grava o histórico sem disparar; um documento novo depois dispara
     main.RAIZ = TMP
     n1 = main.verificar_avisos()
