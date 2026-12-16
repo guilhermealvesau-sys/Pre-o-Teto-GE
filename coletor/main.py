@@ -9,11 +9,12 @@ e dados/noticias.json (manchetes do Google Notícias).
 from __future__ import annotations
 
 import sys
+import zipfile
 from datetime import date, datetime, timedelta, timezone
 
 import pandas as pd
 
-from . import avisos, b3, bcb, cvm, indicadores, noticias
+from . import avisos, b3, bcb, cvm, indicadores, manter, noticias
 from .util import RAIZ, ler_json, log, salvar_json
 
 CFG = RAIZ / "config"
@@ -68,6 +69,12 @@ def completo() -> dict:
     hoje = date.today()
     a = _ativos()
     emp_cfg = pd.read_csv(CFG / "empresas.csv", dtype=str).fillna("")
+    # coleta anterior: cada empresa volta para ela se a B3 ou a CVM falhar (nada é gravado antes do fim)
+    ant = {"base": ler_json(DADOS / "base.json", {}) or {}, "proventos": ler_json(DADOS / "proventos.json", {}) or {},
+           "precos": ler_json(DADOS / "precos_anuais.json", {}) or {}}
+    mapa_p = DADOS / "mapa_cvm.csv"
+    mapa_ant = pd.read_csv(mapa_p, dtype=str) if mapa_p.exists() else None
+    falhas: dict[str, list[str]] = {}
 
     # 1) quem é quem: o cadastro da B3 informa o código CVM e o nome de pregão de cada emissor
     pregao, sites = {}, {}
@@ -89,8 +96,7 @@ def completo() -> dict:
         else:
             log.warning("B3: emissor %s não encontrado no cadastro da bolsa", e["emissor"])
     cad = cvm.cadastro()
-    mapa = cvm.resolver(emp_cfg, cad)
-    mapa.to_csv(DADOS / "mapa_cvm.csv", index=False)
+    mapa = manter.completar_mapa(cvm.resolver(emp_cfg, cad), mapa_ant)
     pend = mapa[mapa["cnpj"].isna()]
     for r in pend.itertuples():
         log.warning("CVM: %s sem correspondência única (%s)", r.emissor, r.candidatos or "nenhum candidato")
@@ -103,6 +109,8 @@ def completo() -> dict:
         except Exception as e:  # noqa: BLE001
             log.warning("B3: dados complementares de %s falharam: %s", em, e)
             bloco = {}
+        if not bloco:  # sem os desdobramentos e bonificações, proventos e preços ficariam na base errada
+            falhas.setdefault(em, []).append("dados complementares da B3 indisponíveis")
         fatores[em] = b3.eventos_acoes(bloco)
         acoes_b3[em] = b3.acoes_b3(bloco)
         try:
@@ -110,7 +118,6 @@ def completo() -> dict:
         except Exception as e:  # noqa: BLE001
             log.warning("B3: proventos de %s falharam: %s", em, e)
             prov[em] = []
-    salvar_json(DADOS / "proventos.json", prov)
 
     # 2) contábeis (bancos: demonstração individual, padrão Banco Central, como nos releases)
     col = emp_cfg.set_index("emissor").get("demonstracao")
@@ -135,7 +142,6 @@ def completo() -> dict:
         for old in olds:
             for y, v in hist.get(old, {}).items():
                 hist.setdefault(tk, {}).setdefault(y, {**v, "codigo": old})
-    salvar_json(DADOS / "precos_anuais.json", hist)
 
     # 3b) composição do capital informada em milhares: confere pelo P/VP com o preço de mercado
     for em, e in emps.items():
@@ -173,6 +179,17 @@ def completo() -> dict:
                                      "ptax": px[0], "fonte": "CVM – balanço (empréstimos, financiamentos e arrendamentos)"}
         except Exception as e:  # noqa: BLE001
             log.warning("PTAX da data do balanço indisponível: %s", e)
+
+    # 7) empresas com falha na B3 ou na CVM ficam com os últimos dados bons
+    tks = {em: list(g["ticker"]) for em, g in a.groupby("emissor", sort=False)}
+    mantidas = manter.aplicar({"base": base, "proventos": prov, "precos": hist}, ant, tks, falhas,
+                              {em: [o for tk in lst for o in antigos[tk]] for em, lst in tks.items()})
+    if mantidas:
+        print(f"::warning::Dados anteriores mantidos por falha na B3 ou na CVM: {', '.join(mantidas)}")
+
+    mapa.to_csv(mapa_p, index=False)
+    salvar_json(DADOS / "proventos.json", prov)
+    salvar_json(DADOS / "precos_anuais.json", hist)
     salvar_json(DADOS / "base.json", base)
     _relatorio(base, mapa, {k: e.conta_lucro or "" for k, e in emps.items()})
     return base
@@ -265,7 +282,11 @@ if __name__ == "__main__":
     modo = sys.argv[1] if len(sys.argv) > 1 else "diario"
     DADOS.mkdir(exist_ok=True)
     if modo == "completo":
-        completo()
+        try:
+            completo()
+        except (RuntimeError, zipfile.BadZipFile) as e:  # CVM ou B3 fora do ar: a base anterior fica como está
+            log.warning("coleta completa interrompida; base anterior mantida: %s", e)
+            print("::warning::Coleta completa interrompida por falha na CVM ou na B3; a base anterior foi mantida")
     diario()
     verificar_avisos()
     atualizar_noticias()

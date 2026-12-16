@@ -21,7 +21,7 @@ import coletor.util as util  # noqa: E402
 util.CACHE = TMP / "cache"
 util.CACHE.mkdir()
 
-from coletor import avisos, b3, bcb, cvm, indicadores, main, noticias  # noqa: E402
+from coletor import avisos, b3, bcb, cvm, indicadores, main, manter, noticias  # noqa: E402
 
 
 class DataFixa(date):
@@ -267,10 +267,39 @@ def teste_acoes_hoje():
     print("ok  ações: desdobramento depois do formulário multiplica as ações")
 
 
+def teste_manter():
+    """Falha parcial da B3 (erro, resposta vazia ou incompleta) mantém a empresa inteira como na coleta anterior."""
+    cheio = lambda x: {"qtd_mi": x, "lucro12m_mi": x, "vpa": x, "div_medio6": x, "dy_medio": x, "avisos": []}  # noqa: E731
+    vazio = {"qtd_mi": 2, "lucro12m_mi": 2, "vpa": 2, "avisos": ["sem proventos na B3 para a janela"]}
+    ant = {"base": {"gerado_em": "2026-12-13T10:00:00+00:00", "sites": {"A": "x"}, "petrobras": {"ref": "r"},
+                    "ativos": {"A3": cheio(1), "B3": cheio(1), "C3": cheio(1), "D3": dict(vazio), "E3": {**cheio(1), "payout": 1}}},
+           "proventos": {e: [1] * 10 for e in "ABCE"}, "precos": {"A3": {"2025": 1}, "A9": {"2025": 1}}}
+    novo = {"base": {"gerado_em": "2026-12-16T10:00:00+00:00", "sites": {},
+                     "ativos": {"A3": dict(vazio), "B3": cheio(2), "C3": cheio(2), "D3": dict(vazio), "E3": cheio(2)}},
+            "proventos": {"A": [], "B": [1] * 11, "C": [1] * 10, "D": [], "E": [1] * 10}, "precos": {"A3": {"2025": 2}, "A9": {"2025": 2}}}
+    tks = {e: [e + "3"] for e in "ABCDE"}
+    m = manter.aplicar(novo, ant, tks, {"C": ["dados complementares da B3 indisponíveis"], "D": ["erro"]}, {"A": ["A9"]})
+    at = novo["base"]["ativos"]
+    assert set(m) == {"A", "C"}, m  # A: resposta vazia; C: erro; D: a anterior também era incompleta; E: só perdeu o payout
+    assert at["A3"]["dy_medio"] == 1 and at["B3"]["dy_medio"] == 2 and at["C3"]["dy_medio"] == 1 and at["E3"]["dy_medio"] == 2, at
+    assert len(novo["proventos"]["A"]) == 10 and novo["precos"] == ant["precos"], novo
+    assert novo["base"]["sites"] == {"A": "x"} and novo["base"]["petrobras"] == {"ref": "r"}
+    assert at["A3"]["avisos"] == ["mantidos os dados de 13/12/2026: falha na coleta da B3 ou da CVM"], at["A3"]
+    # segunda falha seguida: a data continua a da última coleta boa e o aviso não se repete
+    n2 = {"base": {"ativos": {tk: {} for tk in at}}, "proventos": {}, "precos": {}}
+    manter.aplicar(n2, novo, tks, {})
+    assert n2["base"]["ativos"]["A3"] == at["A3"], n2["base"]["ativos"]["A3"]
+    # a fonte volta: valem os dados novos
+    n3 = {"base": {"ativos": {tk: cheio(3) for tk in at}}, "proventos": {e: [1] * 12 for e in "ABCDE"}, "precos": {}}
+    assert manter.aplicar(n3, n2, tks, {}) == {} and n3["base"]["ativos"]["A3"]["dy_medio"] == 3
+    print("ok  falha na B3 ou na CVM: a empresa fica com os últimos dados bons, com aviso e data")
+
+
 def main_teste():
     global HOJE
     teste_proventos_parcelas()
     teste_acoes_hoje()
+    teste_manter()
     arq = fixtures()
 
     def fake_baixar(url, destino=None, **kw):
@@ -345,6 +374,18 @@ def main_teste():
     HOJE = ref
     ok("PETR payout 12M com provento posterior ao desdobramento", D["PETR4"]["payout_12m"], (0.5 / 2 + 0.2) * 26000 / 95000)
     ok("TAEE payout 12M igual depois de 15/12", D["TAEE11"]["payout_12m"], 0.7 * 1033 / 1100)
+    # B3 fora do ar (cadastro, dados complementares e proventos): a coleta inteira repete os indicadores anteriores
+    antes = json.loads((main.DADOS / "base.json").read_text())["ativos"]
+    mapa_antes = (main.DADOS / "mapa_cvm.csv").read_text()
+    get_ok, b3.get_json = b3.get_json, lambda url, **kw: None
+    depois = main.completo()["ativos"]
+    b3.get_json = get_ok
+    for tk in ("TAEE11", "ITUB4", "PETR4"):
+        dif = {k for k in antes[tk] if k != "avisos" and antes[tk][k] != depois[tk].get(k)}
+        assert not dif and depois[tk]["mantido_de"] and "mantidos os dados" in depois[tk]["avisos"][-1], (tk, dif)
+    assert (main.DADOS / "mapa_cvm.csv").read_text() == mapa_antes
+    assert "mantido_de" not in main.completo()["ativos"]["TAEE11"]
+    print("ok  B3 fora do ar: indicadores anteriores mantidos; na coleta seguinte voltam os novos")
     # avisos: a primeira varredura grava o histórico sem disparar; um documento novo depois dispara
     main.RAIZ = TMP
     n1 = main.verificar_avisos()
