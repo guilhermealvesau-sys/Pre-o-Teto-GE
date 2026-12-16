@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16T13:27:21+00:00",
+ "atualizado_em": "2026-12-16T19:33:08+00:00",
  "fonte": "CVM – documentos eventuais (IPE)",
  "ultimo_documento": "2026-12-11",
  "por_emissor": {
@@ -251,6 +251,68 @@
     "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1557133&numSequencia=1081839&numVersao=1"
    }
   ],
+  "CMIG": [
+   {
+    "data": "2026-12-11",
+    "categoria": "Fato Relevante",
+    "assunto": "CEMIG divulga plano de investimentos de R$ 40,5 bilhões para 2027/2031",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600128&numSequencia=1124834&numVersao=1"
+   },
+   {
+    "data": "2026-12-10",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Dividendos/Juros sobre Capital Próprio",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599589&numSequencia=1124295&numVersao=1"
+   },
+   {
+    "data": "2026-12-03",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Cemig mantém a classificação \"A List\" no CDP",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596576&numSequencia=1121282&numVersao=1"
+   },
+   {
+    "data": "2026-12-02",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Alteração do Banco Escriturador",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596238&numSequencia=1120944&numVersao=1"
+   },
+   {
+    "data": "2026-11-30",
+    "categoria": "Fato Relevante",
+    "assunto": "Eleição de Presidente da CEMIG",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1595193&numSequencia=1119899&numVersao=1"
+   },
+   {
+    "data": "2026-11-13",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Apresentação 3ITR2026",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588998&numSequencia=1113704&numVersao=1"
+   },
+   {
+    "data": "2026-10-16",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Alteração do banco depositário do programa de ADRs",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1578029&numSequencia=1102735&numVersao=1"
+   },
+   {
+    "data": "2026-10-05",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Moodys's reafirma ratings da Cemig para \"AAA.br\"",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1574104&numSequencia=1098810&numVersao=1"
+   },
+   {
+    "data": "2026-09-23",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Indicação de Candidatos ao Conselho de Administração e pedido de Adoção do Voto Múltiplo",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1570992&numSequencia=1095698&numVersao=1"
+   },
+   {
+    "data": "2026-09-17",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Dividendos/Juros sobre Capital Próprio",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1569176&numSequencia=1093882&numVersao=1"
+   }
+  ],
   "ABCB": [
    {
     "data": "2026-12-11",
@@ -311,6 +373,68 @@
     "categoria": "Comunicado ao Mercado",
     "assunto": "Leilão de sobras de ações não subscritas",
     "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1569118&numSequencia=1093824&numVersao=1"
+   }
+  ],
+  "SBSP": [
+   {
+    "data": "2026-12-11",
+    "categoria": "Fato Relevante",
+    "assunto": "Novo plano de Recompra de Ações",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600092&numSequencia=1124798&numVersao=1"
+   },
+   {
+    "data": "2026-12-02",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Nota do CDP Index",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1595897&numSequencia=1120603&numVersao=1"
+   },
+   {
+    "data": "2026-12-01",
+    "categoria": "Fato Relevante",
+    "assunto": "Reajuste Tarifário 2027",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1595213&numSequencia=1119919&numVersao=1"
+   },
+   {
+    "data": "2026-12-01",
+    "categoria": "Fato Relevante",
+    "assunto": "Maiores detalhes sobre o Reajuste Tarifário 2027",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1595281&numSequencia=1119987&numVersao=1"
+   },
+   {
+    "data": "2026-11-26",
+    "categoria": "Fato Relevante",
+    "assunto": "Validação BAR 2025",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594223&numSequencia=1118929&numVersao=1"
+   },
+   {
+    "data": "2026-11-17",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Resultado do leilão de frações de ações",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590810&numSequencia=1115516&numVersao=1"
+   },
+   {
+    "data": "2026-11-17",
+    "categoria": "Fato Relevante",
+    "assunto": "Aprovação do pagamento de JCP",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590807&numSequencia=1115513&numVersao=3"
+   },
+   {
+    "data": "2026-11-12",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Leilão das frações de ações resultantes da incorporação da EMAE",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588827&numSequencia=1113533&numVersao=1"
+   },
+   {
+    "data": "2026-11-06",
+    "categoria": "Fato Relevante",
+    "assunto": "Aprovação do pagamento de JCP",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585623&numSequencia=1110329&numVersao=2"
+   },
+   {
+    "data": "2026-11-05",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Apresentação de Resultados 3T26",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584865&numSequencia=1109571&numVersao=1"
    }
   ],
   "ALUP": [
