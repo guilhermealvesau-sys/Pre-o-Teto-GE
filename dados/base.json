@@ -1,12 +1,12 @@
 {
- "gerado_em": "2026-12-13T10:08:34+00:00",
+ "gerado_em": "2026-12-16T13:27:18+00:00",
  "janela_anos": 6,
  "ativos": {
   "ABCB4": {
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "proventos da ON estimados pelos da PN (ON não negociada)"
+    "sem proventos na B3 para a janela"
    ],
    "qtd_mi": 258.292,
    "acoes_ref": "2026-09-30",
@@ -14,25 +14,19 @@
    "lucro12m_ate": "2026-09",
    "vpa": 29.1157,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 1.4416,
-   "dy_medio": 0.0745,
-   "pct_jcp": 1.0,
-   "payout_media6": 0.4453,
-   "payout": 0.4306,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.4071,
+   "payout_media": 0.0,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
-   "payout_12m": 0.6727,
-   "payout_12m_ate": "2026-12-13",
    "pl_medio": 5.383,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 0.1587,
-     "2021": 1.2542,
-     "2022": 1.397,
-     "2023": 1.577,
-     "2024": 1.645,
-     "2025": 2.618
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
     },
     "lucro_anual_mi": {
      "2020": 322.076,
@@ -52,37 +46,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 34.5,
+      "distribuido_mi": 0.0,
       "lucro_mi": 322.076,
       "acoes_on": 110795134.0,
       "acoes_pn": 106560401.0
      },
      "2021": {
-      "distribuido_mi": 276.0,
+      "distribuido_mi": 0.0,
       "lucro_mi": 572.173,
       "acoes_on": 113445475.0,
       "acoes_pn": 106647086.0
      },
      "2022": {
-      "distribuido_mi": 308.5,
+      "distribuido_mi": 0.0,
       "lucro_mi": 800.234,
       "acoes_on": 113445475.0,
       "acoes_pn": 107407332.0
      },
      "2023": {
-      "distribuido_mi": 366.7,
+      "distribuido_mi": 0.0,
       "lucro_mi": 851.582,
       "acoes_on": 119010510.0,
       "acoes_pn": 113539858.0
      },
      "2024": {
-      "distribuido_mi": 395.3,
+      "distribuido_mi": 0.0,
       "lucro_mi": 971.274,
       "acoes_on": 122961704.0,
       "acoes_pn": 117334193.0
      },
      "2025": {
-      "distribuido_mi": 631.4,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1002.0,
       "acoes_on": 122961704.0,
       "acoes_pn": 118201327.0
@@ -93,35 +87,28 @@
   "ALUP11": {
    "fator": 3,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "sem proventos na B3 para a janela"
+   ],
    "qtd_mi": 988.8806,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 1030.741,
    "lucro12m_ate": "2026-09",
    "vpa": 29.3317,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 1.1702,
-   "dy_medio": 0.0434,
-   "eventos_acoes": [
-    "2025-04-16: ×1.04"
-   ],
-   "pct_jcp": 0.0,
-   "payout_media6": 0.3728,
-   "payout": 0.4115,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.3962,
+   "payout_media": 0.0,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
-   "payout_12m": 0.3166,
-   "payout_12m_ate": "2026-12-13",
-   "pl_medio": 8.302,
+   "pl_medio": 8.346,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 0.6635,
-     "2021": 0.8077,
-     "2022": 1.1827,
-     "2023": 1.7308,
-     "2024": 1.3558,
-     "2025": 1.2808
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
     },
     "lucro_anual_mi": {
      "2020": 942.088,
@@ -132,46 +119,46 @@
      "2025": 1215.559
     },
     "preco_medio_ano": {
-     "2020": 23.9379,
-     "2021": 24.4457,
-     "2022": 25.5972,
-     "2023": 27.4517,
-     "2024": 28.6777,
-     "2025": 29.9124
+     "2020": 24.8954,
+     "2021": 25.4235,
+     "2022": 26.621,
+     "2023": 28.5497,
+     "2024": 29.8248,
+     "2025": 30.231
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 202.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 942.088,
       "acoes_on": 596955970.0,
       "acoes_pn": 282155299.0
      },
      "2021": {
-      "distribuido_mi": 246.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1115.401,
       "acoes_on": 596955970.0,
       "acoes_pn": 282155299.0
      },
      "2022": {
-      "distribuido_mi": 360.4,
+      "distribuido_mi": 0.0,
       "lucro_mi": 918.466,
       "acoes_on": 596955970.0,
       "acoes_pn": 282155299.0
      },
      "2023": {
-      "distribuido_mi": 548.6,
+      "distribuido_mi": 0.0,
       "lucro_mi": 694.063,
       "acoes_on": 620834207.0,
       "acoes_pn": 293441497.0
      },
      "2024": {
-      "distribuido_mi": 446.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1086.09,
       "acoes_on": 645667575.0,
       "acoes_pn": 305179157.0
      },
      "2025": {
-      "distribuido_mi": 422.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1215.559,
       "acoes_on": 671494278.0,
       "acoes_pn": 317386323.0
@@ -184,7 +171,7 @@
    "janela": "2020-2025",
    "avisos": [
     "composição do capital informada em milhares (corrigida)",
-    "3 devolução(ões) de capital fora das médias"
+    "sem proventos na B3 para a janela"
    ],
    "qtd_mi": 408.974,
    "acoes_ref": "2026-09-30",
@@ -192,25 +179,19 @@
    "lucro12m_ate": "2026-09",
    "vpa": 28.4151,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 1.0012,
-   "dy_medio": 0.0838,
-   "pct_jcp": 0.9128,
-   "payout_media6": 0.425,
-   "payout": 0.4311,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.4282,
+   "payout_media": 0.0,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
-   "payout_12m": 0.3519,
-   "payout_12m_ate": "2026-12-13",
    "pl_medio": 5.498,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 0.6569,
-     "2021": 0.9539,
-     "2022": 0.8814,
-     "2023": 0.9173,
-     "2024": 0.9949,
-     "2025": 1.603
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
     },
     "lucro_anual_mi": {
      "2020": 727.476,
@@ -230,37 +211,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 268.6,
+      "distribuido_mi": 0.0,
       "lucro_mi": 727.476,
       "acoes_on": 205065000.0,
       "acoes_pn": 203909000.0
      },
      "2021": {
-      "distribuido_mi": 390.1,
+      "distribuido_mi": 0.0,
       "lucro_mi": 948.535,
       "acoes_on": 205065000.0,
       "acoes_pn": 203909000.0
      },
      "2022": {
-      "distribuido_mi": 360.5,
+      "distribuido_mi": 0.0,
       "lucro_mi": 714.934,
       "acoes_on": 205065000.0,
       "acoes_pn": 203909000.0
      },
      "2023": {
-      "distribuido_mi": 375.1,
+      "distribuido_mi": 0.0,
       "lucro_mi": 870.104,
       "acoes_on": 205065000.0,
       "acoes_pn": 203909000.0
      },
      "2024": {
-      "distribuido_mi": 406.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": 915.576,
       "acoes_on": 205065000.0,
       "acoes_pn": 203909000.0
      },
      "2025": {
-      "distribuido_mi": 655.6,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1604.272,
       "acoes_on": 205065000.0,
       "acoes_pn": 203909000.0
@@ -272,7 +253,7 @@
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "1 devolução(ões) de capital fora das médias"
+    "sem proventos na B3 para a janela"
    ],
    "qtd_mi": 1941.2485,
    "acoes_ref": "2026-09-30",
@@ -280,25 +261,19 @@
    "lucro12m_ate": "2026-09",
    "vpa": 6.9433,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 2.6916,
-   "dy_medio": 0.0865,
-   "pct_jcp": 0.0,
-   "payout_media6": 0.8019,
-   "payout": 0.8672,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.8268,
+   "payout_media": 0.0,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
-   "payout_12m": 0.9698,
-   "payout_12m_ate": "2026-12-13",
    "pl_medio": 8.337,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 2.7861,
-     "2021": 0.997,
-     "2022": 1.9661,
-     "2023": 3.4862,
-     "2024": 2.6522,
-     "2025": 4.2623
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
     },
     "lucro_anual_mi": {
      "2020": 3850.771,
@@ -318,37 +293,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 5562.8,
+      "distribuido_mi": 0.0,
       "lucro_mi": 3850.771,
       "acoes_on": 1996634681.0,
       "acoes_pn": null
      },
      "2021": {
-      "distribuido_mi": 1990.7,
+      "distribuido_mi": 0.0,
       "lucro_mi": 3933.217,
       "acoes_on": 1996686529.0,
       "acoes_pn": null
      },
      "2022": {
-      "distribuido_mi": 3925.7,
+      "distribuido_mi": 0.0,
       "lucro_mi": 6196.415,
       "acoes_on": 1996726433.0,
       "acoes_pn": null
      },
      "2023": {
-      "distribuido_mi": 6891.8,
+      "distribuido_mi": 0.0,
       "lucro_mi": 7947.203,
       "acoes_on": 1976866668.0,
       "acoes_pn": null
      },
      "2024": {
-      "distribuido_mi": 5148.4,
+      "distribuido_mi": 0.0,
       "lucro_mi": 8703.353,
       "acoes_on": 1941186019.0,
       "acoes_pn": null
      },
      "2025": {
-      "distribuido_mi": 8274.0,
+      "distribuido_mi": 0.0,
       "lucro_mi": 9017.329,
       "acoes_on": 1941214909.0,
       "acoes_pn": null
@@ -360,36 +335,27 @@
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "ações atualizadas pelo cadastro da B3: aumento de capital (subscrição de 2026-09-04) ainda fora do formulário da CVM de 2026-09-30"
+    "sem proventos na B3 para a janela"
    ],
-   "qtd_mi": 11175.5648,
+   "qtd_mi": 10570.712,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 25664.362,
    "lucro12m_ate": "2026-09",
-   "vpa": 16.8649,
+   "vpa": 17.8299,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 0.9455,
-   "dy_medio": 0.0657,
-   "eventos_acoes": [
-    "2022-04-18: ×1.1"
-   ],
-   "pct_jcp": 1.0,
-   "payout_media6": 0.5316,
-   "payout": 0.5906,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.5532,
+   "payout_media": 0.0,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
-   "payout_12m": 0.671,
-   "payout_12m_ate": "2026-12-13",
-   "pl_medio": 8.494,
+   "pl_medio": 8.614,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 0.5843,
-     "2021": 0.8483,
-     "2022": 0.3794,
-     "2023": 1.5427,
-     "2024": 1.013,
-     "2025": 1.3056
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
     },
     "lucro_anual_mi": {
      "2020": 16546.577,
@@ -400,46 +366,46 @@
      "2025": 24549.089
     },
     "preco_medio_ano": {
-     "2020": 19.9486,
-     "2021": 18.6189,
-     "2022": 15.4295,
+     "2020": 21.9434,
+     "2021": 20.4808,
+     "2022": 15.8978,
      "2023": 13.2395,
      "2024": 12.5101,
      "2025": 13.4276
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 5962.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 16546.577,
       "acoes_on": 4427800000.0,
       "acoes_pn": 4407727000.0
      },
      "2021": {
-      "distribuido_mi": 9492.6,
+      "distribuido_mi": 0.0,
       "lucro_mi": 21945.688,
       "acoes_on": 4853085000.0,
       "acoes_pn": 4836449000.0
      },
      "2022": {
-      "distribuido_mi": 4252.7,
+      "distribuido_mi": 0.0,
       "lucro_mi": 20732.172,
       "acoes_on": 5346483000.0,
       "acoes_pn": 5328323000.0
      },
      "2023": {
-      "distribuido_mi": 17236.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": 15121.802,
       "acoes_on": 5330305000.0,
       "acoes_pn": 5311865000.0
      },
      "2024": {
-      "distribuido_mi": 11270.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 19085.448,
       "acoes_on": 5306461581.0,
       "acoes_pn": 5290521347.0
      },
      "2025": {
-      "distribuido_mi": 14498.7,
+      "distribuido_mi": 0.0,
       "lucro_mi": 24549.089,
       "acoes_on": 5296370781.0,
       "acoes_pn": 5280641247.0
@@ -451,36 +417,27 @@
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "ações atualizadas pelo cadastro da B3: aumento de capital (subscrição de 2026-09-04) ainda fora do formulário da CVM de 2026-09-30"
+    "sem proventos na B3 para a janela"
    ],
-   "qtd_mi": 11175.5648,
+   "qtd_mi": 10570.712,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 25664.362,
    "lucro12m_ate": "2026-09",
-   "vpa": 16.8649,
+   "vpa": 17.8299,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 1.0401,
-   "dy_medio": 0.0636,
-   "eventos_acoes": [
-    "2022-04-18: ×1.1"
-   ],
-   "pct_jcp": 1.0,
-   "payout_media6": 0.5316,
-   "payout": 0.5906,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.5532,
+   "payout_media": 0.0,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
-   "payout_12m": 0.671,
-   "payout_12m_ate": "2026-12-13",
-   "pl_medio": 9.988,
+   "pl_medio": 10.133,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 0.6427,
-     "2021": 0.9331,
-     "2022": 0.4174,
-     "2023": 1.6969,
-     "2024": 1.1143,
-     "2025": 1.4362
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
     },
     "lucro_anual_mi": {
      "2020": 16546.577,
@@ -491,46 +448,46 @@
      "2025": 24549.089
     },
     "preco_medio_ano": {
-     "2020": 21.7023,
-     "2021": 21.5056,
-     "2022": 18.5094,
+     "2020": 23.8725,
+     "2021": 23.6561,
+     "2022": 19.0738,
      "2023": 14.9994,
      "2024": 13.9815,
      "2025": 15.3968
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 5962.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 16546.577,
       "acoes_on": 4427800000.0,
       "acoes_pn": 4407727000.0
      },
      "2021": {
-      "distribuido_mi": 9492.6,
+      "distribuido_mi": 0.0,
       "lucro_mi": 21945.688,
       "acoes_on": 4853085000.0,
       "acoes_pn": 4836449000.0
      },
      "2022": {
-      "distribuido_mi": 4252.7,
+      "distribuido_mi": 0.0,
       "lucro_mi": 20732.172,
       "acoes_on": 5346483000.0,
       "acoes_pn": 5328323000.0
      },
      "2023": {
-      "distribuido_mi": 17236.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": 15121.802,
       "acoes_on": 5330305000.0,
       "acoes_pn": 5311865000.0
      },
      "2024": {
-      "distribuido_mi": 11270.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 19085.448,
       "acoes_on": 5306461581.0,
       "acoes_pn": 5290521347.0
      },
      "2025": {
-      "distribuido_mi": 14498.7,
+      "distribuido_mi": 0.0,
       "lucro_mi": 24549.089,
       "acoes_on": 5296370781.0,
       "acoes_pn": 5280641247.0
@@ -541,35 +498,28 @@
   "BBAS3": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "sem proventos na B3 para a janela"
+   ],
    "qtd_mi": 5709.0208,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 12665.055,
    "lucro12m_ate": "2026-09",
    "vpa": 31.7503,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 1.6734,
-   "dy_medio": 0.0795,
-   "eventos_acoes": [
-    "2024-04-15: ×2"
-   ],
-   "pct_jcp": 0.8503,
-   "payout_media6": 0.382,
-   "payout": 0.3884,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.3726,
+   "payout_media": 0.0,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
-   "payout_12m": 0.2581,
-   "payout_12m_ate": "2026-12-13",
-   "pl_medio": 4.498,
+   "pl_medio": 5.159,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 0.7386,
-     "2021": 1.1331,
-     "2022": 2.0853,
-     "2023": 2.2877,
-     "2024": 2.6129,
-     "2025": 1.1829
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
     },
     "lucro_anual_mi": {
      "2020": 12512.155,
@@ -580,46 +530,46 @@
      "2025": 18151.787
     },
     "preco_medio_ano": {
-     "2020": 17.6846,
-     "2021": 15.6978,
-     "2022": 17.8465,
-     "2023": 22.7467,
-     "2024": 27.3052,
+     "2020": 35.3692,
+     "2021": 31.3957,
+     "2022": 35.6929,
+     "2023": 45.4933,
+     "2024": 35.4708,
      "2025": 23.7363
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 4214.6,
+      "distribuido_mi": 0.0,
       "lucro_mi": 12512.155,
       "acoes_on": 2853241685.0,
       "acoes_pn": null
      },
      "2021": {
-      "distribuido_mi": 6466.7,
+      "distribuido_mi": 0.0,
       "lucro_mi": 19574.419,
       "acoes_on": 2853442384.0,
       "acoes_pn": null
      },
      "2022": {
-      "distribuido_mi": 11901.3,
+      "distribuido_mi": 0.0,
       "lucro_mi": 30897.625,
       "acoes_on": 2853636259.0,
       "acoes_pn": null
      },
      "2023": {
-      "distribuido_mi": 13057.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 33614.852,
       "acoes_on": 2853776040.0,
       "acoes_pn": null
      },
      "2024": {
-      "distribuido_mi": 14914.5,
+      "distribuido_mi": 0.0,
       "lucro_mi": 35260.189,
       "acoes_on": 5708047472.0,
       "acoes_pn": null
      },
      "2025": {
-      "distribuido_mi": 6752.5,
+      "distribuido_mi": 0.0,
       "lucro_mi": 18151.787,
       "acoes_on": 5708463641.0,
       "acoes_pn": null
@@ -630,35 +580,28 @@
   "BPAC11": {
    "fator": 3,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "sem proventos na B3 para a janela"
+   ],
    "qtd_mi": 11587.6547,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 18953.569,
    "lucro12m_ate": "2026-09",
    "vpa": 21.1413,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 0.7311,
-   "dy_medio": 0.0244,
-   "eventos_acoes": [
-    "2021-06-30: ×4"
-   ],
-   "pct_jcp": 1.0,
-   "payout_media6": 0.2917,
-   "payout": 0.3014,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.2908,
+   "payout_media": 0.0,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
-   "payout_12m": 0.2894,
-   "payout_12m_ate": "2026-12-13",
-   "pl_medio": 11.244,
+   "pl_medio": 11.422,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 0.3025,
-     "2021": 0.3934,
-     "2022": 0.6566,
-     "2023": 0.78,
-     "2024": 0.8582,
-     "2025": 1.3958
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
     },
     "lucro_anual_mi": {
      "2020": 3280.125,
@@ -669,8 +612,8 @@
      "2025": 15947.05
     },
     "preco_medio_ano": {
-     "2020": 17.3321,
-     "2021": 26.1165,
+     "2020": 69.3284,
+     "2021": 65.0757,
      "2022": 24.2915,
      "2023": 27.9535,
      "2024": 33.975,
@@ -678,37 +621,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 1094.0,
+      "distribuido_mi": 0.0,
       "lucro_mi": 3280.125,
       "acoes_on": 1756433722.0,
       "acoes_pn": 956273250.0
      },
      "2021": {
-      "distribuido_mi": 1508.7,
+      "distribuido_mi": 0.0,
       "lucro_mi": 8698.85,
       "acoes_on": 7244165568.0,
       "acoes_pn": 4261954360.0
      },
      "2022": {
-      "distribuido_mi": 2516.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 7841.837,
       "acoes_on": 7234165568.0,
       "acoes_pn": 4261954360.0
      },
      "2023": {
-      "distribuido_mi": 2991.7,
+      "distribuido_mi": 0.0,
       "lucro_mi": 9924.566,
       "acoes_on": 7244165568.0,
       "acoes_pn": 4261954360.0
      },
      "2024": {
-      "distribuido_mi": 3268.0,
+      "distribuido_mi": 0.0,
       "lucro_mi": 11789.387,
       "acoes_on": 7216695969.0,
       "acoes_pn": 4207015160.0
      },
      "2025": {
-      "distribuido_mi": 5391.3,
+      "distribuido_mi": 0.0,
       "lucro_mi": 15947.05,
       "acoes_on": 7271343814.0,
       "acoes_pn": 4316310852.0
@@ -720,7 +663,8 @@
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "composição do capital informada em milhares (corrigida)"
+    "composição do capital informada em milhares (corrigida)",
+    "sem proventos na B3 para a janela"
    ],
    "qtd_mi": 3000.0,
    "acoes_ref": "2026-09-30",
@@ -728,25 +672,21 @@
    "lucro12m_ate": "2026-09",
    "vpa": 4.67,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 0.7076,
-   "dy_medio": 0.0722,
-   "pct_jcp": 0.0,
-   "payout_media6": 0.6955,
-   "payout": 0.8608,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.6038,
+   "payout_media": 0.0,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.909,
-   "payout_12m_ate": "2026-12-13",
+   "payout_12m_ate": "2026-12-16",
    "pl_medio": 10.415,
    "detalhe": {
     "proventos_por_ano": {
      "2020": 0,
-     "2021": 0.2446,
-     "2022": 0.6486,
-     "2023": 1.0104,
-     "2024": 1.0803,
-     "2025": 1.2619
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
     },
     "lucro_anual_mi": {
      "2020": 1769.413,
@@ -772,31 +712,31 @@
       "acoes_pn": null
      },
      "2021": {
-      "distribuido_mi": 733.8,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1896.152,
       "acoes_on": 3000000000.0,
       "acoes_pn": null
      },
      "2022": {
-      "distribuido_mi": 1945.7,
+      "distribuido_mi": 0.0,
       "lucro_mi": 3008.963,
       "acoes_on": 3000000000.0,
       "acoes_pn": null
      },
      "2023": {
-      "distribuido_mi": 3031.1,
+      "distribuido_mi": 0.0,
       "lucro_mi": 3582.244,
       "acoes_on": 3000000000.0,
       "acoes_pn": null
      },
      "2024": {
-      "distribuido_mi": 3241.0,
+      "distribuido_mi": 0.0,
       "lucro_mi": 3765.184,
       "acoes_on": 3000000000.0,
       "acoes_pn": null
      },
      "2025": {
-      "distribuido_mi": 3785.6,
+      "distribuido_mi": 0.0,
       "lucro_mi": 4291.56,
       "acoes_on": 3000000000.0,
       "acoes_pn": null
@@ -808,183 +748,15 @@
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "composição do capital informada em milhares (corrigida)"
-   ],
-   "qtd_mi": 2860.682,
-   "acoes_ref": "2026-09-30",
-   "lucro12m_mi": 5515.346,
-   "lucro12m_ate": "2026-09",
-   "vpa": 10.738,
-   "vpa_ref": "2026-09-30",
-   "div_medio6": 1.0881,
-   "dy_medio": 0.1097,
-   "eventos_acoes": [
-    "2024-04-29: ×1.3"
-   ],
-   "pct_jcp": 0.6037,
-   "payout_media6": 0.6199,
-   "payout": 0.5342,
-   "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.6119,
-   "payout_media_anos": "2020-2025 (média de 6 anos)",
-   "payout_12m": 0.591,
-   "payout_12m_ate": "2026-12-13",
-   "pl_medio": 6.04,
-   "detalhe": {
-    "proventos_por_ano": {
-     "2020": 0.4726,
-     "2021": 0.9047,
-     "2022": 1.1787,
-     "2023": 0.9929,
-     "2024": 1.329,
-     "2025": 1.6506
-    },
-    "lucro_anual_mi": {
-     "2020": 2864.11,
-     "2021": 3751.321,
-     "2022": 4092.313,
-     "2023": 5764.273,
-     "2024": 7117.146,
-     "2025": 4897.409
-    },
-    "preco_medio_ano": {
-     "2020": 8.9255,
-     "2021": 10.1082,
-     "2022": 9.2022,
-     "2023": 9.1382,
-     "2024": 10.4608,
-     "2025": 10.8512
-    },
-    "payout_por_ano": {
-     "2020": {
-      "distribuido_mi": 932.6,
-      "lucro_mi": 2864.11,
-      "acoes_on": 507670000.0,
-      "acoes_pn": 1010498000.0
-     },
-     "2021": {
-      "distribuido_mi": 1990.7,
-      "lucro_mi": 3751.321,
-      "acoes_on": 566037000.0,
-      "acoes_pn": 1126674000.0
-     },
-     "2022": {
-      "distribuido_mi": 3371.8,
-      "lucro_mi": 4092.313,
-      "acoes_on": 735848000.0,
-      "acoes_pn": 1464677000.0
-     },
-     "2023": {
-      "distribuido_mi": 2840.3,
-      "lucro_mi": 5764.273,
-      "acoes_on": 735848000.0,
-      "acoes_pn": 1464677000.0
-     },
-     "2024": {
-      "distribuido_mi": 3801.8,
-      "lucro_mi": 7117.146,
-      "acoes_on": 955502000.0,
-      "acoes_pn": 1905180000.0
-     },
-     "2025": {
-      "distribuido_mi": 4721.9,
-      "lucro_mi": 4897.409,
-      "acoes_on": 956602000.0,
-      "acoes_pn": 1904080000.0
-     }
-    }
-   }
+    "empresa sem dados da CVM"
+   ]
   },
   "CMIG3": {
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "composição do capital informada em milhares (corrigida)"
-   ],
-   "qtd_mi": 2860.682,
-   "acoes_ref": "2026-09-30",
-   "lucro12m_mi": 5515.346,
-   "lucro12m_ate": "2026-09",
-   "vpa": 10.738,
-   "vpa_ref": "2026-09-30",
-   "div_medio6": 1.0881,
-   "dy_medio": 0.0832,
-   "eventos_acoes": [
-    "2024-04-29: ×1.3"
-   ],
-   "pct_jcp": 0.6037,
-   "payout_media6": 0.6199,
-   "payout": 0.5342,
-   "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.6119,
-   "payout_media_anos": "2020-2025 (média de 6 anos)",
-   "payout_12m": 0.591,
-   "payout_12m_ate": "2026-12-13",
-   "pl_medio": 6.983,
-   "detalhe": {
-    "proventos_por_ano": {
-     "2020": 0.4726,
-     "2021": 0.9047,
-     "2022": 1.1787,
-     "2023": 0.9929,
-     "2024": 1.329,
-     "2025": 1.6506
-    },
-    "lucro_anual_mi": {
-     "2020": 2864.11,
-     "2021": 3751.321,
-     "2022": 4092.313,
-     "2023": 5764.273,
-     "2024": 7117.146,
-     "2025": 4897.409
-    },
-    "preco_medio_ano": {
-     "2020": 9.5875,
-     "2021": 12.3861,
-     "2022": 13.1746,
-     "2023": 13.5031,
-     "2024": 12.948,
-     "2025": 14.8172
-    },
-    "payout_por_ano": {
-     "2020": {
-      "distribuido_mi": 932.6,
-      "lucro_mi": 2864.11,
-      "acoes_on": 507670000.0,
-      "acoes_pn": 1010498000.0
-     },
-     "2021": {
-      "distribuido_mi": 1990.7,
-      "lucro_mi": 3751.321,
-      "acoes_on": 566037000.0,
-      "acoes_pn": 1126674000.0
-     },
-     "2022": {
-      "distribuido_mi": 3371.8,
-      "lucro_mi": 4092.313,
-      "acoes_on": 735848000.0,
-      "acoes_pn": 1464677000.0
-     },
-     "2023": {
-      "distribuido_mi": 2840.3,
-      "lucro_mi": 5764.273,
-      "acoes_on": 735848000.0,
-      "acoes_pn": 1464677000.0
-     },
-     "2024": {
-      "distribuido_mi": 3801.8,
-      "lucro_mi": 7117.146,
-      "acoes_on": 955502000.0,
-      "acoes_pn": 1905180000.0
-     },
-     "2025": {
-      "distribuido_mi": 4721.9,
-      "lucro_mi": 4897.409,
-      "acoes_on": 956602000.0,
-      "acoes_pn": 1904080000.0
-     }
-    }
-   }
+    "empresa sem dados da CVM"
+   ]
   },
   "CSMG3": {
    "fator": 1,
@@ -998,28 +770,28 @@
    "lucro12m_ate": "2026-09",
    "vpa": 23.9786,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 2.0109,
-   "dy_medio": 0.1033,
+   "div_medio6": 0.1486,
+   "dy_medio": 0.0053,
    "eventos_acoes": [
     "2020-11-25: ×3"
    ],
-   "pct_jcp": 0.621,
-   "payout_media6": 0.7251,
-   "payout": 0.7953,
+   "pct_jcp": 0.585,
+   "payout_media6": 0.0536,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.7231,
+   "payout_media": 0.0398,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
-   "payout_12m": 0.5961,
-   "payout_12m_ate": "2026-12-13",
+   "payout_12m": 0.4383,
+   "payout_12m_ate": "2026-12-16",
    "pl_medio": 6.947,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 2.7876,
-     "2021": 0.9447,
-     "2022": 0.3843,
-     "2023": 2.893,
-     "2024": 2.7717,
-     "2025": 2.284
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0.8915
     },
     "lucro_anual_mi": {
      "2020": 816.477,
@@ -1039,37 +811,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 1057.0,
+      "distribuido_mi": 0.0,
       "lucro_mi": 816.477,
       "acoes_on": 379181000.0,
       "acoes_pn": null
      },
      "2021": {
-      "distribuido_mi": 358.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 537.587,
       "acoes_on": 379181000.0,
       "acoes_pn": null
      },
      "2022": {
-      "distribuido_mi": 145.7,
+      "distribuido_mi": 0.0,
       "lucro_mi": 843.362,
       "acoes_on": 379181000.0,
       "acoes_pn": null
      },
      "2023": {
-      "distribuido_mi": 1097.0,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1379.346,
       "acoes_on": 379181000.0,
       "acoes_pn": null
      },
      "2024": {
-      "distribuido_mi": 1051.0,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1316.92,
       "acoes_on": 379181000.0,
       "acoes_pn": null
      },
      "2025": {
-      "distribuido_mi": 866.0,
+      "distribuido_mi": 338.0,
       "lucro_mi": 1415.744,
       "acoes_on": 379181000.0,
       "acoes_pn": null
@@ -1087,28 +859,28 @@
    "lucro12m_ate": "2026-09",
    "vpa": 8.3619,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 0.6985,
-   "dy_medio": 0.0937,
+   "div_medio6": 0.1375,
+   "dy_medio": 0.0125,
    "eventos_acoes": [
     "2021-03-11: ×10"
    ],
-   "pct_jcp": 0.4989,
-   "payout_media6": 1.1101,
-   "payout": 0.432,
+   "pct_jcp": 0.449,
+   "payout_media6": 0.1382,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 1.1795,
+   "payout_media": 0.1519,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 1.1717,
-   "payout_12m_ate": "2026-12-13",
+   "payout_12m_ate": "2026-12-16",
    "pl_medio": 11.083,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 0.2818,
-     "2021": 1.1905,
-     "2022": 0.8051,
-     "2023": 0.304,
-     "2024": 0.3859,
-     "2025": 1.2234
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0.8249
     },
     "lucro_anual_mi": {
      "2020": 3904.202,
@@ -1128,37 +900,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 8075.0,
+      "distribuido_mi": 0.0,
       "lucro_mi": 3904.202,
       "acoes_on": 1450310800.0,
       "acoes_pn": 1286242950.0
      },
      "2021": {
-      "distribuido_mi": 3458.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 4952.573,
       "acoes_on": 1054090460.0,
       "acoes_pn": 1682463290.0
      },
      "2022": {
-      "distribuido_mi": 2338.7,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1112.007,
       "acoes_on": 1054090460.0,
       "acoes_pn": 1682463290.0
      },
      "2023": {
-      "distribuido_mi": 958.0,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2258.81,
       "acoes_on": 1300347300.0,
       "acoes_pn": 1682463291.0
      },
      "2024": {
-      "distribuido_mi": 1213.7,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2809.631,
       "acoes_on": 1297723500.0,
       "acoes_pn": 1679388691.0
      },
      "2025": {
-      "distribuido_mi": 3633.6,
+      "distribuido_mi": 2450.0,
       "lucro_mi": 2688.614,
       "acoes_on": 2970070324.0,
       "acoes_pn": 1.0
@@ -1169,32 +941,30 @@
   "CPFE3": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "sem proventos na B3 para a janela"
+   ],
    "qtd_mi": 1152.2544,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 5905.499,
    "lucro12m_ate": "2026-09",
    "vpa": 20.7459,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 2.8631,
-   "dy_medio": 0.0876,
-   "pct_jcp": 0.0,
-   "payout_media6": 0.6607,
-   "payout": 0.5871,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.6618,
+   "payout_media": 0.0,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.7281,
-   "payout_12m_ate": "2026-12-13",
+   "payout_12m_ate": "2026-12-16",
    "pl_medio": 7.268,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 1.801,
-     "2021": 3.7014,
-     "2022": 3.2423,
-     "2023": 2.8856,
-     "2024": 2.754,
-     "2025": 2.7942
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
     },
     "lucro_anual_mi": {
      "2020": 3643.149,
@@ -1214,37 +984,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 2075.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 3643.149,
       "acoes_on": 1152254440.0,
       "acoes_pn": null
      },
      "2021": {
-      "distribuido_mi": 4265.0,
+      "distribuido_mi": 0.0,
       "lucro_mi": 4748.049,
       "acoes_on": 1152254440.0,
       "acoes_pn": null
      },
      "2022": {
-      "distribuido_mi": 3735.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": 5099.586,
       "acoes_on": 1152254440.0,
       "acoes_pn": null
      },
      "2023": {
-      "distribuido_mi": 3324.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": 5527.101,
       "acoes_on": 1152254440.0,
       "acoes_pn": null
      },
      "2024": {
-      "distribuido_mi": 3173.3,
+      "distribuido_mi": 0.0,
       "lucro_mi": 5457.652,
       "acoes_on": 1152254440.0,
       "acoes_pn": null
      },
      "2025": {
-      "distribuido_mi": 3219.6,
+      "distribuido_mi": 0.0,
       "lucro_mi": 5484.324,
       "acoes_on": 1152254440.0,
       "acoes_pn": null
@@ -1255,35 +1025,33 @@
   "ENGI4": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "sem proventos na B3 para a janela"
+   ],
    "qtd_mi": 2515.3314,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 1811.041,
    "lucro12m_ate": "2026-09",
    "vpa": 7.9394,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 0.3882,
-   "dy_medio": 0.0549,
    "eventos_acoes": [
     "2025-11-27: ×1.1"
    ],
-   "pct_jcp": 0.0,
-   "payout_media6": 0.3746,
-   "payout": 0.5373,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.389,
+   "payout_media": 0.0,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.1389,
-   "payout_12m_ate": "2026-12-13",
+   "payout_12m_ate": "2026-12-16",
    "pl_medio": 7.747,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 0.1091,
-     "2021": 0.7182,
-     "2022": 0.2109,
-     "2023": 0.4545,
-     "2024": 0.1818,
-     "2025": 0.6548
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
     },
     "lucro_anual_mi": {
      "2020": 1364.477,
@@ -1303,37 +1071,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 217.7,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1364.477,
       "acoes_on": 755993938.0,
       "acoes_pn": 1058567972.0
      },
      "2021": {
-      "distribuido_mi": 1429.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2591.5,
       "acoes_on": 755070101.0,
       "acoes_pn": 1054872624.0
      },
      "2022": {
-      "distribuido_mi": 472.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2135.461,
       "acoes_on": 800144389.0,
       "acoes_pn": 1235169776.0
      },
      "2023": {
-      "distribuido_mi": 1017.7,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1894.219,
       "acoes_on": 800144389.0,
       "acoes_pn": 1235169776.0
      },
      "2024": {
-      "distribuido_mi": 457.1,
+      "distribuido_mi": 0.0,
       "lucro_mi": 3789.678,
       "acoes_on": 886476772.0,
       "acoes_pn": 1399175516.0
      },
      "2025": {
-      "distribuido_mi": 1646.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2214.439,
       "acoes_on": 975124450.0,
       "acoes_pn": 1539093070.0
@@ -1344,35 +1112,33 @@
   "ENGI3": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "sem proventos na B3 para a janela"
+   ],
    "qtd_mi": 2515.3314,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 1811.041,
    "lucro12m_ate": "2026-09",
    "vpa": 7.9394,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 0.3882,
-   "dy_medio": 0.0302,
    "eventos_acoes": [
     "2025-11-27: ×1.1"
    ],
-   "pct_jcp": 0.0,
-   "payout_media6": 0.3746,
-   "payout": 0.5373,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.389,
+   "payout_media": 0.0,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.1389,
-   "payout_12m_ate": "2026-12-13",
+   "payout_12m_ate": "2026-12-16",
    "pl_medio": 13.175,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 0.1091,
-     "2021": 0.7182,
-     "2022": 0.2109,
-     "2023": 0.4545,
-     "2024": 0.1818,
-     "2025": 0.6548
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
     },
     "lucro_anual_mi": {
      "2020": 1364.477,
@@ -1392,37 +1158,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 217.7,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1364.477,
       "acoes_on": 755993938.0,
       "acoes_pn": 1058567972.0
      },
      "2021": {
-      "distribuido_mi": 1429.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2591.5,
       "acoes_on": 755070101.0,
       "acoes_pn": 1054872624.0
      },
      "2022": {
-      "distribuido_mi": 472.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2135.461,
       "acoes_on": 800144389.0,
       "acoes_pn": 1235169776.0
      },
      "2023": {
-      "distribuido_mi": 1017.7,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1894.219,
       "acoes_on": 800144389.0,
       "acoes_pn": 1235169776.0
      },
      "2024": {
-      "distribuido_mi": 457.1,
+      "distribuido_mi": 0.0,
       "lucro_mi": 3789.678,
       "acoes_on": 886476772.0,
       "acoes_pn": 1399175516.0
      },
      "2025": {
-      "distribuido_mi": 1646.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2214.439,
       "acoes_on": 975124450.0,
       "acoes_pn": 1539093070.0
@@ -1433,35 +1199,33 @@
   "ENGI11": {
    "fator": 5,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "sem proventos na B3 para a janela"
+   ],
    "qtd_mi": 2515.3314,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 1811.041,
    "lucro12m_ate": "2026-09",
    "vpa": 39.6969,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 1.9411,
-   "dy_medio": 0.0469,
    "eventos_acoes": [
     "2025-11-27: ×1.1"
    ],
-   "pct_jcp": 0.0,
-   "payout_media6": 0.3746,
-   "payout": 0.5373,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.389,
+   "payout_media": 0.0,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.1389,
-   "payout_12m_ate": "2026-12-13",
+   "payout_12m_ate": "2026-12-16",
    "pl_medio": 8.962,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 0.5455,
-     "2021": 3.5909,
-     "2022": 1.0545,
-     "2023": 2.2727,
-     "2024": 0.9091,
-     "2025": 3.2738
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
     },
     "lucro_anual_mi": {
      "2020": 1364.477,
@@ -1481,37 +1245,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 217.7,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1364.477,
       "acoes_on": 755993938.0,
       "acoes_pn": 1058567972.0
      },
      "2021": {
-      "distribuido_mi": 1429.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2591.5,
       "acoes_on": 755070101.0,
       "acoes_pn": 1054872624.0
      },
      "2022": {
-      "distribuido_mi": 472.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2135.461,
       "acoes_on": 800144389.0,
       "acoes_pn": 1235169776.0
      },
      "2023": {
-      "distribuido_mi": 1017.7,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1894.219,
       "acoes_on": 800144389.0,
       "acoes_pn": 1235169776.0
      },
      "2024": {
-      "distribuido_mi": 457.1,
+      "distribuido_mi": 0.0,
       "lucro_mi": 3789.678,
       "acoes_on": 886476772.0,
       "acoes_pn": 1399175516.0
      },
      "2025": {
-      "distribuido_mi": 1646.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2214.439,
       "acoes_on": 975124450.0,
       "acoes_pn": 1539093070.0
@@ -1529,28 +1293,28 @@
    "lucro12m_ate": "2026-09",
    "vpa": 15.0508,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 1.661,
-   "dy_medio": 0.0561,
+   "div_medio6": 0.0146,
+   "dy_medio": 0.0005,
    "eventos_acoes": [
     "2025-11-26: ×1.4"
    ],
-   "pct_jcp": 0.0814,
-   "payout_media6": 0.6575,
-   "payout": 0.594,
+   "pct_jcp": 1.0,
+   "payout_media6": 0.0058,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.6909,
+   "payout_media": 0.0065,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.4031,
-   "payout_12m_ate": "2026-12-13",
+   "payout_12m_ate": "2026-12-16",
    "pl_medio": 12.587,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 1.2319,
-     "2021": 1.2773,
-     "2022": 2.1353,
-     "2023": 2.0725,
-     "2024": 1.906,
-     "2025": 1.3432
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0.0875
     },
     "lucro_anual_mi": {
      "2020": 2797.091,
@@ -1570,37 +1334,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 1407.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2797.091,
       "acoes_on": 815927740.0,
       "acoes_pn": null
      },
      "2021": {
-      "distribuido_mi": 1459.1,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1563.725,
       "acoes_on": 815927740.0,
       "acoes_pn": null
      },
      "2022": {
-      "distribuido_mi": 2439.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2663.079,
       "acoes_on": 815927740.0,
       "acoes_pn": null
      },
      "2023": {
-      "distribuido_mi": 2367.4,
+      "distribuido_mi": 0.0,
       "lucro_mi": 3429.555,
       "acoes_on": 815927740.0,
       "acoes_pn": null
      },
      "2024": {
-      "distribuido_mi": 2177.3,
+      "distribuido_mi": 0.0,
       "lucro_mi": 4279.349,
       "acoes_on": 815927740.0,
       "acoes_pn": null
      },
      "2025": {
-      "distribuido_mi": 1534.3,
+      "distribuido_mi": 100.0,
       "lucro_mi": 2582.841,
       "acoes_on": 1142298836.0,
       "acoes_pn": null
@@ -1611,34 +1375,32 @@
   "EQTL3": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [
-    "1 devolução(ões) de capital fora das médias"
-   ],
+   "avisos": [],
    "qtd_mi": 1253.302,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 1247.005,
    "lucro12m_ate": "2026-09",
    "vpa": 21.4624,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 0.8088,
-   "dy_medio": 0.0273,
-   "pct_jcp": 0.5803,
-   "payout_media6": 0.389,
-   "payout": 0.2,
+   "div_medio6": 0.0222,
+   "dy_medio": 0.0006,
+   "pct_jcp": 1.0,
+   "payout_media6": 0.0115,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.4974,
+   "payout_media": 0.0167,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.3651,
-   "payout_12m_ate": "2026-12-13",
+   "payout_12m_ate": "2026-12-16",
    "pl_medio": 15.575,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 0.32,
-     "2021": 0.72,
-     "2022": 0.64,
-     "2023": 0.35,
-     "2024": 0.45,
-     "2025": 2.3726
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0.1333
     },
     "lucro_anual_mi": {
      "2020": 2975.089,
@@ -1658,37 +1420,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 322.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2975.089,
       "acoes_on": 1009141085.0,
       "acoes_pn": null
      },
      "2021": {
-      "distribuido_mi": 706.8,
+      "distribuido_mi": 0.0,
       "lucro_mi": 3694.527,
       "acoes_on": 981669485.0,
       "acoes_pn": null
      },
      "2022": {
-      "distribuido_mi": 704.0,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1373.938,
       "acoes_on": 1100064485.0,
       "acoes_pn": null
      },
      "2023": {
-      "distribuido_mi": 401.5,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2075.593,
       "acoes_on": 1147108197.0,
       "acoes_pn": null
      },
      "2024": {
-      "distribuido_mi": 562.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2811.675,
       "acoes_on": 1249258717.0,
       "acoes_pn": null
      },
      "2025": {
-      "distribuido_mi": 2985.0,
+      "distribuido_mi": 167.7,
       "lucro_mi": 1678.352,
       "acoes_on": 1258124081.0,
       "acoes_pn": null
@@ -1706,25 +1468,25 @@
    "lucro12m_ate": "2026-09",
    "vpa": 33.9139,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 1.9802,
-   "dy_medio": 0.0828,
+   "div_medio6": 0.0793,
+   "dy_medio": 0.0033,
    "pct_jcp": 1.0,
-   "payout_media6": 0.4491,
-   "payout": 0.5111,
+   "payout_media6": 0.018,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.4716,
+   "payout_media": 0.0213,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.5419,
-   "payout_12m_ate": "2026-12-13",
+   "payout_12m_ate": "2026-12-16",
    "pl_medio": 5.491,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 1.7396,
-     "2021": 3.5889,
-     "2022": 1.0624,
-     "2023": 2.2041,
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
      "2024": 0,
-     "2025": 3.2864
+     "2025": 0.4756
     },
     "lucro_anual_mi": {
      "2020": 3361.503,
@@ -1744,25 +1506,25 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 1146.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 3361.503,
       "acoes_on": 257937732.0,
       "acoes_pn": 400945572.0
      },
      "2021": {
-      "distribuido_mi": 2364.6,
+      "distribuido_mi": 0.0,
       "lucro_mi": 3018.599,
       "acoes_on": 257937732.0,
       "acoes_pn": 400945572.0
      },
      "2022": {
-      "distribuido_mi": 700.0,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2262.245,
       "acoes_on": 257937732.0,
       "acoes_pn": 400945572.0
      },
      "2023": {
-      "distribuido_mi": 1452.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2841.117,
       "acoes_on": 257937732.0,
       "acoes_pn": 400945572.0
@@ -1774,7 +1536,7 @@
       "acoes_pn": 400945572.0
      },
      "2025": {
-      "distribuido_mi": 2165.3,
+      "distribuido_mi": 313.3,
       "lucro_mi": 2447.899,
       "acoes_on": 257937732.0,
       "acoes_pn": 400945572.0
@@ -1792,25 +1554,25 @@
    "lucro12m_ate": "2026-09",
    "vpa": 33.9139,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 1.9802,
-   "dy_medio": 0.0657,
+   "div_medio6": 0.0793,
+   "dy_medio": 0.0025,
    "pct_jcp": 1.0,
-   "payout_media6": 0.4491,
-   "payout": 0.5111,
+   "payout_media6": 0.018,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.4716,
+   "payout_media": 0.0213,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.5419,
-   "payout_12m_ate": "2026-12-13",
+   "payout_12m_ate": "2026-12-16",
    "pl_medio": 6.902,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 1.7396,
-     "2021": 3.5889,
-     "2022": 1.0624,
-     "2023": 2.2041,
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
      "2024": 0,
-     "2025": 3.2864
+     "2025": 0.4756
     },
     "lucro_anual_mi": {
      "2020": 3361.503,
@@ -1830,25 +1592,25 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 1146.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 3361.503,
       "acoes_on": 257937732.0,
       "acoes_pn": 400945572.0
      },
      "2021": {
-      "distribuido_mi": 2364.6,
+      "distribuido_mi": 0.0,
       "lucro_mi": 3018.599,
       "acoes_on": 257937732.0,
       "acoes_pn": 400945572.0
      },
      "2022": {
-      "distribuido_mi": 700.0,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2262.245,
       "acoes_on": 257937732.0,
       "acoes_pn": 400945572.0
      },
      "2023": {
-      "distribuido_mi": 1452.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2841.117,
       "acoes_on": 257937732.0,
       "acoes_pn": 400945572.0
@@ -1860,7 +1622,7 @@
       "acoes_pn": 400945572.0
      },
      "2025": {
-      "distribuido_mi": 2165.3,
+      "distribuido_mi": 313.3,
       "lucro_mi": 2447.899,
       "acoes_on": 257937732.0,
       "acoes_pn": 400945572.0
@@ -1880,28 +1642,28 @@
    "lucro12m_ate": "2026-09",
    "vpa": 19.8627,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 1.8825,
-   "dy_medio": 0.0697,
+   "div_medio6": 0.003,
+   "dy_medio": 0.0001,
    "eventos_acoes": [
     "2025-12-23: ×1.03"
    ],
-   "pct_jcp": 0.4949,
-   "payout_media6": 0.6175,
-   "payout": 0.6304,
+   "pct_jcp": 1.0,
+   "payout_media6": 0.001,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.5759,
+   "payout_media": 0.0007,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.2189,
-   "payout_12m_ate": "2026-12-13",
+   "payout_12m_ate": "2026-12-16",
    "pl_medio": 7.601,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 1.2656,
-     "2021": 0.8829,
-     "2022": 0.9885,
-     "2023": 1.22,
-     "2024": 2.343,
-     "2025": 4.5949
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0.0182
     },
     "lucro_anual_mi": {
      "2020": 18961.0,
@@ -1921,37 +1683,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 12725.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": 18961.0,
       "acoes_on": 4958290000.0,
       "acoes_pn": 4804167000.0
      },
      "2021": {
-      "distribuido_mi": 8893.3,
+      "distribuido_mi": 0.0,
       "lucro_mi": 26236.0,
       "acoes_on": 4958290000.0,
       "acoes_pn": 4821600000.0
      },
      "2022": {
-      "distribuido_mi": 9978.7,
+      "distribuido_mi": 0.0,
       "lucro_mi": 29695.0,
       "acoes_on": 4958290000.0,
       "acoes_pn": 4842576000.0
      },
      "2023": {
-      "distribuido_mi": 12319.7,
+      "distribuido_mi": 0.0,
       "lucro_mi": 33389.0,
       "acoes_on": 4958290000.0,
       "acoes_pn": 4845409000.0
      },
      "2024": {
-      "distribuido_mi": 23524.7,
+      "distribuido_mi": 0.0,
       "lucro_mi": 37318.0,
       "acoes_on": 4958290000.0,
       "acoes_pn": 4789783000.0
      },
      "2025": {
-      "distribuido_mi": 50665.5,
+      "distribuido_mi": 200.5,
       "lucro_mi": 45659.0,
       "acoes_on": 5617743000.0,
       "acoes_pn": 5408781000.0
@@ -1971,28 +1733,28 @@
    "lucro12m_ate": "2026-09",
    "vpa": 19.8627,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 1.8825,
-   "dy_medio": 0.0615,
+   "div_medio6": 0.003,
+   "dy_medio": 0.0001,
    "eventos_acoes": [
     "2025-12-23: ×1.03"
    ],
-   "pct_jcp": 0.4949,
-   "payout_media6": 0.6175,
-   "payout": 0.6304,
+   "pct_jcp": 1.0,
+   "payout_media6": 0.001,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.5759,
+   "payout_media": 0.0007,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.2189,
-   "payout_12m_ate": "2026-12-13",
+   "payout_12m_ate": "2026-12-16",
    "pl_medio": 8.666,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 1.2656,
-     "2021": 0.8829,
-     "2022": 0.9885,
-     "2023": 1.22,
-     "2024": 2.343,
-     "2025": 4.5949
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0.0182
     },
     "lucro_anual_mi": {
      "2020": 18961.0,
@@ -2012,37 +1774,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 12725.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": 18961.0,
       "acoes_on": 4958290000.0,
       "acoes_pn": 4804167000.0
      },
      "2021": {
-      "distribuido_mi": 8893.3,
+      "distribuido_mi": 0.0,
       "lucro_mi": 26236.0,
       "acoes_on": 4958290000.0,
       "acoes_pn": 4821600000.0
      },
      "2022": {
-      "distribuido_mi": 9978.7,
+      "distribuido_mi": 0.0,
       "lucro_mi": 29695.0,
       "acoes_on": 4958290000.0,
       "acoes_pn": 4842576000.0
      },
      "2023": {
-      "distribuido_mi": 12319.7,
+      "distribuido_mi": 0.0,
       "lucro_mi": 33389.0,
       "acoes_on": 4958290000.0,
       "acoes_pn": 4845409000.0
      },
      "2024": {
-      "distribuido_mi": 23524.7,
+      "distribuido_mi": 0.0,
       "lucro_mi": 37318.0,
       "acoes_on": 4958290000.0,
       "acoes_pn": 4789783000.0
      },
      "2025": {
-      "distribuido_mi": 50665.5,
+      "distribuido_mi": 200.5,
       "lucro_mi": 45659.0,
       "acoes_on": 5617743000.0,
       "acoes_pn": 5408781000.0
@@ -2054,7 +1816,8 @@
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "composição do capital informada em milhares (corrigida)"
+    "composição do capital informada em milhares (corrigida)",
+    "sem proventos na B3 para a janela"
    ],
    "qtd_mi": 11207.35,
    "acoes_ref": "2026-09-30",
@@ -2062,28 +1825,24 @@
    "lucro12m_ate": "2026-09",
    "vpa": 8.7419,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 0.7617,
-   "dy_medio": 0.0766,
    "eventos_acoes": [
     "2025-12-18: ×1.02"
    ],
-   "pct_jcp": 0.476,
-   "payout_media6": 0.6108,
-   "payout": 0.4884,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.5997,
+   "payout_media": 0.0,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.208,
-   "payout_12m_ate": "2026-12-13",
+   "payout_12m_ate": "2026-12-16",
    "pl_medio": 7.287,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 0.6324,
-     "2021": 0.3864,
-     "2022": 0.602,
-     "2023": 0.5733,
-     "2024": 0.6527,
-     "2025": 1.7232
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
     },
     "lucro_anual_mi": {
      "2020": 7056.0,
@@ -2103,37 +1862,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 5425.4,
+      "distribuido_mi": 0.0,
       "lucro_mi": 7056.0,
       "acoes_on": 2889838000.0,
       "acoes_pn": 5520977000.0
      },
      "2021": {
-      "distribuido_mi": 3477.7,
+      "distribuido_mi": 0.0,
       "lucro_mi": 12200.0,
       "acoes_on": 3034330000.0,
       "acoes_pn": 5788626000.0
      },
      "2022": {
-      "distribuido_mi": 5957.0,
+      "distribuido_mi": 0.0,
       "lucro_mi": 13674.0,
       "acoes_on": 3333921000.0,
       "acoes_pn": 6367489000.0
      },
      "2023": {
-      "distribuido_mi": 6039.1,
+      "distribuido_mi": 0.0,
       "lucro_mi": 13466.0,
       "acoes_on": 3549302000.0,
       "acoes_pn": 6778847000.0
      },
      "2024": {
-      "distribuido_mi": 7217.5,
+      "distribuido_mi": 0.0,
       "lucro_mi": 14778.0,
       "acoes_on": 3726767000.0,
       "acoes_pn": 7114900000.0
      },
      "2025": {
-      "distribuido_mi": 19319.8,
+      "distribuido_mi": 0.0,
       "lucro_mi": 16487.0,
       "acoes_on": 3853634000.0,
       "acoes_pn": 7357713000.0
@@ -2145,7 +1904,8 @@
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "composição do capital informada em milhares (corrigida)"
+    "composição do capital informada em milhares (corrigida)",
+    "sem proventos na B3 para a janela"
    ],
    "qtd_mi": 11207.35,
    "acoes_ref": "2026-09-30",
@@ -2153,28 +1913,24 @@
    "lucro12m_ate": "2026-09",
    "vpa": 8.7419,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 0.7617,
-   "dy_medio": 0.0747,
    "eventos_acoes": [
     "2025-12-18: ×1.02"
    ],
-   "pct_jcp": 0.476,
-   "payout_media6": 0.6108,
-   "payout": 0.4884,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.5997,
+   "payout_media": 0.0,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.208,
-   "payout_12m_ate": "2026-12-13",
+   "payout_12m_ate": "2026-12-16",
    "pl_medio": 7.313,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 0.6324,
-     "2021": 0.3864,
-     "2022": 0.602,
-     "2023": 0.5733,
-     "2024": 0.6527,
-     "2025": 1.7232
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
     },
     "lucro_anual_mi": {
      "2020": 7056.0,
@@ -2194,37 +1950,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 5425.4,
+      "distribuido_mi": 0.0,
       "lucro_mi": 7056.0,
       "acoes_on": 2889838000.0,
       "acoes_pn": 5520977000.0
      },
      "2021": {
-      "distribuido_mi": 3477.7,
+      "distribuido_mi": 0.0,
       "lucro_mi": 12200.0,
       "acoes_on": 3034330000.0,
       "acoes_pn": 5788626000.0
      },
      "2022": {
-      "distribuido_mi": 5957.0,
+      "distribuido_mi": 0.0,
       "lucro_mi": 13674.0,
       "acoes_on": 3333921000.0,
       "acoes_pn": 6367489000.0
      },
      "2023": {
-      "distribuido_mi": 6039.1,
+      "distribuido_mi": 0.0,
       "lucro_mi": 13466.0,
       "acoes_on": 3549302000.0,
       "acoes_pn": 6778847000.0
      },
      "2024": {
-      "distribuido_mi": 7217.5,
+      "distribuido_mi": 0.0,
       "lucro_mi": 14778.0,
       "acoes_on": 3726767000.0,
       "acoes_pn": 7114900000.0
      },
      "2025": {
-      "distribuido_mi": 19319.8,
+      "distribuido_mi": 0.0,
       "lucro_mi": 16487.0,
       "acoes_on": 3853634000.0,
       "acoes_pn": 7357713000.0
@@ -2242,28 +1998,28 @@
    "lucro12m_ate": "2026-09",
    "vpa": 26.3481,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 1.5369,
-   "dy_medio": 0.0521,
+   "div_medio6": 0.0896,
+   "dy_medio": 0.0019,
    "eventos_acoes": [
     "2021-10-20: ×2"
    ],
-   "pct_jcp": 0.8739,
-   "payout_media6": 0.4658,
-   "payout": 0.3993,
+   "pct_jcp": 1.0,
+   "payout_media6": 0.0272,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.4858,
+   "payout_media": 0.017,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.5154,
-   "payout_12m_ate": "2026-12-13",
+   "payout_12m_ate": "2026-12-16",
    "pl_medio": 9.387,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 1.0707,
-     "2021": 1.4447,
-     "2022": 1.1586,
-     "2023": 1.4113,
-     "2024": 1.543,
-     "2025": 2.5932
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0.5376
     },
     "lucro_anual_mi": {
      "2020": 1688.191,
@@ -2283,37 +2039,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 685.1,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1688.191,
       "acoes_on": 319924000.0,
       "acoes_pn": null
      },
      "2021": {
-      "distribuido_mi": 921.3,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1544.249,
       "acoes_on": 637712000.0,
       "acoes_pn": null
      },
      "2022": {
-      "distribuido_mi": 739.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1139.971,
       "acoes_on": 638023000.0,
       "acoes_pn": null
      },
      "2023": {
-      "distribuido_mi": 904.8,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2266.149,
       "acoes_on": 641091000.0,
       "acoes_pn": null
      },
      "2024": {
-      "distribuido_mi": 988.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2644.845,
       "acoes_on": 640468000.0,
       "acoes_pn": null
      },
      "2025": {
-      "distribuido_mi": 1660.6,
+      "distribuido_mi": 344.3,
       "lucro_mi": 3380.884,
       "acoes_on": 640360000.0,
       "acoes_pn": null
@@ -2324,93 +2080,9 @@
   "SBSP3": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [],
-   "qtd_mi": 3506.718,
-   "acoes_ref": "2026-09-30",
-   "lucro12m_mi": 7265.443,
-   "lucro12m_ate": "2026-09",
-   "vpa": 13.3229,
-   "vpa_ref": "2026-09-30",
-   "div_medio6": 0.3817,
-   "dy_medio": 0.0254,
-   "eventos_acoes": [
-    "2025-12-23: ×1.02965",
-    "2026-03-19: ×1.00161",
-    "2026-04-28: ×5"
-   ],
-   "pct_jcp": 0.8843,
-   "payout_media6": 0.2878,
-   "payout": 0.2475,
-   "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.359,
-   "payout_media_anos": "2020-2025 (média de 6 anos)",
-   "payout_12m": 0.6897,
-   "payout_12m_ate": "2026-12-13",
-   "pl_medio": 10.643,
-   "detalhe": {
-    "proventos_por_ano": {
-     "2020": 0.267,
-     "2021": 0.0772,
-     "2022": 0.1828,
-     "2023": 0.2475,
-     "2024": 0.2793,
-     "2025": 1.2362
-    },
-    "lucro_anual_mi": {
-     "2020": 973.318,
-     "2021": 2305.869,
-     "2022": 3121.267,
-     "2023": 3523.531,
-     "2024": 9579.563,
-     "2025": 8462.059
-    },
-    "preco_medio_ano": {
-     "2020": 9.8332,
-     "2021": 7.4506,
-     "2022": 9.135,
-     "2023": 10.9673,
-     "2024": 16.4728,
-     "2025": 22.4207
-    },
-    "payout_por_ano": {
-     "2020": {
-      "distribuido_mi": 941.0,
-      "lucro_mi": 973.318,
-      "acoes_on": 683509869.0,
-      "acoes_pn": null
-     },
-     "2021": {
-      "distribuido_mi": 272.0,
-      "lucro_mi": 2305.869,
-      "acoes_on": 683509869.0,
-      "acoes_pn": null
-     },
-     "2022": {
-      "distribuido_mi": 644.3,
-      "lucro_mi": 3121.267,
-      "acoes_on": 683509869.0,
-      "acoes_pn": null
-     },
-     "2023": {
-      "distribuido_mi": 872.2,
-      "lucro_mi": 3523.531,
-      "acoes_on": 683509869.0,
-      "acoes_pn": null
-     },
-     "2024": {
-      "distribuido_mi": 984.5,
-      "lucro_mi": 9579.563,
-      "acoes_on": 683509868.0,
-      "acoes_pn": 1.0
-     },
-     "2025": {
-      "distribuido_mi": 4334.9,
-      "lucro_mi": 8462.059,
-      "acoes_on": 700219437.0,
-      "acoes_pn": 1.0
-     }
-    }
-   }
+   "avisos": [
+    "empresa sem dados da CVM"
+   ]
   },
   "SAPR4": {
    "fator": 1,
@@ -2422,28 +2094,28 @@
    "lucro12m_ate": "2026-09",
    "vpa": 8.2096,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 0.2927,
-   "dy_medio": 0.0605,
+   "div_medio6": 0.0188,
+   "dy_medio": 0.0029,
    "eventos_acoes": [
     "2020-03-27: ×3"
    ],
    "pct_jcp": 1.0,
-   "payout_media6": 0.3044,
-   "payout": 0.2995,
+   "payout_media6": 0.0195,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.3079,
+   "payout_media": 0.0132,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.3225,
-   "payout_12m_ate": "2026-12-13",
+   "payout_12m_ate": "2026-12-16",
    "pl_medio": 5.108,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 0.2023,
-     "2021": 0.2224,
-     "2022": 0.3073,
-     "2023": 0.3087,
-     "2024": 0.3159,
-     "2025": 0.3994
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0.1125
     },
     "lucro_anual_mi": {
      "2020": 996.343,
@@ -2463,37 +2135,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 296.4,
+      "distribuido_mi": 0.0,
       "lucro_mi": 996.343,
       "acoes_on": 503735259.0,
       "acoes_pn": 1007470260.0
      },
      "2021": {
-      "distribuido_mi": 325.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1177.631,
       "acoes_on": 503735259.0,
       "acoes_pn": 1007470260.0
      },
      "2022": {
-      "distribuido_mi": 450.3,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1151.538,
       "acoes_on": 503735259.0,
       "acoes_pn": 1007470260.0
      },
      "2023": {
-      "distribuido_mi": 452.4,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1503.363,
       "acoes_on": 503735259.0,
       "acoes_pn": 1007470260.0
      },
      "2024": {
-      "distribuido_mi": 462.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1545.347,
       "acoes_on": 503735259.0,
       "acoes_pn": 1007470260.0
      },
      "2025": {
-      "distribuido_mi": 585.3,
+      "distribuido_mi": 164.9,
       "lucro_mi": 2079.568,
       "acoes_on": 503735259.0,
       "acoes_pn": 1007470260.0
@@ -2511,28 +2183,28 @@
    "lucro12m_ate": "2026-09",
    "vpa": 8.2096,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 0.266,
-   "dy_medio": 0.0558,
+   "div_medio6": 0.017,
+   "dy_medio": 0.0025,
    "eventos_acoes": [
     "2020-03-27: ×3"
    ],
    "pct_jcp": 1.0,
-   "payout_media6": 0.3044,
-   "payout": 0.2995,
+   "payout_media6": 0.0195,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.3079,
+   "payout_media": 0.0132,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.3225,
-   "payout_12m_ate": "2026-12-13",
+   "payout_12m_ate": "2026-12-16",
    "pl_medio": 5.056,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 0.1839,
-     "2021": 0.2022,
-     "2022": 0.2794,
-     "2023": 0.2806,
-     "2024": 0.2871,
-     "2025": 0.3631
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0.1023
     },
     "lucro_anual_mi": {
      "2020": 996.343,
@@ -2552,37 +2224,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 296.4,
+      "distribuido_mi": 0.0,
       "lucro_mi": 996.343,
       "acoes_on": 503735259.0,
       "acoes_pn": 1007470260.0
      },
      "2021": {
-      "distribuido_mi": 325.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1177.631,
       "acoes_on": 503735259.0,
       "acoes_pn": 1007470260.0
      },
      "2022": {
-      "distribuido_mi": 450.3,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1151.538,
       "acoes_on": 503735259.0,
       "acoes_pn": 1007470260.0
      },
      "2023": {
-      "distribuido_mi": 452.4,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1503.363,
       "acoes_on": 503735259.0,
       "acoes_pn": 1007470260.0
      },
      "2024": {
-      "distribuido_mi": 462.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1545.347,
       "acoes_on": 503735259.0,
       "acoes_pn": 1007470260.0
      },
      "2025": {
-      "distribuido_mi": 585.3,
+      "distribuido_mi": 164.9,
       "lucro_mi": 2079.568,
       "acoes_on": 503735259.0,
       "acoes_pn": 1007470260.0
@@ -2600,28 +2272,28 @@
    "lucro12m_ate": "2026-09",
    "vpa": 41.048,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 1.4367,
-   "dy_medio": 0.0595,
+   "div_medio6": 0.0921,
+   "dy_medio": 0.0028,
    "eventos_acoes": [
     "2020-03-27: ×3"
    ],
    "pct_jcp": 1.0,
-   "payout_media6": 0.3044,
-   "payout": 0.2995,
+   "payout_media6": 0.0195,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.3079,
+   "payout_media": 0.0132,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.3225,
-   "payout_12m_ate": "2026-12-13",
+   "payout_12m_ate": "2026-12-16",
    "pl_medio": 5.066,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 0.993,
-     "2021": 1.0916,
-     "2022": 1.5086,
-     "2023": 1.5154,
-     "2024": 1.5506,
-     "2025": 1.9606
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0.5524
     },
     "lucro_anual_mi": {
      "2020": 996.343,
@@ -2641,37 +2313,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 296.4,
+      "distribuido_mi": 0.0,
       "lucro_mi": 996.343,
       "acoes_on": 503735259.0,
       "acoes_pn": 1007470260.0
      },
      "2021": {
-      "distribuido_mi": 325.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1177.631,
       "acoes_on": 503735259.0,
       "acoes_pn": 1007470260.0
      },
      "2022": {
-      "distribuido_mi": 450.3,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1151.538,
       "acoes_on": 503735259.0,
       "acoes_pn": 1007470260.0
      },
      "2023": {
-      "distribuido_mi": 452.4,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1503.363,
       "acoes_on": 503735259.0,
       "acoes_pn": 1007470260.0
      },
      "2024": {
-      "distribuido_mi": 462.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1545.347,
       "acoes_on": 503735259.0,
       "acoes_pn": 1007470260.0
      },
      "2025": {
-      "distribuido_mi": 585.3,
+      "distribuido_mi": 164.9,
       "lucro_mi": 2079.568,
       "acoes_on": 503735259.0,
       "acoes_pn": 1007470260.0
@@ -2684,7 +2356,7 @@
    "janela": "2020-2025",
    "avisos": [
     "composição do capital informada em milhares (corrigida)",
-    "2 devolução(ões) de capital fora das médias"
+    "sem proventos na B3 para a janela"
    ],
    "qtd_mi": 7487.693,
    "acoes_ref": "2026-09-30",
@@ -2692,25 +2364,21 @@
    "lucro12m_ate": "2026-09",
    "vpa": 13.2911,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 1.0347,
-   "dy_medio": 0.0686,
-   "pct_jcp": 0.9698,
-   "payout_media6": 0.6165,
-   "payout": 0.4603,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.6226,
+   "payout_media": 0.0,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.5758,
-   "payout_12m_ate": "2026-12-13",
+   "payout_12m_ate": "2026-12-16",
    "pl_medio": 8.68,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 1.3358,
-     "2021": 1.3504,
-     "2022": 1.0675,
-     "2023": 0.7941,
-     "2024": 0.7668,
-     "2025": 0.8934
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
     },
     "lucro_anual_mi": {
      "2020": 14056.148,
@@ -2730,37 +2398,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 10455.6,
+      "distribuido_mi": 0.0,
       "lucro_mi": 14056.148,
       "acoes_on": 3799866000.0,
       "acoes_pn": 3661007000.0
      },
      "2021": {
-      "distribuido_mi": 10578.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 14995.508,
       "acoes_on": 3802940000.0,
       "acoes_pn": 3664081000.0
      },
      "2022": {
-      "distribuido_mi": 8327.5,
+      "distribuido_mi": 0.0,
       "lucro_mi": 12358.525,
       "acoes_on": 3787533000.0,
       "acoes_pn": 3648674000.0
      },
      "2023": {
-      "distribuido_mi": 6201.4,
+      "distribuido_mi": 0.0,
       "lucro_mi": 8864.23,
       "acoes_on": 3791502000.0,
       "acoes_pn": 3652643000.0
      },
      "2024": {
-      "distribuido_mi": 6000.5,
+      "distribuido_mi": 0.0,
       "lucro_mi": 13035.452,
       "acoes_on": 3799243000.0,
       "acoes_pn": 3660384000.0
      },
      "2025": {
-      "distribuido_mi": 7002.5,
+      "distribuido_mi": 0.0,
       "lucro_mi": 15463.827,
       "acoes_on": 3805029000.0,
       "acoes_pn": 3666171000.0
@@ -2773,7 +2441,7 @@
    "janela": "2020-2025",
    "avisos": [
     "composição do capital informada em milhares (corrigida)",
-    "2 devolução(ões) de capital fora das médias"
+    "sem proventos na B3 para a janela"
    ],
    "qtd_mi": 7487.693,
    "acoes_ref": "2026-09-30",
@@ -2781,25 +2449,21 @@
    "lucro12m_ate": "2026-09",
    "vpa": 13.2911,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 1.1381,
-   "dy_medio": 0.0688,
-   "pct_jcp": 0.9698,
-   "payout_media6": 0.6165,
-   "payout": 0.4603,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.6226,
+   "payout_media": 0.0,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.5758,
-   "payout_12m_ate": "2026-12-13",
+   "payout_12m_ate": "2026-12-16",
    "pl_medio": 9.383,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 1.4694,
-     "2021": 1.4854,
-     "2022": 1.1742,
-     "2023": 0.8735,
-     "2024": 0.8435,
-     "2025": 0.9828
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
     },
     "lucro_anual_mi": {
      "2020": 14056.148,
@@ -2819,37 +2483,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 10455.6,
+      "distribuido_mi": 0.0,
       "lucro_mi": 14056.148,
       "acoes_on": 3799866000.0,
       "acoes_pn": 3661007000.0
      },
      "2021": {
-      "distribuido_mi": 10578.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 14995.508,
       "acoes_on": 3802940000.0,
       "acoes_pn": 3664081000.0
      },
      "2022": {
-      "distribuido_mi": 8327.5,
+      "distribuido_mi": 0.0,
       "lucro_mi": 12358.525,
       "acoes_on": 3787533000.0,
       "acoes_pn": 3648674000.0
      },
      "2023": {
-      "distribuido_mi": 6201.4,
+      "distribuido_mi": 0.0,
       "lucro_mi": 8864.23,
       "acoes_on": 3791502000.0,
       "acoes_pn": 3652643000.0
      },
      "2024": {
-      "distribuido_mi": 6000.5,
+      "distribuido_mi": 0.0,
       "lucro_mi": 13035.452,
       "acoes_on": 3799243000.0,
       "acoes_pn": 3660384000.0
      },
      "2025": {
-      "distribuido_mi": 7002.5,
+      "distribuido_mi": 0.0,
       "lucro_mi": 15463.827,
       "acoes_on": 3805029000.0,
       "acoes_pn": 3666171000.0
@@ -2862,7 +2526,7 @@
    "janela": "2020-2025",
    "avisos": [
     "composição do capital informada em milhares (corrigida)",
-    "2 devolução(ões) de capital fora das médias"
+    "sem proventos na B3 para a janela"
    ],
    "qtd_mi": 7487.693,
    "acoes_ref": "2026-09-30",
@@ -2870,25 +2534,21 @@
    "lucro12m_ate": "2026-09",
    "vpa": 26.5822,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 2.1728,
-   "dy_medio": 0.0687,
-   "pct_jcp": 0.9698,
-   "payout_media6": 0.6165,
-   "payout": 0.4603,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.6226,
+   "payout_media": 0.0,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.5758,
-   "payout_12m_ate": "2026-12-13",
+   "payout_12m_ate": "2026-12-16",
    "pl_medio": 9.018,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 2.8053,
-     "2021": 2.8358,
-     "2022": 2.2417,
-     "2023": 1.6676,
-     "2024": 1.6102,
-     "2025": 1.8762
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
     },
     "lucro_anual_mi": {
      "2020": 14056.148,
@@ -2908,37 +2568,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 10455.6,
+      "distribuido_mi": 0.0,
       "lucro_mi": 14056.148,
       "acoes_on": 3799866000.0,
       "acoes_pn": 3661007000.0
      },
      "2021": {
-      "distribuido_mi": 10578.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 14995.508,
       "acoes_on": 3802940000.0,
       "acoes_pn": 3664081000.0
      },
      "2022": {
-      "distribuido_mi": 8327.5,
+      "distribuido_mi": 0.0,
       "lucro_mi": 12358.525,
       "acoes_on": 3787533000.0,
       "acoes_pn": 3648674000.0
      },
      "2023": {
-      "distribuido_mi": 6201.4,
+      "distribuido_mi": 0.0,
       "lucro_mi": 8864.23,
       "acoes_on": 3791502000.0,
       "acoes_pn": 3652643000.0
      },
      "2024": {
-      "distribuido_mi": 6000.5,
+      "distribuido_mi": 0.0,
       "lucro_mi": 13035.452,
       "acoes_on": 3799243000.0,
       "acoes_pn": 3660384000.0
      },
      "2025": {
-      "distribuido_mi": 7002.5,
+      "distribuido_mi": 0.0,
       "lucro_mi": 15463.827,
       "acoes_on": 3805029000.0,
       "acoes_pn": 3666171000.0
@@ -2950,7 +2610,7 @@
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "3 devolução(ões) de capital fora das médias"
+    "1 devolução(ões) de capital fora das médias"
    ],
    "qtd_mi": 3195.6064,
    "acoes_ref": "2026-09-30",
@@ -2958,28 +2618,28 @@
    "lucro12m_ate": "2026-09",
    "vpa": 20.8911,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 1.3319,
-   "dy_medio": 0.0557,
+   "div_medio6": 0.0183,
+   "dy_medio": 0.0006,
    "eventos_acoes": [
     "2025-04-14: ×2"
    ],
-   "pct_jcp": 0.9177,
-   "payout_media6": 0.8319,
-   "payout": 0.5557,
+   "pct_jcp": 1.0,
+   "payout_media6": 0.011,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.8597,
+   "payout_media": 0.0095,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.54,
-   "payout_12m_ate": "2026-12-13",
+   "payout_12m_ate": "2026-12-16",
    "pl_medio": 15.17,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 1.7076,
-     "2021": 1.7313,
-     "2022": 1.5281,
-     "2023": 1.0292,
-     "2024": 0.9477,
-     "2025": 1.0472
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0.1095
     },
     "lucro_anual_mi": {
      "2020": 4770.527,
@@ -2999,37 +2659,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 5765.4,
+      "distribuido_mi": 0.0,
       "lucro_mi": 4770.527,
       "acoes_on": 1688174000.0,
       "acoes_pn": null
      },
      "2021": {
-      "distribuido_mi": 5806.6,
+      "distribuido_mi": 0.0,
       "lucro_mi": 6239.364,
       "acoes_on": 1676938000.0,
       "acoes_pn": null
      },
      "2022": {
-      "distribuido_mi": 5084.3,
+      "distribuido_mi": 0.0,
       "lucro_mi": 4085.013,
       "acoes_on": 1663556731.0,
       "acoes_pn": null
      },
      "2023": {
-      "distribuido_mi": 3401.8,
+      "distribuido_mi": 0.0,
       "lucro_mi": 5029.389,
       "acoes_on": 1652584004.0,
       "acoes_pn": null
      },
      "2024": {
-      "distribuido_mi": 3083.1,
+      "distribuido_mi": 0.0,
       "lucro_mi": 5547.948,
       "acoes_on": 1626682604.0,
       "acoes_pn": null
      },
      "2025": {
-      "distribuido_mi": 3346.4,
+      "distribuido_mi": 350.0,
       "lucro_mi": 6167.906,
       "acoes_on": 3195606352.0,
       "acoes_pn": null
@@ -3047,25 +2707,25 @@
    "lucro12m_ate": "2026-09",
    "vpa": 10.6208,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 1.0035,
-   "dy_medio": 0.0609,
-   "pct_jcp": 0.4772,
-   "payout_media6": 0.8641,
-   "payout": 0.8753,
+   "div_medio6": 0.1542,
+   "dy_medio": 0.0076,
+   "pct_jcp": 0.1901,
+   "payout_media6": 0.1317,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.8038,
+   "payout_media": 0.0854,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.8517,
-   "payout_12m_ate": "2026-12-13",
+   "payout_12m_ate": "2026-12-16",
    "pl_medio": 12.686,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 0.4474,
-     "2021": 0.4328,
-     "2022": 0.5784,
-     "2023": 0.9088,
-     "2024": 1.1404,
-     "2025": 2.5132
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0.9249
     },
     "lucro_anual_mi": {
      "2020": 1843.69,
@@ -3085,37 +2745,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 1082.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1843.69,
       "acoes_on": 2420406967.0,
       "acoes_pn": null
      },
      "2021": {
-      "distribuido_mi": 1047.6,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2957.174,
       "acoes_on": 2420406141.0,
       "acoes_pn": null
      },
      "2022": {
-      "distribuido_mi": 1400.3,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1670.755,
       "acoes_on": 2420804398.0,
       "acoes_pn": 12247.0
      },
      "2023": {
-      "distribuido_mi": 2199.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2837.422,
       "acoes_on": 2420599036.0,
       "acoes_pn": null
      },
      "2024": {
-      "distribuido_mi": 2760.6,
+      "distribuido_mi": 0.0,
       "lucro_mi": 3153.881,
       "acoes_on": 2420603078.0,
       "acoes_pn": null
      },
      "2025": {
-      "distribuido_mi": 6003.1,
+      "distribuido_mi": 2209.4,
       "lucro_mi": 4311.984,
       "acoes_on": 2388668322.0,
       "acoes_pn": null
@@ -3127,7 +2787,8 @@
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "composição do capital informada em milhares (corrigida)"
+    "composição do capital informada em milhares (corrigida)",
+    "sem proventos na B3 para a janela"
    ],
    "qtd_mi": 1033.497,
    "acoes_ref": "2026-09-30",
@@ -3135,25 +2796,21 @@
    "lucro12m_ate": "2026-09",
    "vpa": 7.9583,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 1.2359,
-   "dy_medio": 0.1045,
-   "pct_jcp": 0.4111,
-   "payout_media6": 0.7252,
-   "payout": 0.7184,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.7501,
+   "payout_media": 0.0,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.654,
-   "payout_12m_ate": "2026-12-13",
+   "payout_12m_ate": "2026-12-16",
    "pl_medio": 7.408,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 1.0703,
-     "2021": 1.5012,
-     "2022": 1.6182,
-     "2023": 0.9715,
-     "2024": 1.1775,
-     "2025": 1.0764
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
     },
     "lucro_anual_mi": {
      "2020": 2262.927,
@@ -3173,37 +2830,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 1106.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2262.927,
       "acoes_on": 590714000.0,
       "acoes_pn": 442783000.0
      },
      "2021": {
-      "distribuido_mi": 1551.5,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2213.714,
       "acoes_on": 590714000.0,
       "acoes_pn": 442783000.0
      },
      "2022": {
-      "distribuido_mi": 1672.4,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1449.215,
       "acoes_on": 590714000.0,
       "acoes_pn": 442783000.0
      },
      "2023": {
-      "distribuido_mi": 1004.0,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1367.72,
       "acoes_on": 590714000.0,
       "acoes_pn": 442783000.0
      },
      "2024": {
-      "distribuido_mi": 1216.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1693.915,
       "acoes_on": 590714000.0,
       "acoes_pn": 442783000.0
      },
      "2025": {
-      "distribuido_mi": 1112.5,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1579.863,
       "acoes_on": 590714000.0,
       "acoes_pn": 442783000.0
@@ -3215,7 +2872,8 @@
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "composição do capital informada em milhares (corrigida)"
+    "composição do capital informada em milhares (corrigida)",
+    "sem proventos na B3 para a janela"
    ],
    "qtd_mi": 1033.497,
    "acoes_ref": "2026-09-30",
@@ -3223,25 +2881,21 @@
    "lucro12m_ate": "2026-09",
    "vpa": 7.9583,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 1.2359,
-   "dy_medio": 0.1041,
-   "pct_jcp": 0.4111,
-   "payout_media6": 0.7252,
-   "payout": 0.7184,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.7501,
+   "payout_media": 0.0,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.654,
-   "payout_12m_ate": "2026-12-13",
+   "payout_12m_ate": "2026-12-16",
    "pl_medio": 7.471,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 1.0703,
-     "2021": 1.5012,
-     "2022": 1.6182,
-     "2023": 0.9715,
-     "2024": 1.1775,
-     "2025": 1.0764
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
     },
     "lucro_anual_mi": {
      "2020": 2262.927,
@@ -3261,37 +2915,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 1106.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2262.927,
       "acoes_on": 590714000.0,
       "acoes_pn": 442783000.0
      },
      "2021": {
-      "distribuido_mi": 1551.5,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2213.714,
       "acoes_on": 590714000.0,
       "acoes_pn": 442783000.0
      },
      "2022": {
-      "distribuido_mi": 1672.4,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1449.215,
       "acoes_on": 590714000.0,
       "acoes_pn": 442783000.0
      },
      "2023": {
-      "distribuido_mi": 1004.0,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1367.72,
       "acoes_on": 590714000.0,
       "acoes_pn": 442783000.0
      },
      "2024": {
-      "distribuido_mi": 1216.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1693.915,
       "acoes_on": 590714000.0,
       "acoes_pn": 442783000.0
      },
      "2025": {
-      "distribuido_mi": 1112.5,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1579.863,
       "acoes_on": 590714000.0,
       "acoes_pn": 442783000.0
@@ -3303,7 +2957,8 @@
    "fator": 3,
    "janela": "2020-2025",
    "avisos": [
-    "composição do capital informada em milhares (corrigida)"
+    "composição do capital informada em milhares (corrigida)",
+    "sem proventos na B3 para a janela"
    ],
    "qtd_mi": 1033.497,
    "acoes_ref": "2026-09-30",
@@ -3311,25 +2966,21 @@
    "lucro12m_ate": "2026-09",
    "vpa": 23.8748,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 3.7076,
-   "dy_medio": 0.1045,
-   "pct_jcp": 0.4111,
-   "payout_media6": 0.7252,
-   "payout": 0.7184,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.7501,
+   "payout_media": 0.0,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.654,
-   "payout_12m_ate": "2026-12-13",
+   "payout_12m_ate": "2026-12-16",
    "pl_medio": 7.447,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 3.211,
-     "2021": 4.5037,
-     "2022": 4.8546,
-     "2023": 2.9145,
-     "2024": 3.5325,
-     "2025": 3.2293
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
     },
     "lucro_anual_mi": {
      "2020": 2262.927,
@@ -3349,37 +3000,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 1106.2,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2262.927,
       "acoes_on": 590714000.0,
       "acoes_pn": 442783000.0
      },
      "2021": {
-      "distribuido_mi": 1551.5,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2213.714,
       "acoes_on": 590714000.0,
       "acoes_pn": 442783000.0
      },
      "2022": {
-      "distribuido_mi": 1672.4,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1449.215,
       "acoes_on": 590714000.0,
       "acoes_pn": 442783000.0
      },
      "2023": {
-      "distribuido_mi": 1004.0,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1367.72,
       "acoes_on": 590714000.0,
       "acoes_pn": 442783000.0
      },
      "2024": {
-      "distribuido_mi": 1216.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1693.915,
       "acoes_on": 590714000.0,
       "acoes_pn": 442783000.0
      },
      "2025": {
-      "distribuido_mi": 1112.5,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1579.863,
       "acoes_on": 590714000.0,
       "acoes_pn": 442783000.0
@@ -3390,35 +3041,31 @@
   "KLBN4": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "sem proventos na B3 para a janela"
+   ],
    "qtd_mi": 6116.6768,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 69.421,
    "lucro12m_ate": "2026-09",
    "vpa": 1.6157,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 0.2086,
-   "dy_medio": 0.0505,
    "eventos_acoes": [
     "2025-12-17: ×1.01"
    ],
-   "pct_jcp": 0.2274,
-   "payout_media6": 0.6554,
-   "payout": 0.9107,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.6843,
+   "payout_media": 0.0,
    "payout_media_anos": "2020-2025 (média de 5 anos, sem 2020)",
-   "payout_12m": 15.9111,
-   "payout_12m_ate": "2026-12-13",
    "pl_medio": 9.248,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 0.0043,
-     "2021": 0.0725,
-     "2022": 0.2988,
-     "2023": 0.2681,
-     "2024": 0.2716,
-     "2025": 0.336
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
     },
     "lucro_anual_mi": {
      "2020": -2487.87,
@@ -3438,37 +3085,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 23.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": -2487.87,
       "acoes_on": 2055199677.0,
       "acoes_pn": 3430048489.0
      },
      "2021": {
-      "distribuido_mi": 402.0,
+      "distribuido_mi": 0.0,
       "lucro_mi": 3019.87,
       "acoes_on": 2056588197.0,
       "acoes_pn": 3435602569.0
      },
      "2022": {
-      "distribuido_mi": 1660.6,
+      "distribuido_mi": 0.0,
       "lucro_mi": 4691.729,
       "acoes_on": 2058556043.0,
       "acoes_pn": 3443473953.0
      },
      "2023": {
-      "distribuido_mi": 1494.0,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2694.538,
       "acoes_on": 2061466118.0,
       "acoes_pn": 3455114253.0
      },
      "2024": {
-      "distribuido_mi": 1667.5,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1831.011,
       "acoes_on": 2269821404.0,
       "acoes_pn": 3809460163.0
      },
      "2025": {
-      "distribuido_mi": 2061.6,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1403.135,
       "acoes_on": 2291592185.0,
       "acoes_pn": 3843835480.0
@@ -3479,35 +3126,31 @@
   "KLBN11": {
    "fator": 5,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "sem proventos na B3 para a janela"
+   ],
    "qtd_mi": 6116.6768,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 69.421,
    "lucro12m_ate": "2026-09",
    "vpa": 8.0786,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 1.0428,
-   "dy_medio": 0.0501,
    "eventos_acoes": [
     "2025-12-17: ×1.01"
    ],
-   "pct_jcp": 0.2274,
-   "payout_media6": 0.6554,
-   "payout": 0.9107,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.6843,
+   "payout_media": 0.0,
    "payout_media_anos": "2020-2025 (média de 5 anos, sem 2020)",
-   "payout_12m": 15.9111,
-   "payout_12m_ate": "2026-12-13",
    "pl_medio": 9.569,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 0.0216,
-     "2021": 0.3623,
-     "2022": 1.4942,
-     "2023": 1.3407,
-     "2024": 1.3579,
-     "2025": 1.6801
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
     },
     "lucro_anual_mi": {
      "2020": -2487.87,
@@ -3527,37 +3170,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 23.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": -2487.87,
       "acoes_on": 2055199677.0,
       "acoes_pn": 3430048489.0
      },
      "2021": {
-      "distribuido_mi": 402.0,
+      "distribuido_mi": 0.0,
       "lucro_mi": 3019.87,
       "acoes_on": 2056588197.0,
       "acoes_pn": 3435602569.0
      },
      "2022": {
-      "distribuido_mi": 1660.6,
+      "distribuido_mi": 0.0,
       "lucro_mi": 4691.729,
       "acoes_on": 2058556043.0,
       "acoes_pn": 3443473953.0
      },
      "2023": {
-      "distribuido_mi": 1494.0,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2694.538,
       "acoes_on": 2061466118.0,
       "acoes_pn": 3455114253.0
      },
      "2024": {
-      "distribuido_mi": 1667.5,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1831.011,
       "acoes_on": 2269821404.0,
       "acoes_pn": 3809460163.0
      },
      "2025": {
-      "distribuido_mi": 2061.6,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1403.135,
       "acoes_on": 2291592185.0,
       "acoes_pn": 3843835480.0
@@ -3568,35 +3211,31 @@
   "KLBN3": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "sem proventos na B3 para a janela"
+   ],
    "qtd_mi": 6116.6768,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 69.421,
    "lucro12m_ate": "2026-09",
    "vpa": 1.6157,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 0.2086,
-   "dy_medio": 0.0484,
    "eventos_acoes": [
     "2025-12-17: ×1.01"
    ],
-   "pct_jcp": 0.2274,
-   "payout_media6": 0.6554,
-   "payout": 0.9107,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.6843,
+   "payout_media": 0.0,
    "payout_media_anos": "2020-2025 (média de 5 anos, sem 2020)",
-   "payout_12m": 15.9111,
-   "payout_12m_ate": "2026-12-13",
    "pl_medio": 10.842,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 0.0043,
-     "2021": 0.0725,
-     "2022": 0.2988,
-     "2023": 0.2681,
-     "2024": 0.2716,
-     "2025": 0.336
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
     },
     "lucro_anual_mi": {
      "2020": -2487.87,
@@ -3616,37 +3255,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 23.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": -2487.87,
       "acoes_on": 2055199677.0,
       "acoes_pn": 3430048489.0
      },
      "2021": {
-      "distribuido_mi": 402.0,
+      "distribuido_mi": 0.0,
       "lucro_mi": 3019.87,
       "acoes_on": 2056588197.0,
       "acoes_pn": 3435602569.0
      },
      "2022": {
-      "distribuido_mi": 1660.6,
+      "distribuido_mi": 0.0,
       "lucro_mi": 4691.729,
       "acoes_on": 2058556043.0,
       "acoes_pn": 3443473953.0
      },
      "2023": {
-      "distribuido_mi": 1494.0,
+      "distribuido_mi": 0.0,
       "lucro_mi": 2694.538,
       "acoes_on": 2061466118.0,
       "acoes_pn": 3455114253.0
      },
      "2024": {
-      "distribuido_mi": 1667.5,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1831.011,
       "acoes_on": 2269821404.0,
       "acoes_pn": 3809460163.0
      },
      "2025": {
-      "distribuido_mi": 2061.6,
+      "distribuido_mi": 0.0,
       "lucro_mi": 1403.135,
       "acoes_on": 2291592185.0,
       "acoes_pn": 3843835480.0
@@ -3664,25 +3303,25 @@
    "lucro12m_ate": "2026-09",
    "vpa": 39.1581,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 6.8189,
-   "dy_medio": 0.2184,
-   "pct_jcp": 0.263,
-   "payout_media6": 0.9294,
-   "payout": 0.76,
+   "div_medio6": 0.1572,
+   "dy_medio": 0.0048,
+   "pct_jcp": 0.6857,
+   "payout_media6": 0.0212,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 1.0049,
+   "payout_media": 0.0184,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.4466,
-   "payout_12m_ate": "2026-12-13",
+   "payout_12m_ate": "2026-12-16",
    "pl_medio": 3.556,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 0.0005,
-     "2021": 5.6532,
-     "2022": 16.7666,
-     "2023": 7.3184,
-     "2024": 7.9024,
-     "2025": 3.2724
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0.9432
     },
     "lucro_anual_mi": {
      "2020": 7108.0,
@@ -3702,37 +3341,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 1787.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": 7108.0,
       "acoes_on": 7442231000.0,
       "acoes_pn": 5601970000.0
      },
      "2021": {
-      "distribuido_mi": 73741.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": 106668.0,
       "acoes_on": 7442231382.0,
       "acoes_pn": 5601969879.0
      },
      "2022": {
-      "distribuido_mi": 218707.4,
+      "distribuido_mi": 0.0,
       "lucro_mi": 188328.0,
       "acoes_on": 7442231382.0,
       "acoes_pn": 5601969879.0
      },
      "2023": {
-      "distribuido_mi": 94701.0,
+      "distribuido_mi": 0.0,
       "lucro_mi": 124606.0,
       "acoes_on": 7442231382.0,
       "acoes_pn": 5497905879.0
      },
      "2024": {
-      "distribuido_mi": 101852.4,
+      "distribuido_mi": 0.0,
       "lucro_mi": 36606.0,
       "acoes_on": 7442231382.0,
       "acoes_pn": 5446501379.0
      },
      "2025": {
-      "distribuido_mi": 42177.4,
+      "distribuido_mi": 12156.8,
       "lucro_mi": 110129.0,
       "acoes_on": 7442231382.0,
       "acoes_pn": 5446501379.0
@@ -3750,25 +3389,25 @@
    "lucro12m_ate": "2026-09",
    "vpa": 39.1581,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 6.8588,
-   "dy_medio": 0.2042,
-   "pct_jcp": 0.263,
-   "payout_media6": 0.9294,
-   "payout": 0.76,
+   "div_medio6": 0.1572,
+   "dy_medio": 0.0044,
+   "pct_jcp": 0.6857,
+   "payout_media6": 0.0212,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 1.0049,
+   "payout_media": 0.0184,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.4466,
-   "payout_12m_ate": "2026-12-13",
+   "payout_12m_ate": "2026-12-16",
    "pl_medio": 3.768,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 0.2399,
-     "2021": 5.6532,
-     "2022": 16.7666,
-     "2023": 7.3184,
-     "2024": 7.9024,
-     "2025": 3.2724
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0.9432
     },
     "lucro_anual_mi": {
      "2020": 7108.0,
@@ -3788,37 +3427,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 1787.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": 7108.0,
       "acoes_on": 7442231000.0,
       "acoes_pn": 5601970000.0
      },
      "2021": {
-      "distribuido_mi": 73741.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": 106668.0,
       "acoes_on": 7442231382.0,
       "acoes_pn": 5601969879.0
      },
      "2022": {
-      "distribuido_mi": 218707.4,
+      "distribuido_mi": 0.0,
       "lucro_mi": 188328.0,
       "acoes_on": 7442231382.0,
       "acoes_pn": 5601969879.0
      },
      "2023": {
-      "distribuido_mi": 94701.0,
+      "distribuido_mi": 0.0,
       "lucro_mi": 124606.0,
       "acoes_on": 7442231382.0,
       "acoes_pn": 5497905879.0
      },
      "2024": {
-      "distribuido_mi": 101852.4,
+      "distribuido_mi": 0.0,
       "lucro_mi": 36606.0,
       "acoes_on": 7442231382.0,
       "acoes_pn": 5446501379.0
      },
      "2025": {
-      "distribuido_mi": 42177.4,
+      "distribuido_mi": 12156.8,
       "lucro_mi": 110129.0,
       "acoes_on": 7442231382.0,
       "acoes_pn": 5446501379.0
@@ -3830,7 +3469,8 @@
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "composição do capital informada em milhares (corrigida)"
+    "composição do capital informada em milhares (corrigida)",
+    "sem proventos na B3 para a janela"
    ],
    "qtd_mi": 4072.366,
    "acoes_ref": "2026-09-30",
@@ -3838,25 +3478,21 @@
    "lucro12m_ate": "2026-09",
    "vpa": 47.8243,
    "vpa_ref": "2026-09-30",
-   "div_medio6": 7.2815,
-   "dy_medio": 0.0985,
-   "pct_jcp": 0.46,
-   "payout_media6": 0.6037,
-   "payout": 0.7233,
+   "payout": 0.0,
    "payout_anos": "2023-2025 (mediana)",
-   "payout_media": 0.8556,
+   "payout_media": 0.0,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 3.7796,
-   "payout_12m_ate": "2026-12-13",
+   "payout_12m_ate": "2026-12-16",
    "pl_medio": 8.177,
    "detalhe": {
     "proventos_por_ano": {
-     "2020": 2.4075,
-     "2021": 14.6486,
-     "2022": 7.5833,
-     "2023": 6.0778,
-     "2024": 5.3529,
-     "2025": 7.619
+     "2020": 0,
+     "2021": 0,
+     "2022": 0,
+     "2023": 0,
+     "2024": 0,
+     "2025": 0
     },
     "lucro_anual_mi": {
      "2020": 26713.0,
@@ -3876,37 +3512,37 @@
     },
     "payout_por_ano": {
      "2020": {
-      "distribuido_mi": 12350.3,
+      "distribuido_mi": 0.0,
       "lucro_mi": 26713.0,
       "acoes_on": 5129911000.0,
       "acoes_pn": null
      },
      "2021": {
-      "distribuido_mi": 70893.4,
+      "distribuido_mi": 0.0,
       "lucro_mi": 121228.0,
       "acoes_on": 4839617000.0,
       "acoes_pn": null
      },
      "2022": {
-      "distribuido_mi": 33996.6,
+      "distribuido_mi": 0.0,
       "lucro_mi": 95924.0,
       "acoes_on": 4483078000.0,
       "acoes_pn": null
      },
      "2023": {
-      "distribuido_mi": 26133.6,
+      "distribuido_mi": 0.0,
       "lucro_mi": 39940.0,
       "acoes_on": 4299854000.0,
       "acoes_pn": null
      },
      "2024": {
-      "distribuido_mi": 22849.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": 31592.0,
       "acoes_on": 4268720000.0,
       "acoes_pn": null
      },
      "2025": {
-      "distribuido_mi": 32523.9,
+      "distribuido_mi": 0.0,
       "lucro_mi": 13814.0,
       "acoes_on": 4268779000.0,
       "acoes_pn": null
@@ -3915,33 +3551,7 @@
    }
   }
  },
- "sites": {
-  "ABCB": "https://www.abcbrasil.com.br",
-  "ALUP": "https://www.alupar.com.br",
-  "BRSR": "https://www.banrisul.com.br/ri",
-  "BBSE": "https://www.bbseguridaderi.com.br",
-  "BBDC": "https://www.bradesco.com.br",
-  "BBAS": "https://www.bb.com.br",
-  "BPAC": "https://www.btgpactual.com",
-  "CMIG": "https://www.cemig.com.br",
-  "CSMG": "https://www.copasa.com.br",
-  "CPLE": "http://ri.copel.com",
-  "CPFE": "https://www.cpfl.com.br",
-  "ENGI": "https://www.energisa.com.br",
-  "EGIE": "https://www.engie.com.br",
-  "EQTL": "https://www.equatorialenergia.com.br",
-  "ISAE": "http://www.isaenergiabrasil.com.br/",
-  "ITUB": "https://www.itau-unibanco.com.br/relacoes-com-investidores",
-  "ITSA": "https://www.itausa.com.br",
-  "PSSA": "https://www.portoseguro.com.br",
-  "SBSP": "https://www.sabesp.com.br",
-  "SAPR": "https://www.sanepar.com.br",
-  "SANB": "https://www.santander.com.br",
-  "VIVT": "https://www.telefonica.com.br",
-  "TAEE": "https://www.taesa.com.br",
-  "KLBN": "https://www.klabin.com.br",
-  "PETR": "https://www.petrobras.com.br"
- },
+ "sites": {},
  "fontes": {
   "contabeis": "CVM – Dados Abertos (ITR e DFP)",
   "proventos": "B3 – proventos em dinheiro",
