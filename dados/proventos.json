@@ -21922,18 +21922,18 @@
    "tipo": "DIVIDENDO",
    "valor": 0.3699770035,
    "data_com": "2025-12-16",
-   "pagamento": "2025-12-26",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "Complementar/2025"
+   "referente": ""
   },
   {
    "classe": "ON",
    "tipo": "JCP",
    "valor": 0.1574749869,
    "data_com": "2025-12-16",
-   "pagamento": "2025-12-26",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "Complementar/2020"
+   "referente": ""
   },
   {
    "classe": "ON",
@@ -24187,7 +24187,7 @@
   {
    "classe": "ON",
    "tipo": "JCP",
-   "valor": 0.23,
+   "valor": 0.22998993175,
    "data_com": "2026-12-03",
    "pagamento": "2027-12-29",
    "ano_ref": 2026,
@@ -44715,6 +44715,15 @@
    "pagamento": "2027-04-30",
    "ano_ref": 2026,
    "referente": "3º Trimestre/2026"
+  },
+  {
+   "classe": "ON",
+   "tipo": "JCP",
+   "valor": 0.5308320634,
+   "data_com": "2026-12-16",
+   "pagamento": "2027-04-30",
+   "ano_ref": 2026,
+   "referente": "4º Trimestre/2026"
   }
  ],
  "SANB": [
