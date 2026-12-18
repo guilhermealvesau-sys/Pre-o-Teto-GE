@@ -23099,6 +23099,15 @@
    "pagamento": "2027-02-05",
    "ano_ref": 2026,
    "referente": "1º Semestre/2026"
+  },
+  {
+   "classe": "ON",
+   "tipo": "JCP",
+   "valor": 0.07236750731,
+   "data_com": "2026-12-17",
+   "pagamento": "2027-01-12",
+   "ano_ref": 2026,
+   "referente": "Anual/2026"
   }
  ],
  "ENGI": [
@@ -26054,18 +26063,18 @@
    "tipo": "JCP",
    "valor": 0.224999,
    "data_com": "2025-12-17",
-   "pagamento": "2025-12-30",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "Anual/2025"
+   "referente": ""
   },
   {
    "classe": "PN",
    "tipo": "JCP",
    "valor": 0.224999,
    "data_com": "2025-12-17",
-   "pagamento": "2025-12-30",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "Anual/2025"
+   "referente": ""
   },
   {
    "classe": "ON",
