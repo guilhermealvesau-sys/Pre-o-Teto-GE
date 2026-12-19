@@ -13155,18 +13155,18 @@
    "tipo": "JCP",
    "valor": 0.165007674,
    "data_com": "2025-12-18",
-   "pagamento": "2026-02-13",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "2º Semestre/2025"
+   "referente": ""
   },
   {
    "classe": "PNA",
    "tipo": "JCP",
    "valor": 0.165007674,
    "data_com": "2025-12-18",
-   "pagamento": "2026-02-13",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "2º Semestre/2025"
+   "referente": ""
   },
   {
    "classe": "ON",
@@ -23078,9 +23078,9 @@
    "tipo": "JCP",
    "valor": 0.08754276626,
    "data_com": "2025-12-18",
-   "pagamento": "2026-05-20",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "Anual/2025"
+   "referente": ""
   },
   {
    "classe": "ON",

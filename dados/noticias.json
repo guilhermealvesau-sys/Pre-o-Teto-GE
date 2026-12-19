@@ -1,15 +1,12 @@
 {
- "atualizado_em": "2026-12-18T15:51:04+00:00",
+ "atualizado_em": "2026-12-19T15:06:57+00:00",
  "fonte": "Google Notícias (RSS, edição Brasil, últimos 14 dias)",
- "falhas": [],
+ "falhas": [
+  "SAPR",
+  "TAEE"
+ ],
  "por_emissor": {
   "ABCB": [
-   {
-    "titulo": "BlackRock reduz participação no Banco ABC Brasil",
-    "fonte": "Finance News",
-    "data": "2026-12-17T13:25:32+00:00",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObURqRWFoZTE1TEZGTTRMYlNhNDhKY091UktLZ2NwZmZaYzVBdEVmLTBDNHdxcDFVUnFIZmNZZ0xnUkpJMGZfaFhJX2x2WnVWOXN3Tndhd1RUN0JxN0tNZl9oX2Z1WU9SNFRkbXFNMGJrOW5PNHdGZjhwY1FDRkFJS3J5Y0ZVc0p5eXVqdg?oc=5"
-   },
    {
     "titulo": "BlackRock reduz participação acionária no Banco ABC Brasil",
     "fonte": "SpaceMoney",
@@ -37,12 +34,6 @@
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbW1NOTBtRDFLVEtGa2pKN29TOEdnRlFHX2ZUYm4yNC1fUWpPdmtMbDhtZ05xSEV1Y0RHeWtHRG16N05YN3NVdnByZ21IV0loOUVqRnBqN3hUQXY4OTZfajVuMmNXUmNRMXhOZS1hUVNicmZkUTBqS1g4LU9pczQwVGxma05sS2VlVHJfY25UeEUxVFF3QW1rT05lUUJ2OWRXWFZSRS02djJPSVdscjIwTmJISkI5blNDS0hObHZaN05HeExGcjFpcWt6MW1fcVdtZUROZlViZTJ4R2Fh?oc=5"
    },
    {
-    "titulo": "FERTILIZANTES | Brazil Potash e Alupar negociam linha de transmissão de US$ 207 milhões para Autazes",
-    "fonte": "Brasil Mineral",
-    "data": "2026-12-16T17:04:05+00:00",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMjRFd3l5V3V4dlJYUm1GeUpKSmJvX0x5ajlGa05TeHpQMzNGcDNCWHJtU2tSZVFOb09MaU5wZEhBNHdVMlRtQVM0MFBnTW5KNlBGV3hleWVBUzdrbEd2UkM2OFpMTzlnWFhmaUZva3o3VU9sejFNYnVubWlHYVFtNlRUZlJOaVROTDFETS1ld0RPdVJHQnJ0c3FiT0ZQajlENFFRT2dla282ZVRLNmdxV2Q1aDc2T21ENzNleVdR?oc=5"
-   },
-   {
     "titulo": "Fitch reduz perspectiva da nota de crédito da Alupar em moeda local de estável para negativa",
     "fonte": "Valor Econômico",
     "data": "2026-12-16T12:37:27+00:00",
@@ -50,9 +41,9 @@
    },
    {
     "titulo": "BRAZIL POTASH ASSINA MOU COM A ALUPAR PARA CONTRATO BOOT DA LINHA DE TRANSMISSÃO DE AUTAZES",
-    "fonte": "REDE BRASIL DE TELEVISÃO",
-    "data": "2026-12-16T12:07:35+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOU3lUd0VZOVAxZ2J4SGdkVTE3eFZmNFR3aEhRY21MbHp0UjhLY3pEMzhTeWVWd1lEMFJuUTFGeUxsNjVacUFncE4tbGR4Y1djUkZXbGxfcE5uZEtJdDBqc3JXQ1ZGTDlTeHg5MUYyWmw5LXVkbkJWbmladldCTHZ0OTZCSURZUElxMlUwVjJ4Yms0TlBrbVFCNlZoVDR5a2hxOHZ2dnFYMDlyYUZfdXh3YjNkazRuVGdNaTFZb0hZOHFtWnc?oc=5"
+    "fonte": "CNA7",
+    "data": "2026-12-16T11:06:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcG1idlFNSXVEN05RdTUzTFZjSmVVa2lJV050d2swSklNRDRfYS1md09BYnRhRU8wVUpIUUNhRlNxVTVRZXZCQ25HaGdIQkV4cHVYRVJmOWVqV1Y3a2NMd1VNNEhMMkFxZmx6TGxxY3lHN1BMTXRZd2p3YXRhUE15Vzh3aVBCNEZZdV91cGhEVnRyZTNSZWpYMm80U0pCX3NFWU5OcFJVbTgxS3lKQ3NDNjg5X2xvQmluVVFpV0FJMWZ5Vm9ScndPSw?oc=5"
    },
    {
     "titulo": "Provento da Eucatex e de outras 2 companhias, Americanas faz acordo com Receita, notícia da Alupar, Brisanet e de outras empresas",
@@ -77,9 +68,21 @@
     "fonte": "InfoMoney",
     "data": "2026-12-11T11:29:21+00:00",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMzNObEVITFpVTkJPaW9GcTlvXzFFRzR6ZjdKZzA1TDNPZFNMaDE4dDJpZHdJN0JQMmkzVi1vNEtCSnhvczJsQjlsNlBUMkI2S0Rlazd3Q0s3WE9pX29Cb1hhOEVoT3BzTm1QY2hPS0p6MURLSHRaNHZzc3hLYXowczFRT0JsWWV5ZmpnU2hZbU8yRVBKcHfSAZsBQVVfeXFMUFhaVzRyVG1OaTA0VEYxa2pXNi1OUnlUSGl4Z3B3V2xVVExxUFhrNWdyMTRsaWNWYmU5RXlvV0M0cWNxcE9QWGN6M0c0LXU4SWhpeEhHR3NMOW5nMkNPbHB3dzlBYmU3Nnh6UXhxUnFKOXZHMHZXQzZDR01WOU1CQU50czNOSTFvbmdBYkNJUWxoalZPeWxFMHlxelk?oc=5"
+   },
+   {
+    "titulo": "Alupar pagará em 5 de janeiro dividendo aprovado em 5 de novembro",
+    "fonte": "Finance News",
+    "data": "2026-12-10T08:00:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeExsdlZmVGpwMVFETWZjS0NtNGo1UVo4OGJ1ZmVubUxFUUVhckNjUGlSc1ZBUnA4YkktanNrQk1DeEx6S2Uxbjdyd3paeXR5MThjME81T0pwMGZBVVcxYUJLdXVLOVUwVFJOYkZIal8yR1paYW0tMW4waHlTSE9KNlU2eTV1QktITU9tYkdjTU1qaS1tR0pZR3VhY3dDbHo0VlRZ?oc=5"
    }
   ],
   "BRSR": [
+   {
+    "titulo": "Banrisul Cultural leva o Natal do Grupo Tholl a Tupanciretã após temporal",
+    "fonte": "Live MKT News",
+    "data": "2026-12-18T18:40:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMWhCcHdKRk80dFdiYkNMQVJtYnZTMVpBcmVPcjZtV0d2REpYX3dDbDNJUGVCTUY1cW9sclhzUGNmcUJPeTQxU1JtUGJZMm1OYUMyVEwxSG5oQnlBSkVzSklKU3N3N3lRRFYwYWZMUTVUOWxnNnd2NG5kMTNJRzVIMEtR?oc=5"
+   },
    {
     "titulo": "Brasil de Fato finaliza o ano com duas menções honrosas no 68º Prêmio ARI/Banrisul",
     "fonte": "Brasil de Fato",
@@ -121,115 +124,115 @@
     "fonte": "Jornal do Comércio",
     "data": "2026-12-16T20:27:25+00:00",
     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPOFk3a3ZDejNJQWRrYWhTc3hsU2NYeHZ2ODRsQ3BKRFhoQ2x5UmlpbGFZQTFyaFBQVE5SSnYyeFJGSW1KLXdEcEpjbDZjd29pcmc4WXJIVXBsd1o3b01mQ2ZXN0ZyTlBDRnNzNTFLUW9MbUpvQUtCa1gxMXprbTBnOGk4bGVMWGI2ejBncjRfR3RlNjRMOThKd1ZqVGE3VWE3aGVUV3o2ZEpzdDE2RkN2QjJsNUZYU3JpZDQ2b1ZGd3RrN2tjNDJ2TmZEem1rb0RpQkx3S215UzRuTWFfWHNxTnUybS1RNzJac2c5Wk5SVU5vZw?oc=5"
-   },
-   {
-    "titulo": "Jornal Movi, do Grupo Sinos, recebe homenagem no 68º Prêmio ARI-Banrisul de Jornalismo",
-    "fonte": "abc+",
-    "data": "2026-12-16T19:45:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOFlBRFk5N0JtdjlpS3ZsZzJrd0t6NVhUY1k1UDNjbENGVlpSS3ZSbFNuN0ZVMjRFWHU5U3FraV8ydHNGR1FNcmRkYXg5WGd3RGZ6MkE3RzhIcGVVRzd5c0Rha3hXVkczd01CeVJBOThXM3NhMEhBZEdGLWNGbE9aVFZXcnNnLV91TmNfWG1KOUs4TjBDT2h5Q1VUMFpUOW9vbk1rZ2hqWkR1M1ozUnVlM0NteG1xRG9pNUN4OHVGYnJaSmZNUGNKOWZMbjR3akE?oc=5"
    }
   ],
   "BBSE": [
    {
-    "titulo": "BB Seguridade (BBSE3): dividendos de quase 13% escondem um risco que preocupa o mercado",
+    "titulo": "BB Seguridade destinará 100% do lucro de 2026 a dividendos",
+    "fonte": "Let's Money",
+    "data": "2026-12-19T13:45:01+00:00",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVDFycUFrajB0ZjZwTUJqa29hdVBFNVo4Sk5FZDcyMlZ2OUV2U1hJNy1IOTZvNXB3SDBBV3hLdkUxdUQ4dE0yd1NKRm0yeVpYYTR5bkhIY3BZUnZCNHVmeVJfdjZULU9BcVZqeHJ3dmpHSFE4aEFqOGtrUzNJXzRNNVBOdUo?oc=5"
+   },
+   {
+    "titulo": "BB Seguridade distribuirá 100% do lucro, B3 pagará R$ 925 milhões e MDIA3 terá dividendos mensais",
     "fonte": "O Petróleo",
-    "data": "2026-12-17T19:01:05+00:00",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQTIzZFlQU1Z0ejdrMFAydVBQTURRYWIwVXdRb2w1eEM2U2lpSWQ2WEpxZUtEUU4zV25XR2ZnYkdmbzFMTHloOUlvdWxUMm5GQl9aR2JadDVhZ1hqX1VYeVR5QXY5bmRYRDlQa3EtMmtXc0hUTVAta081XzJVU2JabThmaGEzYWVRalEweWQ5RGo2dGo1WGV5YVYzV3I3ZGhFUmIxUXhXWWh4ZllkdlE?oc=5"
+    "data": "2026-12-19T12:30:44+00:00",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU2F0SWcwaW1LM1dXNmROcVpCS1AyeXhyRUNGNnJNV2NNWjVfR0sxRnB4M004S3hKRm9kN2RCQzIyNXB0eF9UVWNVbVNXVnZhUWRYQVFsSXdvMTZzdTlBdlFVdlFCWl9RVWV4TTNlT1BHT1FmYWxGazlqN3JtelVLLWRKWDZSaVZ6cEpRT05mVEpRZ192T204aTBuVmpobzdIdU5ETUNINGx5MDBuUng2TUlmMFI0VXJhZWo4Vg?oc=5"
    },
    {
-    "titulo": "BBSE3 vale a pena? O que os 32% de risco pós-contrato mudam na tese",
-    "fonte": "ativovirtual.com.br",
-    "data": "2026-12-17T10:45:04+00:00",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMkxhNXBKY1ZqTHNsTUtBQXdmMXFsbExVTjJzZ3dOVTd1bm8tWWdmMFZTWWxrQlNqWjV1MXdRaDgzTjRPRGF1N1o2dnl1QlppMjU1b2kxYkpZYU84THNib0JranE5WEhMVERNNGZfMmN6UjNwT0hEN0F4YWlrc2NJZi1uMDN4cjc4TmJmVk9KN2hXVHc4NzktNUVPWFNvc2VsUmxEb2hwZHZFRlYwSWplenpn?oc=5"
+    "titulo": "BB Seguridade destina 100% do lucro de 2026 a dividendos. Quando sai o valor por ação?",
+    "fonte": "Revista Empreende",
+    "data": "2026-12-19T12:04:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZWZQTWhnc3lNZTZlQUNXaHB4bEpsTDJxYlE2ZzRjcGZKUzZpMnFzQlplVGZZeTIyajJWSkNpZnVMYzJpSVQxOXlQODM3WlFKVUh2bjdhbVhYaEZxMWpCNkJfWnFZMmlKUnNYS003UTUweEJuYXVKWG5BN1JtUEktVENSY3ZYS185SUt3RktKd3k?oc=5"
    },
    {
-    "titulo": "BB Seguridade (BBSE3) enfrenta queda nos seguros e acende alerta sobre dividendos",
-    "fonte": "O Petróleo",
-    "data": "2026-12-15T21:32:47+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYXF3TUxlWXB1bWg2SkV0SWFXWW9DM2ZkVFp1cFRFMnV2bl9TaExEUzJlM1R3ajZWOGdrbnJmeFhTY1hfQW5ZTFZ4bzdmYW1RRGdjU3pXaDNfb081N3JscHN5UUhjXzdjbGNmV2JpVWZnbDVCc1RMSV96c0tqSDA0eWdXM1VkSW1Yek1KaXJ0VjU0Y1pCM2hTODAzblJJZXVwa28zcC1tM0o?oc=5"
+    "titulo": "BB Seguridade entrega 100% do lucro em dividendos",
+    "fonte": "DF Soberano",
+    "data": "2026-12-19T11:55:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQWdXb21uUkhFTTc2Q2lwWV9lNEhPQjRxQllEQng4QjJEaVE2emRjNXZRSURfcm1XMHI4WXI2QWtFbXBSTWRDRmp2UFk4UUtDNE9hQUFDT3lodlhKeHlHTVNGcGZGVHcxd1lzSVV1VlhvMmNTbDhpRVV4M2w1YnZpeVp0U0dPYmVHYmtmM2pOQjQ2bmwyXzdDajloYU4tN01sY3BTRHRHd1VlRk5mRjJJaVAtd09Tdw?oc=5"
    },
    {
-    "titulo": "BBSE3 e PETR4 avançam após 1º turno; veja o impacto na Bolsa",
-    "fonte": "Acionista.com.br",
-    "data": "2026-12-15T08:00:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa0RockV5TEZWX0NLMVdnMHdtcnRzaW1YdjRSVk92blJLZ0wwU3RlcXB4Z1NPWmVZOWNUOV9TTmtSdkJ0Zk81OWc0ZFlZS1ZGc2w4dEI0cUg5ZFVzcVdVaHdNM3F1WjdobWJQQ1dpVjdjNlh4aG96V2o2ZEpEYkRuU3J5YkVUc1I2Q240?oc=5"
+    "titulo": "BB Seguridade aprova destinação de 100% do lucro de 2026 a dividendos",
+    "fonte": "O Fluminense",
+    "data": "2026-12-19T10:30:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpMkpHZGVSeTZJWUl5ZDFWRzJJU1l3Z2NQZWU3aXExWE5ybXpRRFB1UExvdnhENkRGdmhhQ215aVY2Q2dGMlRUZVZ5clJ5VEE4dDlhQ0hrUHZkNVpvVTZfdExtU0VzQVFNVVZqam5pZnM?oc=5"
    },
    {
-    "titulo": "BB Seguridade (BBSE3): prêmios de seguros recuam em outubro, enquanto previdência avança 15,4%",
-    "fonte": "ADVFN",
-    "data": "2026-12-14T16:40:45+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1M3dtZlpxN3JoUlQyVU1XYlhrSlRvalowaGlQdGFWZ1JISGtZV2I5eUhZWi1qd0d4VGdmd1lfNDRPQ3h1RHgyeGFOdmJFY3lwWEs1MFBjcVlpcS0yOTdsMWZQSjZRRGN2Znc?oc=5"
+    "titulo": "BB Seguridade vai pagar 100% do lucro de 2026 em dividendos aos acionistas",
+    "fonte": "Folha de Curitiba",
+    "data": "2026-12-19T10:16:05+00:00",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9MVVpOU0YwUU96dmV3MDhIQmZxd19wN0lZclRtcE8tdUF6SkN5ejZnTm5kN0dieGF3Z1R2N0h0Z21mSHhybGRuYnJqRFJ2Ymk2WjZrZ1lkNDNjQ0plSW1iaDBETGNGbnprcHhLSW55US1kbFpaTmFoZFM0aw?oc=5"
    },
    {
-    "titulo": "BB Seguridade registra queda de 24,1% em prêmios de seguros em outubro",
+    "titulo": "Brasil: BB Seguridade vai distribuir 100% do lucro de 2026, mas Safra mantém recomendação de venda",
+    "fonte": "Prensa Mercosur",
+    "data": "2026-12-19T09:39:50+00:00",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeGxNbXNFMFJJSm5iMjA0UkU2NERtc2J0NUg1cURSRXAwb0VaYmxfZjM3aV9WNFhkMm5fS3hBcm9oVU1sY3BZNVo2UGdjUkpfS1k4M3VFeENvVk5nZDQ4Y3lwNXJwaDVOZjI5WnFCMGRYSlNTWGJhbDV6d3hFZUNjR1BOZ2VBSWZWYjRseW05SGJYdHpQTmNYRnBvZVY1VkRZTlE4UGREdDhPeWpXM1NzcmR4Y2JWRHB5aGgyWERKdjltSjFzNVdUcjNlT1lWS1U?oc=5"
+   },
+   {
+    "titulo": "BB Seguridade aprova destinação de 100% do lucro de 2026 para dividendos",
     "fonte": "UOL Economia",
-    "data": "2026-12-14T15:01:37+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdzR6eGR0T0RPRlZPTU42ZjZVNmlRLS0tbG1oRWdBVFJ1MExDSFRENUQwU25zMExHUUFyTXIzMkgxUGNTZFdxT0R3VEVVMXo5VTRNWk9yN3Zmd3Z4X0d0ajVoLU5ycVd2VWpyMFZKUU5sZl9Pd1NENVp6cFFXLW5rdnJySFAzTjVLVzBwNFpDajVZQWcyZWJQWTZ4VmVIc2hSMUtHaldmS19rMHNtM2pBa283N0dJRjRGTkdyUElUa2lqSnQwNW1ZMg?oc=5"
-   },
-   {
-    "titulo": "BB Seguridade divulga o desempenho de outubro",
-    "fonte": "Finance News",
-    "data": "2026-12-14T13:06:44+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZkU1c0w3U2QtWW1JeDhmclgxQ241YWRNOFFBaVJEQ1pPY2NmSTl1T3hmczF3REVpNk5jVmFVOWN1WTRWRlh5aURIZkFSNmpvaGxoR1JXZjZEbDFULUJxbEY2eVJfbFdpNzdadGNrWVlWaWJ0ZnpUeTZyMWVSSldJYVFCS25Uc20w?oc=5"
-   },
-   {
-    "titulo": "Estudo do Ibovespa, Vale3, Petr4, Itsa4, Bbse3, Lren3 e de Beef3",
-    "fonte": "Finance News",
-    "data": "2026-12-13T13:21:40+00:00",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNmZMMm1wWWNkemo0S2JxYm5uZVNGS2M5WjYwRWRlR1hDdkFGNXpRSXZKTndGenc0SHB2SHNCS1BmemdoeE5rRzRpZXNQcWJUdVk2eWgxRXZWUDluVWdya09oRlhKUlpUUDRhT3FNcUczWkluMmdiTGlobDdRQTJjNEw0SUc0Q2ZIWlZHTDJ4ekJkRk9jMUZCQnhNUQ?oc=5"
+    "data": "2026-12-18T23:53:16+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTnZ1a1puNlJ4cVZWZWN2b2tTaVNFaW1td3dYSXdHTlRVaGNqZURFS3BTX254dy03ZmR2V2c4VjA5RWdMc0ZJNUktZUJTNUtZSEZJNG0yNk1LQ3djcGlGLTU3NWNGTHEyNGZfdFlUMno4SlRVd0g2QXFqU09Xd0NpbjN3RWo2cTJYS0hLYTlGT0RyMTl2NFFrZFRieTBqWmtBSlZUeXEza1RKbnU0ZE04ZFNoaEJEbnRMYUZHMjhoNk15amZQLUZCM3JVMA?oc=5"
    }
   ],
   "BBDC": [
    {
-    "titulo": "Bradesco lança simulador da reforma tributária para apoiar gestão de PMEs",
-    "fonte": "Valor Econômico",
-    "data": "2026-12-18T15:01:32+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQU2JKY05zaS1jTHhHVFE1LWVUWHloU196TDU0N1JlNF90X3Y4OU9fM2ZZbUhBa1R6a3h3YXJOZnFwVHl4SkpfUndwcjQtM3pBOENMaVVfaW5kSzlYWjQwcmFkRGVCUy13T3hLazJyU1V1bWsweDhRUkQ1U29HN2d0cUF6eExncUNud0JKS09haVZ3ODdqeEJEQ2ZScXJHRDhCRjg0TEcwbXNNc2VIMGk3UndQYzhMZzhQSGh5X3RZV0xaYTA2cnNFQW1lRdIB2gFBVV95cUxPMHBZWUFmRUkxNkRmYjFXWDU3RVdQZWItYTJwQUhjS29rNTh3UWh2eGlUaTFfVHAzVUxtLTZlS2J6MkpHT0xvaVRBVmQxQ2NiRXNGX2d1N2VCUFRtNVB3RkpsaUxsal90WGxjdWMwelYxZWVmSGdRcEFVUHowSG9BMHAtcm9Ic2FLY3RvMk03NzhOY0hQaWNxMnlFbDdBLVlNLTZja01sX3ZMYjFIZFVKUXJqQlB4REhxMFRzTy1TakZQM3BCTUY3cW91TWZRNURpdXJEUzg2THlfQQ?oc=5"
+    "titulo": "Bradesco Escolhe Alexandre Glüher para Presidir Conselho Após Saída de Trabuco",
+    "fonte": "Forbes Brasil",
+    "data": "2026-12-19T13:57:36+00:00",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYzRzQjV4ekNFU0dtV1g5VGZ4MG1PSEZleXdRTm9wYkNTb0REcUZ1a3FlcVQwNUVsUkhPbXJ2QzdJakZiTkZ3SE5iRWJZUXUtNnJUNmwtZGVJYTBzNjdBOWlhaG9hWk5uSnc3aHdsQVdxMWxPMkZ1T3YycWZ0bVZuUW5CYWpaZXRYdFNzSFJOTXhPb1l1Q2NhUmNaeXR4MHRrQm51bEk0YnRiVTNpOFJXYVRqN2xRMksxQWpzRllDRQ?oc=5"
    },
    {
-    "titulo": "Bradesco Seguros oferece 15% de desconto nos seguros Auto Light e Auto Light para Motos",
-    "fonte": "Revista Cobertura",
-    "data": "2026-12-18T14:30:09+00:00",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZUJSendkdjNjMzJZRzNKbkhSbFBnbXo2aTRhTnY2eFl4azVZaGJJeVVZQWE3Z1dBZXlPZkRzMVJiaE1wcFhHekhvTXlOMEN0azJ0bnVBelhIa3ZDeUd2dUtYejBlUWNFUHJOWFNCZDdmX05ObmthT3pYTThJVzVGMXZaSkhBWnV4Slc3V3ZmcEpac2JabjdTV1FYS08zT2lycXdzVzZkN2RUZm9ub0I3WWlKSHhweFhwVkszNGNWWnM4QndmelI4TDJQLUwyVXpEWE5xc0JBd2FsZU13WjU0?oc=5"
+    "titulo": "Luiz Carlos Trabuco já tem sucessor no Bradesco (BBDC4); confira dança das cadeiras",
+    "fonte": "Investidor10",
+    "data": "2026-12-18T23:56:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZUstVThEZXlscVNrTkZBUE1fY0xoTVpFcDMxRXdGSFZ4ZnNSb2pHem94d0UyVXFvLV8wTlFSY0lIUjdfdUdsYzFENDBpWVVQTzF0MnhjeEdIS2NpcHduUkxUdU5acGx3TXdXUUNKUmxkc1V0M01rWXJYN2xqMHRtQ0R2REEtZjMwcjJWX1ZVVGJUM2FpYkltb3U3eXI4cFAyak9kMjJCWTdpa1hGVkdXQ3VDUjZqXzJMR29xZnI3dndveDDSAcgBQVVfeXFMTU12cFFycGI1bEN3WGxfZmhsbDFDRFdEeE93ektZWWI2aXYwRmRvRllMalBDU3czLWE3ZmJxZGxvQ1FZQzBPMGNLcng4ZmdmZmlibTN6QkJobU5OT3lJYlNieXVNaWNxQ0ZoeWFUN1lGekpnNWM5MngtMGZlOENpaDZqQUpkQ3d5ekEyOHVPMll4aTBSazQ3NUMtOUVLUHNSTEZyVlJyMEhBTlp3YjVNOE9rYVdXbHV0M1JXNjRUQ0k4M2pqN0YtTXA?oc=5"
    },
    {
-    "titulo": "Com desaceleração econômica e inflação, Bradesco prevê PIB de 0,4% em 2027",
+    "titulo": "Após indicação para Fazenda, Trabuco oficializa saída do conselho do Bradesco",
+    "fonte": "CartaCapital",
+    "data": "2026-12-18T23:55:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOVpYWlo1aGlIMkRoU2l1UEM4aTJ0bjN4ZDk0RktMS1VrelotVE9RWEdnY25rUDQxUEpZVkR3V3dWZ0JjZ2pYblNFX294NU8xZVd5dWFhVkxjZ2UySXhzN213MERCejJRbXNxQ202Y0FuRWtPZWRfb0pBaVJfU2J2dVdpZ3RhaUFBa250THVOS2x6TDNoS2MyVEUyeUNic01nQlNKTUlRNVowVk5ZY0R0aGpINXRibzBtWHc?oc=5"
+   },
+   {
+    "titulo": "Bradesco usa IA para sugerir valores em transferências via Pix",
+    "fonte": "Mobile Time",
+    "data": "2026-12-18T23:46:18+00:00",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IN2UwaHVGZmxpSW05MVFjUllnX0w3d0NpS2NvbTBuSHdkTFdEc0J5Zk9wM25LVTVlM0U0Y0JyUnZpUVFVb2FTd2hnY1RRa2NidVBqazdxM0g5bGZjazFxblFvdXZOYXNHdTA5UW5xNDFObnJlbjZmQ3JLdmVfdUk?oc=5"
+   },
+   {
+    "titulo": "Bradesco aprova JCP complementar de R$ 3,9 bilhões",
+    "fonte": "UOL Economia",
+    "data": "2026-12-18T23:43:52+00:00",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbDRZbHNiZk8yMWozMFBMd1dmZ2JUOU9nSXAxZWxQWWZkcGh4M1RJRkVuYXphVVVCNEgwaW95cG45QzVqR3VBdVVudlJQUDBSTE9nSC1rdXFNdU9WUi1NblhXSnRnaGlFQ0FoZzR1bFhUWlpnNGt2TW9oTzlrN2t4Y19TcE4tQVpiT1FUVjR5aGZNUHg2bTI0VVJob0dqem9STUItS3FKTzJpdVMy?oc=5"
+   },
+   {
+    "titulo": "Trabuco oficializa saída do Bradesco para assumir o Ministério da Fazenda",
+    "fonte": "VEJA",
+    "data": "2026-12-18T23:39:21+00:00",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNjB1TVJhaHA1Vkc1UGU0dkg1eDFsRjRmelVzS0YwQWEydFJBWkFtVE1BVXRjRWFlRTZ1aWlLdU05TlRleWhLUUVDTEhQbE1FN3Q5d0Y1UEhldDdxdFRaMDRORFlscVdDQUZmZXlyTklzVHVsZHA2Vmx5Smo2UnJzcHZZNUdwYXM4a1hQYUl1SWktNGZDcWszX2MtcVZBdkFYYzdqRnJFYXdzSm1DN3c?oc=5"
+   },
+   {
+    "titulo": "Rumo à Fazenda, Trabuco deixa presidência do conselho do Bradesco",
+    "fonte": "Poder360",
+    "data": "2026-12-18T22:29:04+00:00",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcGhXcXJ5U1Z6NjVFUkMwSXpIWW0wVkVTdTZQcHB1bEpjaS1xTlN3N1JKQ0NmZ1hmZ19iQngzRVo2VjJkTjB6V2Z6YmUxclp2SURtTGJDazBrNmIzR3VYbFNQV19VVmtTYmtrck02ZHNraHUtM2psbkVTcjREM2hfX25aVHQ5NW9JbS0yMnhLYllSYnVhcEE4a3E1Z1BxVFZidUkwV0I3azh4TWd0?oc=5"
+   },
+   {
+    "titulo": "Trabuco renuncia à presidência do conselho do Bradesco para assumir Fazenda",
     "fonte": "CNN Brasil",
-    "data": "2026-12-18T14:14:24+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOd1BCWDVxNFYweXVGYzUyZEFkMmNtTF9SM0Mxek4tUFZOWEhBdmpWckJFMzdlZUREZzVyQmdZNnF4R1hVVUxabjRPWUJRRUdGUFh1bWlnUFVfSXhWT2U4bm5McEdtel9sN1VJR21xaWI2QmdRS2dlaHY1X1UyYnZQcUdnZE52UHk2bV9Eclp0Q01XM0d4MldEbGN6TU5ITThXR3NGNTRTaUlfWUU3R3E5RDRvUmdRelg2N3RHcjluaDhqYzZ0M3FCM2V3?oc=5"
-   },
-   {
-    "titulo": "Bradesco Seguros oferece 15% de desconto na contratação do Auto Light e do Auto Light para Motos",
-    "fonte": "JRS Portal",
-    "data": "2026-12-18T13:29:11+00:00",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNR19YY0k4M05HWnU4TnYyLWM2ZWZtRHFIZ1g5QUtGNXJ6LVk3SHEtYVlSOGNkcjIweFpLNElucUhzOEpUeEl5dVpwVWJLcUNya2xhYlNnQ2I5VUk1N0FrdVoxUERubzlBMEhzWUhvNDNGbnJ5SEZ3ZURtNm1ZYTJ0Z091cjh4SWNmSmVnZFJsY3hlMm1qcGMtVzlrQzJTWXZyX3pKSXRBX0FsUlNFa3FicXZ0MUQ1cXc3dXk2MDkzcVJNQW5DaHgwcVNDR2o?oc=5"
-   },
-   {
-    "titulo": "Dia Nacional de Luta no Bradesco mobiliza bancários em defesa dos empregos e por melhores condições de trabalho",
-    "fonte": "Sindicato dos Bancários de Campinas e Região",
-    "data": "2026-12-18T11:17:41+00:00",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNN28yMEdiMEFORzhpa3hTTUJnZkYwMUQ0MzFFaWFBeWFQSVB2RklvR2U4T2RnYXFRQTV3c2hfMjYxZF9vVWVQbmFhcjdBbzFEUENDQ2NRcW84Q2d6ODk3TW94aXZjNXFET2s3WC05ckQxZ2hWUmZSVDdJQzhjMS1jR3NwTjhVZW5ZUXVJNnFQaVdMVUM2VDFWbnFpTFkzeVNOWHJQTTVxTXRDNFEwbExMbXlQVmo0TjFxa3lQODFmS1E2SzAwTFlPd3Z4RzRSa1NmY0JSSG9CNjltYTlfSC03c1VRUQ?oc=5"
-   },
-   {
-    "titulo": "Bradesco põe simulador gratuito de IBS e CBS no app para PJ",
-    "fonte": "Let's Money",
-    "data": "2026-12-18T09:59:30+00:00",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOVA3RVdfN2NaUDNBSHJMOFM4N0pJOExpaEFra1htamQyWmdvLXpGUm5RRzZrUzRDZVBpTGtJWTJCWlI2N3dwbnljTlFOMFlaTGlOcENhWXBISmdYeWg3Y0RoU1BxeC1rMkN6bm9ldEJTUXVLVE9pZ3lHbURmQVR0VkRkZkRPeXFFMzJibTFZamNUZEZVTlNJ?oc=5"
-   },
-   {
-    "titulo": "VGBL fica sem IOF em 2027 e Bradesco espera retomada gradual da captação",
-    "fonte": "Exame",
-    "data": "2026-12-18T08:04:39+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY3d6dlZaN1JuSnRMaDhPNWh4WU9jWjJxOGdWeU9FdEZ0Y0tRYXN2TEppSVpHa185THF4ZUJ0eUlHNlp0NWVHZ3NZT2JiV1hBdFRMTF9UeTFUZ2FyLXFNc3pNVG4wNFEtYjE3ZndIYWFGUi1lXzdoNHQ5SEs4cS1HSXVrTENqc081bFZZb3VPUW9RNGktVFB5Ung4RXVBY2ZZQzlwZmZMdEtpcm8?oc=5"
-   },
-   {
-    "titulo": "Bradesco vai lançar título de capitalização que sorteia quitação de financiamento",
-    "fonte": "Exame",
-    "data": "2026-12-18T08:04:39+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOTJ5XzlTQnVJQmpQUy0xdnRKV0xGYmZaUFU2aWt5dTZoVExCWmNwS29qWXhYS3lSYldyaVFTOU1uYkloWHpibzl0TGQxVWRXMm5acGx0YUFkUy1pM1ZqV0JZZEgzQktHMkVsa25IamRSSUpNYllwRGpLc0JhdTNsR2ZJSDBUQmVuZHFkX29iY1JUVm1UbzFSdXVVbDNiNy1Fc090c0tfS3BZM1VMM3hXazVIUURlUEY3c0R1bi1tYTA?oc=5"
+    "data": "2026-12-18T22:27:28+00:00",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQm9rNUU5V0JDeXJ1VXR5THJlQklWOFNpTS12am43Q2pXR2xjWFNBMjhXS05yQ3pKeFJCU2JGSG1RQ2dGTUp6TkpoemZ2REdEWDY3Z1poREoxN3hjOGJOZmtWRWdQT0E2V3BWSEFXSWd3ZWhKcjFLby1yeWM1TFE1RVBpSmlGb2RDRm90M1dqNTFyRHpXRF9WaEo2YlRhSGJWc2hqMWgyVlhqdHBwaDY4Rmd5QWswa0xWcFZmcjJxeGFkX2VDX01yM1ZZZkRFa2M?oc=5"
    }
   ],
   "BBAS": [
+   {
+    "titulo": "Secult-MG e Banco do Brasil renovam concessão do CCBB BH por mais 20 anos",
+    "fonte": "Agência Minas",
+    "data": "2026-12-18T20:16:56+00:00",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTUhOdDdFV1l2NXh2WVpZaG45dlhfWnYyYWNWNWVrMjdrRU5mOGJQM0cyRXdKaWNZQUlLMnBob2F6dVZhTXB1Sl9oMnhFWU10Nm50TEl6WVJEOVhIQWlSbWdmV2lMejh2RGNmNTVYUURVY1FUc09EODJoemY2a0xsSzhzV1djQklmaFI3UFhCM0hBd0pWajJRRWFPekFseXQ5LVY4ajk5d2FnRVlUT29FMnpsaXdkSEE?oc=5"
+   },
    {
     "titulo": "Banco do Brasil (BBAS3): o paradoxo tributário que pode dar um fôlego bilionário ao banco",
     "fonte": "Money Times",
@@ -271,82 +274,88 @@
     "fonte": "Gazeta do Povo",
     "data": "2026-12-17T15:16:00+00:00",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZHlIYVE1aEJCTDBmUnk2MDBFcUtHNlI4d0dFQkh1NXdxeGN5VmlOeEpUZkl2Und1S091TTlsaEd3U2k1M1luMmtZbXNwc0ctMFZ2WE9tM3J6VmRxNm9rV2swTGNNaENCNGpQdGZDdkl0aFRYLVBUNHJMR1BRWXpvaXJrS3NaLXg5TWNnRVlwRjRBbWc5U18wM01uSkRNc2h0bGJfcFhOM1h4a1hKWUd4WDFnSHpOYU0?oc=5"
-   },
-   {
-    "titulo": "Aprosoja MT pede renegociação viável e garantias mais flexíveis à presidente do Banco do Brasil",
-    "fonte": "Aprosoja MT",
-    "data": "2026-12-17T15:12:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMTVCNU0tb1laR0RoSkhNZERqbnhaeWhXVkt6LUJISllVMGQ0Y2xZOVgtS2JzWjRQTHc2MG5aTnViQlZNTEQ2YkFlREo3Nk5qUWNzRklPc0pNdUZubUlORTZtQ2hjZjF4RjhOTk1fd3hoVTRoUEllZXY2dGRSZllfdzBZWlE3NVhzbERSS19KYkJuN1J5S2NGY3g3UXVnS2ZaZkZNQUhuVWVHck1GeWN4cU5nTkhURnQta1VDLXpZS1VmaFdJbnkwaWxqWGMtb0FMalE3WG5n?oc=5"
    }
   ],
   "BPAC": [
    {
-    "titulo": "Fundo ligado ao BTG Pactual vence leilão das BRs 116 e 324 na Bahia",
-    "fonte": "Jornal Correio",
-    "data": "2026-12-18T15:32:06+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSGJZYkxRNjJ1NlNsalkwdkJOc2xMdWE0bkN6dEZqSGxGdWtHcFZQcG9DdV91NGJhTkdaRWlzRWxYd3FfSkJYTnpKQ2lyNzRRVUZWMVMwRHZSdVpyY3J6aU42UVJpMTNkcXA4OGR3NE80N1I3bV9NY3VVX2FYQUoxUlFlYjlMTGQ5M3FPM2JtVjl4ajVoOTRnVmVKb3FyYmpxbDVhYjEtRVRlVEFqZzhtdDljWVdtdnNLNmc?oc=5"
+    "titulo": "BTG libera acesso ao terminal de Guarulhos com pontos",
+    "fonte": "Seu Crédito Digital",
+    "data": "2026-12-19T15:00:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBoMjJKa3JEdEplSDZBSmxTdnJsZDFaaDctcVNKN2hSX2pnVllnc2YwWHRJWS12ejlkMGhtZEdkbzJ3QUc3Zm1ITDBIWjFHNnU1eDlWX0Zkd2hHVzJMWXQ3WVFIMFJ0S2cwV2FVRzBINjFCdDlCQ3I5anZB?oc=5"
    },
    {
-    "titulo": "Fundo ligado ao BTG Pactual vence leilão da 'Rota 2 de Julho' (BR-116/324/BA) com desconto de 19,45% no pedágio",
-    "fonte": "Estradas",
-    "data": "2026-12-18T15:26:14+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUDE2a3BEaVBSRjVOYkptWllaM0MwUDU3dGg0NnFiVGk0MWdEeXUybGJHblFjeVc5QzNyTzZOb0xEekl1RjQxTXRYek05SWltRDdyOEJWcGIwU3NtNDJzd3pOUUJ3bTB6aWxhMmQ3MndBTmYzTGZQa1FKRlRDdnluTW9IdEpHZ01Rc25pODJPSG9MMmd5emVEVEVCQWhwNnRrLWlQbVluNGlLRkFtekdLSE9qMHhvMU4wNHN4ckVmMjhGcnFGUms2RXpR?oc=5"
+    "titulo": "BTG Pactual estreia em concessões de rodovias com conquista de leilão na Bahia",
+    "fonte": "Bloomberg Línea Brasil",
+    "data": "2026-12-18T22:17:54+00:00",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOT0dNRV9abC13RTlsb1FMM1ZnV2phaWJoaVZjWkpsQ24xWkhMeE9iYl9LdG0tVmVlS0lnWkx4RDdFV05CckZVc29lVVZKd3JZOGZOZ3JzTW9zaW0yd1BhWnJmQk4xWUEzbFRnTzF5QVRJSmM4TTJhbmxpM21pdHJtcDI2TWM3UzZYNTRPcmp5TUxxMlpKV3cwdENGZjY2bXlUbDh0Rk1uUE1sRHNuWjZlczBqTjNxMDhaNFdwTy1hQdIB0wFBVV95cUxQbGktMThHRWxpWVRiaEpqbGZVUGlralg2ckRLQ1E3QVg5cVNiNkpxd1hRUXRHMFBSLTBTRkVYVTd6N3Q4WFYyNlJEakgwb25VYmI1RWZmdjY4YUx2NlEySjFrMEdRVzlkVnB3cHpqWVZzc2JJOHpIMDN1eFlLUlp0WmxweVBuRDhxMzRwV3QwbHdMSW1Gd24welllU3NQZDZGaFZDTFVUOFhyOHZ1RzI1S29Wdlhyc180UTlFcmhhVFhBSmRjUjZXbURzcGI5RGZjUWk4?oc=5"
    },
    {
-    "titulo": "BTG Pactual estreia no setor rodoviário com vitória no leilão da Rota 2 de Julho",
-    "fonte": "Movimento Econômico",
-    "data": "2026-12-18T15:09:23+00:00",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV3g5cUhEM2ZUTklRSmkyaTVNNl92SEpnM2x2MmxmQ1JCeUZDeHZqZGlIc0M2b01ZVTdfai1TUkdGMVBBc3p6RmlmNW9Gd3pSaXpnbXNQQUlsMXhLeFI2dkVzZjRhcUtlQ21qQk56ZzluSFVjeE9Wel9uUGFrUTNqY3pXdHVJVFBYZjk5UTFfcWV1bk9uVkZ6b1dabG5kOHhtMndUbzRYdEx3cWVqanZ4TkxaYUlzLVJYS0tJWDI1bTg0TG5XcHNZX2o1emNuQ0lGc25pd3N5cw?oc=5"
+    "titulo": "Grupo ligado ao BTG Pactual vence leilão das BRs 116 e 324 na Bahia",
+    "fonte": "Itiruçu Online",
+    "data": "2026-12-18T21:37:13+00:00",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZWFHU0diSGllWm9sOXRSa3ItUHcydFAxTHYxWlAwZElGcW9MaVZTUUFfZmhyTENTWms1bkZOVHdqcTFmQVcwMGhyZmtDdVpBd2RBOUZjb3FJYW1DY0VMN3lBbUhiWFN3MWp0V3dLM01ReHVvUGR5V2FBVWlXWUFITUZndlRVSUJnVFp2VHdBdzlkcUVYWWpwNTVR?oc=5"
    },
    {
-    "titulo": "BTG Pactual vence leilão e passa a administrar BRs 324 e 116 na Bahia",
-    "fonte": "Farol da Bahia",
-    "data": "2026-12-18T15:05:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY0xfdUVMSEJYelc2UDNCSTZJdUxVZkhvc0JjM0twejlBUzV3aVZRMnhZWFYxUWlPbWgwM1Q4Z3JieGZDaEZNYldBWC1lUDg4MDZmNzZNOHNSOG1mY09NWnlMVnpRN2FWbmRZM01xdDdISnkzb3Z3aVFYTUxkTlF1cHZpeXdJMHF3SE1hcFJhVWRSY0ZwU3VCUmZqUnlibFNSTmZzUlc0WE5KdEJwY3c?oc=5"
+    "titulo": "André Esteves, do BTG Pactual, recebe prêmio de Empresário do Ano",
+    "fonte": "Vero Notícias",
+    "data": "2026-12-18T21:22:09+00:00",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSjQ4RkZ6QzZVampuS1FRVW5SNEZJNm0yYUdBbEJxWi0tcVl6LTVvR2kxSzIwRTMyenY4MUJwOUwyX3J5ODZzZXgxSmM5V3hYYmZsTWlPWDF4c1pOVmJpSXpvRFE4VnFnMmFCYkhJZ1VWMlNZeHlmX2RqNmc1amNCbEVRNDV6ZUhFbGhqZkUta0JCeGNEdmNNYUg1WQ?oc=5"
    },
    {
-    "titulo": "Fundo do BTG Pactual vence leilão e vai administrar as BRs 116 e 324 na Bahia pelos próximos 30 anos",
-    "fonte": "Blog do Velame",
-    "data": "2026-12-18T14:47:44+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSXpUNlVUaXdxOTZKX0pXVC1KTFJydTIzWkl5OEY2VjJmYW1TZXN2aDd3eGVPYkp1a0tIQXp6MFRzNDBiTUc0emdza2ttM0g0MllsakJsWm83SjZRYXhsVDZiR0ZiZkhzVnROa0h5Y1FnS1hqcHVIXy1sdGJ3YWhQWXBnTkRBd0lROUt1czdFSFMxcWZsaVdVaWZUeGk4ejd0MkxiZXU3OHFCT01DY3R1N3BTZnFGbXJxZTRPTmFPOExGVFBRUGZkZGdB?oc=5"
+    "titulo": "Fundo do BTG Pactual vence leilão da Rota 2 de Julho na Bahia com desconto de 19,45% no pedágio",
+    "fonte": "tmc.com.br",
+    "data": "2026-12-18T19:16:44+00:00",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQZzEzUGVFWlNpTjRZcnFWVFE2RnJ3QWZDX2VzcDBpUlRtbXJTc2YtRXc3RmJBcThFZTBYRERVeHNKMktXMHRCaXBkME5FemNOemU3eUVnRzdEWkY4MVVRWEN3QWoyN1BiazAxWVJTdHc4aElTSS1PcWRKZEY?oc=5"
    },
    {
-    "titulo": "Fundo do BTG Pactual vence leilão das BRs 116 e 324 na Bahia com R$ 14,33 bi em investimentos",
-    "fonte": "BPMoney",
-    "data": "2026-12-18T14:42:45+00:00",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWlBEOFhLZklKTVktSmhONzRkTzdqMnZSbGx0NUZCWnkyZWN5aUxMeXhYbENSakVuWWN2NW5YMWt5WHJ2dzBIZG8zdmg3dlp3QUpGczlCTDdJc1FDOVc0VzhHMzNmRzNFZFY3ajFnSFhYQmdFandXMkVCaVBnYW1ySXZyZFBOZVlDR2tMYmZBam5KZGlR?oc=5"
+    "titulo": "Grupo ligado ao BTG Pactual vence leilão das BRs-116 e 324 na Bahia",
+    "fonte": "Jornal Conquista",
+    "data": "2026-12-18T18:12:57+00:00",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOXdRRDdtR3NCcUN2YTVIbEpGUVpadGM4WVBlWVZiRzZuU0JtUGdSM2gwdGdLeGwtM2h6Z2gza0h6M3BKRUhFX1lReGtOcVlEcG5WSnJQQmEyQUI1eXdfZDBtMjNNVV9KdDFRVVIxRG9NYi1USjlxVVRuRVhiZDFBeTlqb1M4d2EtQVNacDg3UVFBWEU1SXgwQlV2QUItVlJmamJSUmFVVlJsbGh0eS04?oc=5"
    },
    {
-    "titulo": "BTG Pactual vence leilão das BRs 116 e 324 na Bahia; concessão prevê R$ 14,3 bilhões em investimentos",
-    "fonte": "Alô Alô Bahia",
-    "data": "2026-12-18T14:32:38+00:00",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM2hEYXVZQXJSMzFFOHpCNnJ4UUJXc2hEV0VrY1EweGYyLUJhWkVmcWt0d1BPV3B5YW9Fc19fdUhhVHYwWGpacGgwcmV3UElzTTZIZC1uWjBCNUxJdFU4b0RnSzFOc1FScVJVZjZJR2JLNEVzbWJFYUJjdG96dmhTMDQ1anIxemt0WHl4UkN2SUVtOUF3WmVfWFI3SmtBN19aWjRVY0FYaGlLaVdnaEJ0QnQtU214R2pGMkhTeVBQTzV2V2lfT1lZTlJXRWRRaXhTNUk4QkRGLVE2UWM?oc=5"
+    "titulo": "BTG Pactual vence leilão das BRs 116 e 324 na Bahia",
+    "fonte": "Se Ligue Bahia",
+    "data": "2026-12-18T18:05:23+00:00",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZURRU0ZjRWFBTHBYYWdaWUZNZWV2Z2lKQk1aLVlqRV8zanVOQmdFd3VQUEJDMGZjVjRZZkpQSWdzMmtodFNBYVdZR3RHQ3ExS3ctYnluWERPWndZRnMwLURhVW1XUVU3ZUJ5TmxJTzVWMjg0ZWhyT1FNM3ZyMy1LcXpnYlM5YTdsM3pBSy1vVQ?oc=5"
    },
    {
-    "titulo": "BTG Pactual leva concessão das BRs 116 e 324 na Bahia, com R$ 14,33 bi em investimentos",
-    "fonte": "Itamaraju Notícias",
-    "data": "2026-12-18T14:09:28+00:00",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcWd1b0J0QjQ4NWM3RXJYSTVBRHBxNV9EV1plWURIeWpxZU83bnd6VFladDhEY0gtektuVzJEamFyMDdFb3VqWTB2WmhKOWhNYmVFbWxBMmhvMVprbWh3VG02T3V3NlhGMTNDcGZycmtXNEFZMVRYRE1ZWHA3X0hLRVFGcWFMM3dYOElWSWVjQjlCYnc1OVd6dTM4Z1JZb2trd0JBYVV6T0tZUm91MXZ2UVN1a1hCdHI5aVBSR3NGN29YN0hjZmJBdGNUTGxoUDA?oc=5"
+    "titulo": "André Esteves, presidente do BTG Pactual e possível investidor da SAF do Fluminense é premiado no Rio",
+    "fonte": "Diário do Rio",
+    "data": "2026-12-18T17:55:50+00:00",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONDZMSzZRVmszdVJUeThETzdaUE9OQlozVFNkSTVwWS15d091Rm85R1hqQjhaYlllUGtqNmdwNElFWjB4NHBTc2l6UFpkZGJtSXpCR1VJdDFQM0JLcV84OTdMRHVHczZjOEFYNXJ5TzZuWTR1M080MlEwX0p5WnRnQktvWk5hdVFzSDZzN1RIV3c4TjhyUHMwVFhFdTRtcEsyU3kybnRNRXNzMG9ZQVBPamg0MW0ydEN2RF96WGo1UVk4ZlNOdXVGMUZlbFEySS1zVmlhdldjQUZQOW1DQTMtOTF2Yzd5UnBqQVliWDgtdTA?oc=5"
    }
   ],
   "CXSE": [
    {
     "titulo": "Caixa Seguridade (CXSE3) lucra R$ 1,1 bilhão e anuncia dividendos",
     "fonte": "Nord Investimentos",
-    "data": "2026-12-18T07:10:01+00:00",
+    "data": "2026-12-19T05:55:09+00:00",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd1lpTXM2WV9jU0pROXBwTEZPNDQwN2QyNElKVkJPcWVaa0Z0TlVweGhOR2VLVnBFdXNteTA3eG1FM2U0TlZiRnFoTEozbXdRNjFkYkFqZDFnT1VHdEF3cUs2cmo0Y2I2dHJzblFOVkppckI4aEtGTHFwN1ZpS1FyQUZVSGlwMURI0gGOAUFVX3lxTFBqMk9TcE1rRW1lQUlfQmJqMjd2Zy1hQ2daTFJzNVFBLURibHdvTXJtX2FYVk4xWS1NcG4yNnd6OWNOZE5MTWpRbXAydU5YYkk0a0FpNXNvYUxHWTY4dW94cjdGRU1MTmlQSUhmRkFZSkh1VHBDQmVqNmsxc255bXlVRGRJWVlWUmo3R01PZHc?oc=5"
+   },
+   {
+    "titulo": "CXSE3 e BBSE3: Safra revê apetite pelas duas ações",
+    "fonte": "ativovirtual.com.br",
+    "data": "2026-12-18T20:47:45+00:00",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTHBzT0ZWX09lTFJmbG5LY3pZM0h5WTRocElUYWwyX2NLaXNSZVAyN3M0bVNXVS1ydXljWVNUS3p0Y2hnTzlKaVBhN3d4UnE2dW5kTVVnN2w2WkZWWXRBVXpMZ1VJaU5ZalNXazFVV1lidmpCMjQ4N0ZqOTRNRlhWTjlLMHNkZW1KQndIVEt5dkNCX2J5OUptWHBIdlU?oc=5"
+   },
+   {
+    "titulo": "Dividendos em risco? Por que Safra perdeu encanto com Caixa Seguridade (CXSE3) e BB Seguridade (BBSE3)",
+    "fonte": "Seu Dinheiro",
+    "data": "2026-12-18T20:43:47+00:00",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbDh2QlpxMTJXRm5DTlN5OGczaUxfN0xqS0NkdnNCUERxYmxjSkpmWlF3Z21KZmpZWWVjSnJnRk02VTM5ZzFOazZxVmFEeEcxNE9GakJaUzMxckZkV1Q2U01CZ0FOVzRRelNjZ09uYWZmRVZTWEt1VUZVRUJjN3p4ZXRTRDc5UFVHUnJoQnhyNEk0S0JrbzlEWTZtdnR6MmFJY0F3c1N5LUVhTGR1MHN6Mi1qTVd2UEp2MFkwUzg0OS04UWdfaGpiNmdfQUNtY1V5MGotMkhwaEMwckx6T3BGLWd3?oc=5"
+   },
+   {
+    "titulo": "Caixa Seguridade (CXSE3) está salgada, diz Safra; o que fazer com papel?",
+    "fonte": "Money Times",
+    "data": "2026-12-18T20:30:35+00:00",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSkpXS3JleVJBbl9kNVU1WVZ0Z1g2UGt1elRGaGgxQlJlaU14UEctb3Q3ZjJHSDlKMjhxUmFmWG1iNm9RWl9vSWpJSGxJcmVRUHJkSFJjY3lYVGFsTEsxNm1HM3ZCako2TXY3ajFIbU8zWkhXOFY2YTlKVHhuc2NqWG9yX2sxNERjVTBPSEZkaFhRVEVKS1F6d2RHYVd6YU0?oc=5"
    },
    {
     "titulo": "Caixa Seguridade (CXSE3): mesmo preço-alvo, opiniões opostas",
     "fonte": "Acionista.com.br",
     "data": "2026-12-15T17:42:42+00:00",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYnRzdVMxTm9HODZuWHNYZGJLRjA0N2FMTXNIQXVQYlFORVd3cGR6VnJXZnY3TTl5aU9KT2NKT2Y5aHI0TkN0aFgyS2tmcXFZRzlwSWIwOF85aEp2Q1VaWmp6TVJ6UnY4SHVpNG9oRnhQV2JlOU44QjFRQmZyTzk3VHMxZk9Mb1FmVGc?oc=5"
-   },
-   {
-    "titulo": "Fato relevante Caixa Seguridade (CXSE3): o que muda no conselho após renúncia",
-    "fonte": "ativovirtual.com.br",
-    "data": "2026-12-15T16:01:44+00:00",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGVUMVBxVWsxWFBIV01iYlNWUWtjaTZTMzhUN3ZBN3FxLVVHVWV3c0ZsS3hHMFhhd2RqMThTSXZHdXk4YkYxcDk0aEtRckdpZXY5d2lNVkM3TW5yam96MDljUEpSMTJRU3pFVnhEQ3BSS2VaZER3di04R195YkNjT3g3R3UxZk5PdUpmejlvR0tGbV9aSWZGUTRPVDJZUTB6Wjh0VGMwUWJSbFdZZUpGdDFESUsxMk5tVUZTSmln?oc=5"
    },
    {
     "titulo": "Humberto Magalhães renuncia à presidência e ao conselho da Caixa Seguridade",
@@ -365,21 +374,33 @@
     "fonte": "Acionista.com.br",
     "data": "2026-12-15T14:35:39+00:00",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdmRJdkFSdWpuOXp6M1NKM0w1MzZxVER2d0NnLVEwcXNfWVU1MU1PVG01N1NvRHpXQV8xekhiWDZuNmFScklDcW9jU2xkNnFPMFlzWjNNQXBvMllTUExKd1o5T3R1anBOVjVoeFBCUFVKYzBqeXJIV2kxdXdoNEN6Q3FaV2UyYk1Y?oc=5"
-   },
-   {
-    "titulo": "Presidente do conselho de administração da Caixa Seguridade renuncia ao cargo",
-    "fonte": "Finance News",
-    "data": "2026-12-15T13:35:45+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRGoxZ1dXUjE1SUlTdEtZUjhYOVluVWxhOURjZXpqWHp1cmlXNU1sWGJ1UzU1RlUxRFMxMTgyNDZGeDBMMFc2R0c0S1N5akYtdmRuTGxjU0kzaXcyVEdPMWROMFJaeVFKaHVLTzMzZUo3Y0FkRnZ2NHdRcTh1c0oyVVppTXBVN2RLSG5fVG5ROG5fTzFmUy00RHVOT3NnZnBhMVRacnVBdlVXclRMUTBNYzZMMA?oc=5"
-   },
-   {
-    "titulo": "Caixa Seguridade comunica renúncia do presidente do Conselho de Administração (CXSE3)",
-    "fonte": "Clube FII News",
-    "data": "2026-12-15T13:20:04+00:00",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUXVkNHRJSi1ZcktoQXJ2SkhMY3cxUldLdHRud0ZESkNVTC1GUzd5WGlYenU1YkhQMVBSd2syLWNTRW8wLXY3aVBRa0VuQUlYaTNvb0w4VjNpamdDREdrRXU4WS10SlBTSEVZd1VOVHp5RGlRQkZjc1dGTzZIeWdic1Aza2VYbHctYlpBb3hUUXB3SlZ4VHZkbEdYTmtYblE1aXBBUm93?oc=5"
    }
   ],
   "CMIG": [
+   {
+    "titulo": "Cemig conquista prêmio nacional de respeito ao consumidor em energia",
+    "fonte": "RCWTV",
+    "data": "2026-12-18T21:36:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQUEzS1UxRW9lOGJWSmNXMERONUtlc0JfTlpqcVBBUFlFVWNicGdBdTZyZldCNkVPc0E4RzB2TzhuUGZWQUxCaUx6WTlEUmFiSWZGNHNoQnpWQW5EMG5STnkydjlVVDV6X29adERmdmFjbmU4WjZrRTFDUWljT3RaeVlxY3V0aFE0amRLNTJ1ZktGWUF0QVc2RS1JZWI0cC12TTRz?oc=5"
+   },
+   {
+    "titulo": "Cemig registra o menor índice de judicialização entre grandes",
+    "fonte": "RCWTV",
+    "data": "2026-12-18T21:03:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRF9QbktDVC1kLWhQWHI0STZNbUhvSDZqTW9zaDdxNUZPUjFtdG5CMEZ2MW93R1k0VEd4UlhkMzYteUwzZF9mU0tjei04NjhUTFZvWFNDQ1dYQlJZOHhHRnUtSzZmeFNKSVNPYVRKY3ktcU93TkdFUjF2b183eEtGMUpyalhBU2hGTTBIQm55bkZTMDltUHRlNVRn?oc=5"
+   },
+   {
+    "titulo": "Cemig ingressa no mercado de carbono com 870 mil créditos",
+    "fonte": "RCWTV",
+    "data": "2026-12-18T20:23:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdldhUFVjaWJGaHc1MHRsNlJqMGgyWmVCTU1XNEZMWEhlYk84dDBMSjV0dTllQ0poTFZwb2FZYXFta0pwUzdrS3lETU5WME1YbkV5eTY3eWpGOWtFdU80dEpKQlhMNkFLTWVhRTRyT1VUMXNtbU5IWEdJRjRxUzdpSjhjd0U0MkdqYmo4Yjh2VUl3RDdC?oc=5"
+   },
+   {
+    "titulo": "Cemig firma acordo para pagar R$ 329,49 milhões ao Estado de Minas Gerais",
+    "fonte": "Jornal Gazeta de Varginha",
+    "data": "2026-12-18T18:25:57+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcFZ6N2tuQlBka05GZ1VIbFdMdl9qdlh6VWF1VlhEaFJBbTMwMmlUYnNnbmE4Ums2ckVKclBuQ0x5NlpmOWZaRllqSlpZeW53MmFjOWVmMzhHbkx3aDQ2aEhyZ1FITHkxQVNQZ0xSVzBDVTIxSkZldm1HSUZfQllWaURYUjBGSHFNS1JSWkczOVBtQ0VVMFNoSjItdEtRQzVBUHh5SmtlSGhiZXhNRzdDUHVzTEVBOEI1aXc?oc=5"
+   },
    {
     "titulo": "Cemig: uma conta de quase R$ 33 milhões",
     "fonte": "Rede 98",
@@ -403,33 +424,39 @@
     "fonte": "G1",
     "data": "2026-12-18T01:14:20+00:00",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMnBhM3V2MWNMU09WdEdjXzQ2Z2FjZFc2SnJwaXpXNWF2VmRpT0ZMZGEzdXAzREctTGtZMXFjNjdMaVF3VERmZTAzdWxGS3NVMzRhWmZhUUJWbW1YVTZpUkZWNmRzVDdEaFlRM29NQkcxUVd0M3NJdHQyekpMUkdZd1J3UDJLb2xtOHdWZGRNb1B6bXRHWWE3YXUtRGplUjhfTE4yazk4aHB6eFhBS1ViSEZuZ0h2ZkFrR2c0dEN0cm43c1RM0gHTAUFVX3lxTE80Y0I0VmRtRjRDRXRuODVWLUcwanJ0cG1uMm9DRGFEVWFmTXYyRTZUQmZJdHZxSGxsWU50RExDbkdEUEg5MURwOHVoeko2RjZLNk1ud2hqcmZLVkRBd2FTeFJzZTBnNVRoZ2w0RmVhbDM3SXJUZ0V4RkVTQVllZllQaVBkUXE2alY1OG1zUm90WjJzaUpKSlE5R2tyZWlRX1pLV0Vpei1WeWJwVkJCMnF4TDRobXAyYXN4RFBIbjZFN3BrbjA0aHdCSmVTNjFSSG0yNGM?oc=5"
-   },
-   {
-    "titulo": "Cleitinho para coletiva para ligar para presidente da Cemig e manda cancelar patrocínio de R$ 30 milhões",
-    "fonte": "G1",
-    "data": "2026-12-18T00:24:35+00:00",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVm92RGxVTXdfaVhtMmd4MVppaUZuLXlTR05OejREYTM4N0FHZHJtd2VMN0R4UGVkLVZDYzN2LWU5ZF9VZndqOFJGU3JNYTBnWW95YXdtS01DeUYydkplYnFvVW85VWhZeThRcUFoWXVNZzU0WkQ2eUdXN2ZoZFRfQXFpVW5EcmRpa1FzeG1XazI0SXl0MXE3VG55WWtiZWR2MFcteFJvaTA4YVVFMmhUVGpDM2FDbnVjZFhtamk0emw4R3R5Zy0zaGNkeUZUR25XRndxX3poVzBwb2Z3WnJoWtIB7wFBVV95cUxPTDQ0QlAwanNkYUJ4R21yTHkxU1RoeXd5RzZ0ZlBMTENnVWpjY1dTYkI5LVNNTklqYnFrOS04bVdCRU9pb2YwNkV6T3RyQUZwNjV3V3I0ekhhSzl0TzRtbDlobzMyekhBT2J1RkNqdTUxUlpNLWhTM3BmR0E2RU5tdERrbjJIWk1sOGIxY01Semx2bkE5YjBsbFRJU1RaSlh0R3Q0TXFoTTZVTUt6WjRLTWNVWGl2U3RlV05aaGZqcUMyNDF4OHFtUmFQaHVvQ2dNY1c2WkNyU2NfQ09sV3Q5NkRPaGZnTTZPSG8zSGtKUQ?oc=5"
-   },
-   {
-    "titulo": "Cemig pagará R$ 329,5 milhões ao governo de Minas após mais de uma década de disputa",
-    "fonte": "Diário do Comércio",
-    "data": "2026-12-17T22:29:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE00cl9vakJSMHdXZFRtS1JkNWR5RnVMSHU2NC1PbEt3Ulc3NHJERlJDWkM3NVdUWTliWUtNLXQtQS0zUkVheC1tb2N3c1o0U0VaM011a2pBZVZwSjhTQ2ZPdW82dGkyc2poRWpJWndNZUtUa2dHOEpz?oc=5"
-   },
-   {
-    "titulo": "Contrato da Cemig com o Minascentro prevê R$ 12 milhões em cinco anos, e não R$ 30 milhões, como disse Cleitinho",
-    "fonte": "O Fator",
-    "data": "2026-12-17T22:12:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObWhRZFNwZEtRN3ZGdjFpSHI0UHBSUmZ3QVNsSHN1dUw3aVRzdW1KclloTXJmc3IxSTJ1M29MTHRnekhLM1dZRjdqNnpMS1dUdkJiSHp0MEp5UmNTREg1R3ZKbXVlaTRURDlURXppQkxUZVd3MWZhbmI0TXdJZG1FUWhQLVA2VjhhY1VQdnZEZVFzOFRkWjlLbVNReXVhNlVhVnFyTElQQVYtbG5xMDZ1NHBlUlIzWTdFMEhTWV9DMFU1eE1CU1dVNE9ydzNHSXNjUC1ZWnhzMA?oc=5"
-   },
-   {
-    "titulo": "Cleitinho corta patrocínio de R$ 30 milhões da Cemig ao Minascentro",
-    "fonte": "Diário do Comércio",
-    "data": "2026-12-17T21:46:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORzJaNlFzT3BDZkFUSzd3RHowTmVXRU03NVp4V1RHQjR3Q2c2em5IVjBvNC1Fcm9YaHpFczRUX0h1WGVDR2dqN2Y4cDg1RmtDSFVNYjhjcEJobGdIYm03OXFsNzJHeE0zQkkzYmRuVDFMYjBEc190OGdtSTdCWjBieDNVcTVWZ0E?oc=5"
    }
   ],
   "CSMG": [
+   {
+    "titulo": "Copasa atua para restabelecer abastecimento em partes altas de Teófilo Otoni",
+    "fonte": "Notícias Copasa",
+    "data": "2026-12-19T14:53:37+00:00",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZkpvdzVLUGt5bl9iVDdfdjk5NjFOUTQweUtwOC1YNVlSTEFfLWNjbGREMllHdS1NM0VJbko3MjVLWnZqSmZ2Q25ZM0VnOGx0RlQyX1YxX3NnSWpOU0FCYW9RN0FzaWpiaHYzV09hMmt1Q1o4R3NjZVZVaS1rOGs3dkZndWRhUGR5SVVqR1o1LVZPNjg5cDVsZU9udUVDUEhNcGZVakdvbw?oc=5"
+   },
+   {
+    "titulo": "Copasa atua para estabilizar abastecimento em bairros do Vale do Aço",
+    "fonte": "Notícias Copasa",
+    "data": "2026-12-19T14:40:06+00:00",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMmdPcFdkNlIwNGhnQy1EREE5V3o5MS1CdUJaZjhwQUhRWnlGWHhLbi1QNGdWNmJobWRCblgzenVjbmJFVGN0RXZITC0wTENYUXlLb0pUVW9pcFR0WkphWXhlWURPM1JFaTBMSXhsVmtiZmlSdGZRQWxDYU1iZWY4UDFlZHJ6eHZUQWxSWHV4RmVjb0UyeWJyVkpZSWc?oc=5"
+   },
+   {
+    "titulo": "Copasa (CSMG3) tem baixa de 14% no lucro no 1T26, para R$ 368 milhões",
+    "fonte": "Nord Investimentos",
+    "data": "2026-12-19T09:27:30+00:00",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsZWtBR3VVNGVwc0dhY3VCaXZFVDVHWGpKdmFQRUg4bWZodnpXQzZBSnhGaFIweHZUcFYxd29wbkNvVWdSYnNld09zRVF0RUEySmFWc0JtUGZ4eExVMm55RTBoUjZtZTkwaUFxWXAzVFpobDdwemlYVkpOTdIBgAFBVV95cUxPdFJBWXppdU9vSW1pLTZRMVJrb1NNN1lzNW1OMWJ3dVFSM0pSYzkyUUV1NGtZUF9zeTNvblpDOWJ0WnM3Ny1iRjBfYkt3Q3EwalIwQWdxVnFpQmJ1aUdFZ3JtOG1zYldxTUlQQmFtLURlN25RaDg3VWt6N29LSzBQaw?oc=5"
+   },
+   {
+    "titulo": "Copasa (CSMG3): o detalhe que pode mudar a tese de investimento",
+    "fonte": "Acionista.com.br",
+    "data": "2026-12-19T02:19:30+00:00",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc1JFX0tNVlpucFV3TE5adnBmNFU0WUk5a21OZmxDaEdRTjA5RXF0OWRnWEo5MWVWU0YyczdqYldoZERyNHJoSFRRd1Fkb0ZEbGZOZGpZWU9CZnU0c3B4VVIwak9Qdnk0MmlkTlBpX0NHTGo5NURHV3U1aDEwMHctQ21IS3ZKUy16QjIxeEhsaw?oc=5"
+   },
+   {
+    "titulo": "Reservatório da Copasa em Pedro Leopoldo ganha novas cores e se transforma em uma obra de arte a céu aberto",
+    "fonte": "Notícias Copasa",
+    "data": "2026-12-18T19:02:42+00:00",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPajZvMzVENzVxTk9GZDZRU0F0Wkx0SzJ4RzJxcS11QWg4UjA1a3BKQ3g5NTh1M0gtUUtsTFpNd0xzRDhSaEFuY0pNQVVHWXFvTHZnNjJuTEFNeWdTb0tMRWJrUG94QjhSTjVPdEEzeHVpVmtjOVpUdVhOQnBSbWpweEl2bEcyNzZoOUMwQzV5UnB0T3pTQmxYOUtsT2pZQUNJVEN0SU94RC1zNmVJNjZGNXNjdTVXWG9HQU5SYUdsbnZYT1lRajBLenhIc05ZQjVk?oc=5"
+   },
    {
     "titulo": "Natal mais feliz: Copasa apadrinha cartinhas e presenteia alunos do CAIC em Patos de Minas",
     "fonte": "Sou Patos",
@@ -440,104 +467,80 @@
     "titulo": "Copasa aprova R$ 64,69 milhões em JCP; veja valor por ação e data de corte",
     "fonte": "ADVFN",
     "data": "2026-12-18T14:16:21+00:00",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOXMxYnpjZDZOV3NyNzg4alpwQVlIQ3BqY01XaHJmU2x4LUJDSWRIOTRleDZBSTl6TDFEd2cwYlRpTjBLZFpWS1R0R0VqTGNhUjluSEt0OUYza3FLakFBZzU5bGRocThWTEFmWEJUNFd4ME44b0t4RlREay1kYXV6c1doYkxHNzlHOVd0SGY4UkMtbG43bm94QndHazFkWG5hczNUOWVwbjZJTUJk?oc=5"
-   },
-   {
-    "titulo": "Copasa entrega presentes de Natal a estudantes do CAIC",
-    "fonte": "Patos Notícias",
-    "data": "2026-12-18T12:48:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaUpMTE9NbXZfSTFLdENBSFY3dWloV2dOUmxwWkxtdEtEWkd3UFZjVTNXMF9DRTVtMDRiOUFkenhGSldQUkVKQWwxTVhEYzhpRnUtN2wtQ1M5cnFyNjE4akRLeldkWjRyRlNRUWUxaTBCVVBrSVVibUdkV3BMdkdTeUljRmFMeTFHcEU2MQ?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVGdxaGlIZTdFR245RHN4YlJiU1h4UVVhUElLaWd3eklzQkhYd09IM3RtSVF0STdTLXR3Sl9yMm54QVo1THF1WXhVNDBwLTJXNVNFaDBOWDMyb0dCVUdxYnRfdHZBQm11aVl6Q1prVzNzYTFUbjh1LWNnVllTQXlOLXpXQXpPdlliNk1rS21OTWFZajJsX2ZhLTlpZ0lDVDAwc0dzRFE4OGJ1cExEVE8xM05SMW40WXM2ODdxaGZSbWhNZUo3ck5pTHB1NVdkcVZVaGtjcjRfT3BPWk1JVkNrekhUa2JmWHdoeUE?oc=5"
    },
    {
     "titulo": "Mercados nesta sexta, notícia da Suzano, Kepler Weber, JCP da Sanepar, Copasa, C&A, dividendo da Marcopolo e outros destaques",
     "fonte": "Finance News",
-    "data": "2026-12-18T11:00:32+00:00",
+    "data": "2026-12-18T11:52:15+00:00",
     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPREtTY3NTQWFPN2RhZTByRGVINDJ5N0liUzNodm01S1M3MHM0WUZNVUtma05FS3pya3BObWhKT1lYX0JwZ05qdDFIUGwzY2dIbGp1cHp5ZTMzeTJWanlIWUJUMzlvMmd0OTRMN3BVLVBXaGFGSFpwRFlpbDJseUJCZjFJcDA5U3NaMDVfOWhKQmc0S2JST1I4N3pERTdIcE1iOEhBcUFTTkNnQ3dGaWpsVDlhTXE1T1pBNDFFT0FjQXdEeDdXZHpKNHF3aWlZWlRVTE9zR2JuNDRCM095UVhyMGtTYmNLYkYtLWc?oc=5"
-   },
-   {
-    "titulo": "Copasa: BlackRock passa a deter 5,017% do total de ações ordinárias",
-    "fonte": "Estadão",
-    "data": "2026-12-18T04:16:17+00:00",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNXg0YlZkdWdqUXMtempfc2kzTUZ3dW5IQnhMRFZnYmFMcG42Z3ZYd1ZGeU9TcV8tajNQaFZONkdFczZCcFlVR3dMelhPQl85LXFyMVQyLTBFbDNhOVhEckwxNzUyNWp2N2xsRDlYWmplWkdrZUExYjhIX01IaEh0aGVRbGhMR1k?oc=5"
-   },
-   {
-    "titulo": "Copasa deixa consumidores sem água e expõe falta de estrutura para enfrentar apagões no Vale do Aço",
-    "fonte": "Jornal Bairros Net",
-    "data": "2026-12-18T03:09:11+00:00",
-    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNb1hRZXJrZU4zS29ERmhmUUFFUWQ1bUVXWFNpaFp3RjV0ZXpESzNpcmFCQ1d3YU5oNXFRSTZfaERGWGxDaG5lakhYT2xHWmJVX0Z5VEtkenpxUmZENS1tTjAwQk1qX0tua0hEZy1MRjlMTDUydWNseGpTcktkd3ZZSjhBT2RqbTFmcUw4bml3OU5tOXNYcnUycHRvMDRGUkVfTmh4d3ktNk9kQjZRaFVZeW53WmZBajJVTWx2LTV5QmtmQ0lQMzlXYXluR2ZwaXJfMnNGU1Y3M0M2anJrY2lBdktPWkdRUQ?oc=5"
-   },
-   {
-    "titulo": "Copasa: Fundos Perfin atingem participação de 19,82%",
-    "fonte": "Estadão",
-    "data": "2026-12-18T01:55:48+00:00",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX1hDeDJ1ZzNBS0EycnR6aUJlVFBMQmJJVE5rUG12NTYxcUhSZGhGM1ZSZnJfa2plU3Y1YXl6eWVUb3JwdDRQREZfdl9paVJZSHdfZW83T0hBUVAxT3lscEptRkdjc1FqVXFBS0FIM3RpWklva3FvX2NVbUJzcVNlbXZpZ3pqYnM?oc=5"
-   },
-   {
-    "titulo": "Vale do Aço enfrenta falta de água; Copasa anuncia previsão de normalização",
-    "fonte": "Jornal Classivale",
-    "data": "2026-12-17T23:57:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbnBQSkZ3ajhDMmh6MHZxN01pOWFfc2dKOTIwcjkzRUxIelY4akpnMmpRUWFEcF90b0x3V0ZRSXI3OHkzVU1HaUw4WDFTOHd1Ym42UkJBSV9jOVhFSzFuWmNFZ01uQnBWRGxxMlZtMGJ6elVTbjlNZWtDeWtmMkw5SWJzVnhUMExIMHFwM1Zxd2ZCVnM3bGpicEhIUkVNQlJLcUZoeUlINnZ1QW52RDlVVlV5RE1TaTc3RXJj?oc=5"
    }
   ],
   "CPLE": [
    {
-    "titulo": "Justiça determina que Copel melhore fornecimento de energia em Goioerê; MP pede indenização de R$ 2 milhões",
-    "fonte": "NOVO CANTU NOTÍCIAS",
-    "data": "2026-12-18T15:24:24+00:00",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMUx0VkY2cHdlUHJIR09LcVU2YU4wREJ5eUpLWm52QzNlTjUxUmFGY1Frdzdpd2h2YXNfZWF2NUI3aEtPWFdRMTBaX0tQaHZ3aDhYWWRaZkpTOHd5RDRUVWdKTW1NeDRUZDhucTlxMUpfN0o5STJNMV9OMFZwemJoNEJEWVJzTnh3c0FLRU5NUnlDc3NkUk1kYWIwVzFvTzRpZ19nLS1wLUdxanVXWFhESzVlQ0pzUkJwcjVmY1RKNFVBempWVjIwU2M4MXlMVXl6UkxsT1VHZTA3bjM4b2c?oc=5"
+    "titulo": "Copel abre duas vagas para eletricistas em Toledo e outras 277 em todo o Paraná",
+    "fonte": "Gazeta de Toledo",
+    "data": "2026-12-19T14:21:47+00:00",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcV9wWTk0WlpOZWJ1MnItdE5NbW1qWlNuVWlPQ0RSQl9UZVNVelJRc1VnR3hRaFNZS3VEMU1WU1V2V1JwRjB3dENYWTlGR2JrdGd6QWduaGhxU21rZEpjRFRvWmk0RW1Pb3VpbjdjV3JXb1JTanZKQlIzcXhuQXFkQlpGaUdoT2FCY3hGN3Vha1pTQkVFX00zZ0JGc2JqR3hUZEtHWFk1VVFRV01hNFhZ?oc=5"
    },
    {
-    "titulo": "Copel abre contratação de eletricistas para ampliar quadro próprio na região Sudoeste",
-    "fonte": "Rádio Ampére",
-    "data": "2026-12-18T13:56:04+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcTZTM2hFeDdQOWp1N2EtMGpaOHhLa3hVN01JQ1Y5UHEyM3U4dlRwaEg3d25jU0lGSDBNUE1fX2JCZFRENXJhMG85TEtVc201UG95TkRMN3ptTTlmQkN0TnJ1WHVjb0pWYnJZbmxuejhyRk1oZWlyQ2VKcnl4VXktZ3Q4aUZhVEJReDREUVlyQWJpeHVFN2t6MTBDd2Y2dDN2MjVaVGtOVWlBeEpEWFY0bFhYdw?oc=5"
+    "titulo": "Prefeitos cobram da Copel melhorias no sistema de fornecimento de energia elétrica",
+    "fonte": "Diário do Noroeste",
+    "data": "2026-12-19T12:25:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQkJHUU5Jb2cyaWc1Rkd3blJVaGJOdUVXSXZudVVxRXBRckd2WDc1MEhVRDNERzJsZk0yTDBCZUwzc2JSX2V0ZTVBcWktUUU2aGNLWFE0MzNaMWRKdU1ybkZsanR5VVhUdl96dUpJOVdhZGtsVHFXRjBNX0lLSUtSZ0Z3aXBoU2s1dnlZdUs2QURXdFFuYk8xamMyeTRkSzF6aDVPcTdKNHBUeTdlZXNJRzc3bTBkUQ?oc=5"
    },
    {
-    "titulo": "Copel abre 45 vagas para ampliar quadro próprio de eletricistas na região Noroeste",
-    "fonte": "Jornal Ilustrado",
-    "data": "2026-12-18T13:13:59+00:00",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOFF4OXFFb3hxMVl1bmlRdWQzaG5oUDMxN1REY0hzcUdTT1VSYTFKalFfSjFLeFNlRm94RkdqWElMVTVlS3ZKNFJWWGhDbF84dHd3N01jbXVmMHVsbENCNUpkOTdFbFlhb3VHa2tLRnU2NGg0eWMxcjFnVDFKUTl6TVpkV0JEYUthdDM2YXRSUWZpdkplTU56NjA0YnJOWGtkOEtjNWVfQ09EZDRZ?oc=5"
+    "titulo": "Copel anuncia R$ 73 milhões na rede de cinco cidades do Norte",
+    "fonte": "Blog do Esmael",
+    "data": "2026-12-19T11:43:38+00:00",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vSlpycnN5MU1reVpFLUg2eTVCd3owNE5rSGVaX0lHWThneTdpSEQ5RU5nRXhnc1NSeEhRWjZpUFpjeEJ1MVVNemR2bG05ckEtZTZYdXlGQlRVNm96alZDVzJuWC1TQ3RPdUtuU1NndTBCRE9nc3o4SHBqdnM?oc=5"
    },
    {
-    "titulo": "Copel abre 31 vagas para eletricistas em Londrina; inscrições seguem até janeiro",
-    "fonte": "Rádio Paiquerê FM 98.9",
-    "data": "2026-12-18T12:46:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWUlLUl9ZYS1IWk93VW1KMWZocjAwSEV4VEJEMDJ1RWRwdUhEUFY0emtvVGdfNHJMc3ZCN1JFZHdlSDAzZHBWYjBXRXo4TWZlOC1RN2NUMDhqQ0daTlkxWk9SSmhPQ1g3Ny1MUHF5TUZ5U3pFTENGd3VaLWtYemEyMUFoWk9GODFlZUw5cGtBZVBHb3AyU0JBekF3M3R5aDdFR3p2bVpJX1ZXZw?oc=5"
+    "titulo": "Copel abre 55 vagas para ampliar quadro próprio de eletricistas em Londrina",
+    "fonte": "Paiquerê",
+    "data": "2026-12-19T11:04:17+00:00",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcHdFTy1UUm16U2o2clo5Um0zUzJYeERnNTdqdS1pWk9nb1ZJMndpVjVZNDJvMUsweUpWMzlZZnZLaFNzOHk1R2NrS3RDalFieE5ReGlSbF81RjNsalFJVUZJM3NBZnZCakd0TXNKODF1Y2pMOVJEVFRLOWM4Z2NZbWRnNGF2VV9NQmhvbXVVSVdXdzR4NDFEY1pzX09ndWJRMi1iT0J6dVlUaWhEU1AwdUtPV3paUQ?oc=5"
    },
    {
-    "titulo": "Operação Verão: Copel investe R$ 171,9 mi no noroeste do PR",
-    "fonte": "CanalEnergia",
-    "data": "2026-12-18T12:43:26+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQnk0M2NKdF9GZ282aFZBZ215MXhhOU0xN2JEX0tpOGJ2cEs4eG5fSnlLZjRFbTB2cUpKUUtqanoxMGpqOUhJX0FrRG8xQ0VRYV9KS1BOYlRSLU1raGt5WmFTRFRBTEhfUDdPWW53R2plRkdEbHhGY08waVNxZ3Q0eGVKdUJVc0VDNlZNWnNJNFJLdjlKeFo1RmZ5QmFHdmFfUlBQR0tOSkRhZw?oc=5"
+    "titulo": "Copel reforça segurança energética nas praias de água doce do Paraná para o verão",
+    "fonte": "Orlando Gonzalez",
+    "data": "2026-12-19T06:10:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYl9fZ0ZsdWotX0c2ZDVNTHY4Z3hVTUx4c3VpZjNYOGs0ZHQ3OWhXcHpYNlpZMUV3OGpPMEd2QzVmOEVvT0FoZWhMRmRQSFFlVGUyX1JuUFFNZk9LckVWYmpucHJVdlhaOUpnM1FvTVpnNjB2WDRsM3ExTl9oUU13N3hHZVdmeWVaTWJFUU5sRHdzc3ZEaDB0aFJaeGxFbW5sV1RieXpmWUtqVmNtQlZnNUxZOUkta1g4alYwcjloQWVmOWs?oc=5"
    },
    {
-    "titulo": "Copel abre seleção com 45 vagas para eletricistas no Noroeste; Paranavaí tem nove vagas",
-    "fonte": "Portal da Cidade - Paranavaí / PR",
-    "data": "2026-12-18T12:41:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUVBHQW5SRE5wdzFLRmh0c2xrSWQ2TUpJcS00OWduVUJrLWQzQ094d1NTMEpRTlJfRGFTaFhmUm9Sa3FPRWFwSFNjN2xPUjRYRjdYbzV3TUtjVmtwV2VfVnh2SHpHenk2aUxWV1JOR3EyTl8yZkdGWnZneGxDTlVVTkZaMWZZQV83Yl9FbG5kWG9PU1YzTVF4dlEybU9SY2JlOXlqRHJfVFMtSjIwQ1ZMNG41RDF2ZWhVeHk4MWFOdDJEa1VoUUdSSHZDUm1hSmxaaGliSS1MN2ZXTEp1?oc=5"
+    "titulo": "R$ 73 milhões: Copel moderniza rede elétrica nas praias de água doce do Norte do Paraná",
+    "fonte": "REDE BRASIL DE TELEVISÃO",
+    "data": "2026-12-18T23:56:17+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPazB4SW92R1BIYVdFLTBVMGNoQVVMVHhmVlJlU0h6eU1qRzd6QTRCU2J2R1J3UWZ3eV9jdU93MDdxVnN3MnlEcTBBVU1RS2wybThQUWI3aE5nN1VJSHJTMFZvRmVVRHdPeFZmMWdpZUNjZ2RmZ1hTSW1STVBIVEhDcEdqUmozQzBGYmJCZm84eU5Mcjh4VDV2R0xkODZPaFFYVjA0dkRERndyV3E0OWdxUDFET2VCZ2FBeE93?oc=5"
    },
    {
-    "titulo": "Na Câmara de Maringá, Comissão de Estudos da Copel recebe esclarecimentos de gerentes da empresa",
-    "fonte": "maringaatual.com.br",
-    "data": "2026-12-18T12:35:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWmpCT1ZCLWZSaE5hb0dLODl2Mks2bzlTT0J6a0NGZVlQVmJtYnc4WGtmYWcxbDFMX1NCTFFQYlo5V0FWR3RnaS01TWdMeFZWZTRkR3h2d3hDZjcxbG1GZU5IRkZ2SjZIekhLTjZ2eHBaa001ZGgwWUlaTlJLMU9rSl84SXpMWlFCa3NPalVGbjBPSFdKZzRmS0wzdjVLbjRQT0d5SFctc1VQWXJ4WFIxcllmRmJYZkZjbUVjQ2Y5NmFQdzljQmlTSUJaY2hlNUMwenkwamZ3?oc=5"
+    "titulo": "Copel inicia Operação Verão no Noroeste do Paraná após aporte de R$ 171,9 milhões na rede",
+    "fonte": "Cenário Energia",
+    "data": "2026-12-18T20:13:51+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWmFwU1NsNkxPa0c3YzQ1djBSMkpXbV91V0FwNXU1ZHJiX0JwZjRPenl0REh3ZjBzTmUyLWxrUnRiVTJjZTBVTDhlWk9vcTNMdmQ2Ukg2Z09tXzVZajYzSjFZSzd3dmowYmdwajhvQU5NRjNIM25mY0N1VUJORExUU2tEZnRjOTJnUFZHUEpnbkpBWU1vQm80eXJrUk45UGJZOThkRm9uSlN5WlFkeEpSTDFDN01VdElVSzd6dzZNZGllRUpSdjhDRw?oc=5"
    },
    {
-    "titulo": "Quer ser eletricista da Copel? Inscrições para 279 vagas vão até 10 de janeiro",
-    "fonte": "Catve",
-    "data": "2026-12-18T12:14:32+00:00",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYUd4b3cyeGxoYndQRGxBQnJKQVBmYjBXRHhGbHBycGdQTnowTFFxZU93dlRmT19RSnNZZmpNQkJfVVhzckJ0T2dCMFI2M0EwVTFQcnhLRGxxWjZVVWlYOGVkWkdJY0dKaU5JREU2cU0xY1ptYS1lVElsLVBsdDVsZWNVcDM3Ylp2TmtqTVZ5d2J1U3psTVNMU0d4VXNSQXdreFZpTHJxNmJ5Rk1TOWNnN2ZIQkM?oc=5"
+    "titulo": "Copel abre 55 vagas para ampliar quadro próprio de eletricistas na região Oeste",
+    "fonte": "Jornal do Oeste",
+    "data": "2026-12-18T19:41:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQmpFbnh3b05tdkpsYS1vMnJHVklfS1AzSjlydkVQaFhjdk5uaHdEZXZTcERoRXQzZVVzLUhQcVBYQjJpOUxJNjU5anBqLWE5XzYtV21WVHR2LUd3QVBXczh3SDcyZ0NUaWJOWTBwa01ZXzJ5YjEtTmE4REwxdGktdXVNbUNmY1hyb0dWMjdaZURtTXFTUS1lYnRGaEZCLXo1U3BGTFg4aENzX25qcE91d0xYWQ?oc=5"
    }
   ],
   "CPFE": [
    {
-    "titulo": "CPFL Energia (CPFE3): Aprova termos para compensar curtailment",
-    "fonte": "Acionista.com.br",
-    "data": "2026-12-18T14:12:11+00:00",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVTdXeTRsX0dYeFVBcjk5MEhqT093Y2tOMkwxN1pKUDFxeWYxNXN1c1pSOVRxdERIbER3OFVjbndFMXhqN1h4YklDOGVUMVlCMF9oZUZaclhfQmRjbXhlWW8wcG15VGE5V0dVX2dERV9xSHhsSEhkS0ZnQVlsajRaenpKYjNiaEU1QW44RW1n?oc=5"
+    "titulo": "CPFL (CPFE3) aprova compensação por cortes de geração eólicos; veja o que muda",
+    "fonte": "Guia do Investidor",
+    "data": "2026-12-18T18:57:53+00:00",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdXdZczZmQUZMOHEzekpRUTVLb1RueWlYalJTYlZKQ1kybnJGc2NtLW5Iajc3ZW1sTGJsUkxmWGZrWXpDTGJHWlJEeU1vaklYLVYwZl9OODZtQ0tnRWdVZEswdXZkNFJMY0pIaHZJdzJ4V1hrRzVqaWVPazUzSEVObmNYOTBnWll2NkVZWHdPdmYxWHZoTVB5VjlkNThxZ1F5SGVFdkdzUjhUWWJqX2FnTHgwTnJWMEU?oc=5"
    },
    {
-    "titulo": "CPFL aprova adesão termo de compromisso do curtailment",
+    "titulo": "CPFL aprova compensação por cortes de geração de energia eólica",
+    "fonte": "ADVFN",
+    "data": "2026-12-18T16:11:25+00:00",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM3p6WmVzbTdrMmo2WDZ3YXVzYmZLdHd6R19IN3BOcXpoajlZUHZqdTFyUjhIcnJhelAtSjRjb1dxQXFNd3RoTEFybVh5ZmExWFRfeko3eF9idGl1cERBcjAxdTZVSkg5RUxRUVlmYVA5TjEtSEo4dmQ0eTVUSXFtTVphelA5TlIzMmJBSmpJVFNFMURJR3MtNEFYel9JUTFy?oc=5"
+   },
+   {
+    "titulo": "CPFL aprova adesão ao termo de compromisso do curtailment",
     "fonte": "MegaWhat",
     "data": "2026-12-18T12:12:09+00:00",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTTJPcU4ySmM2eFFnekw3LXpiYTVJNFpkT1luYWNJeWJGYndaQ1l1Q3E2d2lQenhsMEJjM2tZY2xqWkpfR2ZnSGlkaFozTkMxaERwUEE5bXBYYTFqbXhrTFBPZnJUYjZZZGhTdkNYYTlCeXRaZWZuSEttbVIzSFpzVjh4Sm9zZ1ltVG9uZEVCSWt2LTVCZndlMTl1NXh4dGl0dHlkRU1n?oc=5"
@@ -561,16 +564,10 @@
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORnhaZlpqeTZqbE5DZ0F3T2NxOGpUSm00ZzJVTXZaUGFzUzM0bjlITklDYkF2T0lwaVNRbGVRTTZScnFRMGh6X29ydm83UGtIWkxxN3phOEJ6UkhwUEk1OG1zdEV4S0ROZHVBdW54akNsaWtDbjJPRjdvQ2RFTTVpb1NwY0I4Ry1GOXRxNUxJTDZaQWVad00yUnhZaklUazE0UUtNdEFocUoya1Nz?oc=5"
    },
    {
-    "titulo": "CPFL RGE divulga orientação à população sobre a falta de luz em Passo Fundo",
-    "fonte": "Planalto News",
-    "data": "2026-12-14T19:00:56+00:00",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNVU0SXJqYnN6NzcybzQzbUlyX3JPUklIUmdCY3NnR1VnOExNNlZoc25WT0VZNW9YWWpxTm44eXFkSDZxY0VzeXpiZFJ5LTJTcEF4ZUd0bGVTakpCOXNrdldtNVA5SVlicnB3QkRVOUVubVd5RWh5TFc1aU9GNjZleFYyWGpIOXQzOXJIVkdHLTk2VTdSVUJBMGtHUlAwcGdS?oc=5"
-   },
-   {
-    "titulo": "Dividendos e JCP: veja pagamentos de Vulcabras, CPFL e outras",
-    "fonte": "ISTOÉ DINHEIRO",
-    "data": "2026-12-14T11:53:18+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTE1fa0JHUGl4LTQ2Snk5Sm5idmptSGJYQ2V2dnd2UURmY0xmSjRjcklBUGRzWHQ5QmNKV0NWUTVqNllKX00yWW9ZaDAzMTZpOERqWkFaODJ6Sy1Ba1BKalN5V3FDR3N5SUVFSUZkTXZ1Yk5jcmF1X1B0Z2hiWkZlM3BB?oc=5"
+    "titulo": "Vulcabras, CPFL, Engie, Porto e TOTVS anunciam proventos; veja datas",
+    "fonte": "Jornal Opinião",
+    "data": "2026-12-14T18:09:21+00:00",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNHNMMTBNaUpWdG5HWWtwWlhfeG04ZU0xSlJzdXNTcEdFWi1KdkxTdXdjNUdvT0pFSE16Z2pCZlJ5dl96VWZDSU5hTjhjUXdYcGE0UGlzTUZNM19FbU16UUxtRG9IVlVBNnp3N3ZUUEI2MDRSUTRyQndiLTlqb2czUzFKbXBaSzBVd25HVWJTaXFzYkJha0E?oc=5"
    },
    {
     "titulo": "Vulcabras, CPFL, Engie, Porto e TOTVS anunciam proventos; veja quem tem direito",
@@ -580,6 +577,42 @@
    }
   ],
   "ENGI": [
+   {
+    "titulo": "Energisa oferece descontos de até 100% em juros e multas para negociar contas de energia no TO",
+    "fonte": "Gazeta do Cerrado",
+    "data": "2026-12-19T12:01:14+00:00",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZkZtVXBENFY1eTcySGxxZVgtS2tPOUpydFVFcFF3eW1nNGRGQ2dRdGNRODhLSW4yN3p0clFNSEl6dVpOSGt4akVmbGRSYkFVSEtpenlSQUtrTGVRWGNnTkFSdm0xVi1OUkNrY3dycldRWGo1VGFxWWloaFBmNkZvdlc4OFNaLVZRa2ttZGZFcWVPVmxIeGQweDJBZFdhanR0VGR6dU5YLXFoeloyYmdpaDRNZ2NkVDcxU1JiUmRXbWZwY2Z4NVJ3M3N3OUxPTFdZ?oc=5"
+   },
+   {
+    "titulo": "Energisa mobiliza equipes diante da previsão de temporais com ventos de até 80 km/h no fim de semana",
+    "fonte": "Âncora 1",
+    "data": "2026-12-19T11:31:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdExxb2ZnNEVsUmpvb2doUVg2am5BLThyM1BiOVo4VnQ1aVV1aUdWMU1aeEZuZTA4VmdxUUlTSW1ZLXhiQUt4OHlaTmtSa2FZLWM0Ym54M2hGci1xRzF5NHh6UUR1Wjd3V3BzUHhSeGhJLTZXSWI2UmFFblFQeTFjVmtEcmpIX0dMajF2WUlWbDEzeGFqOG1KbHRLT3dFVjVCLVByT0dLN0hfMUZrR2Rhdk1uOHFrbTlzeHZJbnJLLU5DTjh6VXc?oc=5"
+   },
+   {
+    "titulo": "Energisa anuncia R$ 5,1 bilhões em investimentos na rede elétrica até 2029",
+    "fonte": "Capital News",
+    "data": "2026-12-18T23:15:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ3c0M1B5UHFEdk05cE1tRzRsdE5oMm0zTmJvZWY2LWpKN1FJT195Y2dDS2loNnl1U1llWVJJb2g1NjI0aVpKMzQzMHhRQ3JnMW9YblpYRm9QQlFjNjJtZ1Z1WHZzWmViN2dQUHBfZndfWi1hM2tvTndwU19wQ25XN0YwVUIyTVBQS251YWpUR2xFQnU3NU9iOElLQmViWlY5MUVLVU5BWmlCdldDeE5TRmc1aFY4akNBTUt0Z2c5OXJ1THhFZG1WNmo2VXBpQmNZTmc?oc=5"
+   },
+   {
+    "titulo": "Energisa investe mais de R$ 9,7 milhões em ações de eficiência energética em Rondônia em 2026",
+    "fonte": "Rondoniagora.com",
+    "data": "2026-12-18T21:31:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeDVBMVNoZ2JNUzJYaUotOTRiMHFOcWtjOFF1aHQ5dkJqbGhfR3V1aVdhMlFLQ1BtSVNuNXZmME45SUtDUHZBLUhVN0tQM1I1SzhPMmpIZENnanJHUWFrUDRpdXRaOXlwV3NFZGJmM25aMXprNU1DS3g4VVBULVdmRUpXdlNyVEw1WFNIeEtRR25odXpRRWJXclE1bWtaU09pUHF5d2pTNXZVTG5CdjRUSEYtVFV2dFVMOXhtcTd6TUE2SHV1TWfSAcYBQVVfeXFMUEFzcUsyZnV5d0lTZ2RZZHJVV1U4a0RoMEgzMk1EbGtjSi1OcDQxTHhUTmRHeXcxX09PazBGVE5KcW5iY2czSzVlWWNuVFdnVlhib09iLUlpQ2dGd2JxSXFVVWh5MmRWVmgwSElHeEpVcXlyT3JUQlJURVJrdG9ab2U0U1ZsU2NMcWRiZk1RTVJyQmxCOXVyUmFhUUpVR1FLN1ZwNmRIenNVZkRVUFJzaHBqeUE0ZjdlZ0pwZkZRY2dfVktrOGNn?oc=5"
+   },
+   {
+    "titulo": "Miracema conclui etapa de capacitação do Programa de Eficiência Energética da Energisa",
+    "fonte": "BOMBA BOMBA",
+    "data": "2026-12-18T18:53:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWHlBQWZXX2hRZjhzOE9TRkgzb3BpNzVQeHZJMmNQUGNVZE1pSXNCUDJXaHpyV2FRM0RGM2tObWhISTlmLXIxSHNEekdUcmpQWXhGWmwzRlVGM1RVQ09DajFTQkNfX0F0N2FYVXVkNnhLWnRsUE9ac2FUenJ2NGhoVkNPX2V2YWt3a3ExMU9ic1VVMXplTGl4Rk1uUFhpRnZfMHdCSVdrdUJqdzBwWVhDUHpqTQ?oc=5"
+   },
+   {
+    "titulo": "Energisa já registrou 253 ocorrências de colisão em postes em 2026",
+    "fonte": "Infonet",
+    "data": "2026-12-18T15:14:05+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR3dhdHVxOEM1ek1lOXd0VzRDSnFpOERMWnA0aklyVk9UUmo0RTFBQVdCODA4MndsSVpaUEdGc0lzSWFwdnRjNUR5c2xRWnllSER5NUlINHdmQ1QwaXNPeFc1OTJsOGR2UlZVbFlQYlJSVlBWMzh5VUhQVHJrWWJocUlIYVFEa2lTaHE2RTE1ZjV5a1o1X3Y0dkp0bFZFMEk5c2VCZU5YWENCZw?oc=5"
+   },
    {
     "titulo": "Com energia 23% mais cara, Beto cobra metas da Energisa e cria comissão para auditar investimentos",
     "fonte": "JD1 Notícias",
@@ -591,42 +624,6 @@
     "fonte": "G1",
     "data": "2026-12-17T18:40:00+00:00",
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYlIzYnltckNDeWp0SUhiRFJfc2pNYU5xSlBwbFBBSU5MRTNleUwwRVVjalZIb1FtMkE3MG9KRHdnb0dOdHdDdjc0VF9UeHdUUHJoOUtmLVZNeDBOMVRuQlJ2dGFMTFMzeTFwaGI0NW5KLWoxZ0IySUdoMGJMZU96MDlhcEU5MGIzam40My14TnVER08tRlNnYVFiNWp0UzJQOXR2WGFNR3R0eWxMRF9kSEJxMjlHV2kybmVYZXd4d3ZlUndjM3l3UzNjbk1JUXBr0gHfAUFVX3lxTE1heGI3a3dmNlZBc0JuZkNiVXFNa0lIZnBFYmhKazFxQzRiQ1NHSlBlMXNEdFdUVHB0Q1R0T09Pakc2QTRNTF9NN2FQNDRNR1FPVklxRUI3ZEJld1d4alRIR0tPRDFBRm9qQnlJUXpiYTg3dWt2QnJlRllnUmR5ZVp4dEFJNzJ4OW1rREUtNENpNktVX1BOVm9VcDBkdVVHRWhyVnBoa3VYck4zTVNBUkRCYTUzRndZLS1NcUkzaWlfdzZEVGhLdVNmOXJ1MFNGQlZzXzdiV3k3aHFTcUJnRGs?oc=5"
-   },
-   {
-    "titulo": "Energisa registra 253 colisões contra postes em Sergipe em 2026",
-    "fonte": "A8 Sergipe",
-    "data": "2026-12-17T18:30:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM3doTmF5ZnVHMnpfUHNfMHd2MmZ0am93bENEMnFDUjR5SUJoSmNUUlZlRWoyTHFXX3cyQUlNMzVhX1pBT2lESm1vZ3ozUkZTSHBJb09Ja1pXV2ZXWEpJaU1nMWoxU3R3SkVTczJrOWZNZ1ExZFNhYTNocUxNYkN0RGdXeEN5SUhpSFNRd0J1V2tNcEVjV3VKQjlad184OUFDLW9xVWdNbDV3aGpaQVZnd3NaTUVSUQ?oc=5"
-   },
-   {
-    "titulo": "Energisa realiza último mutirão presencial de negociação do ano neste sábado (19), em Porto Velho",
-    "fonte": "Rondoniagora.com",
-    "data": "2026-12-17T17:39:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYlF3dzhFWWhEMUlrbjRidzR1N0R4N2tja3QzX1psWlBwZXZSTjhOb2diS0ozM2JLVFlZN0Z1RUJFeGZpMnZieHJoR1pYbFNVR3pPQjVhTkYxZzdIZnYxZmRDR3JZX2pGTER5UkNmWlFESzlNcFZmQU9YY0V3QnBZY0VXa05MMm1RTFl6V0FfMHJsNUlldnM4QnhxVGhHRFRKdmlVMEw4VTVpNjZHTDE4YWJ2T0IxSHVyMjdoVERPTnVabHd0aGxpUNIByAFBVV95cUxPNWp6VDdmSVVGN3JDcUUxXzMzZDRCaW4tS3p2VzN2Z1MtQ2tZTnRGSXNEbFRjMXM0a25jQ2ctcVhmSkZ5dkY4ay1BQmhEY1VKTXNHbFFlUmhNdnZrWE94aFhRdGxsRmI1dzBYMjFtNWlXbGJ1bUU5YTBPbmdYTzBGQnpESVRnY2pOQkFWblFzYndBTDRkcFhJajdPTFItSFVZQ0VpYVhQWnE4akRfOXV2d1BlcGw3Zlpqd1NPa3BhY2VrclE5RTk5cA?oc=5"
-   },
-   {
-    "titulo": "Prefeitura entra em ação após serviço da Energisa na Guaporé",
-    "fonte": "Prefeitura de Porto Velho",
-    "data": "2026-12-17T16:02:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BOFRDWHh1OUthSkVKeHdEak1VcXJlSUpDc1VJQ0N0OHhhTzBlQXBkR1lkaENmNDJIZi1pUkN1Vjdwd1FxaTIyTGtkbmsycTl1cmFGOTdVajJfbVdfYm9mUw?oc=5"
-   },
-   {
-    "titulo": "Após audiência, vereadores cobram relatório completo sobre investimentos da Energisa na região",
-    "fonte": "Correio de Corumbá",
-    "data": "2026-12-17T15:56:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZk9fMndpeWJKZVUtM3pubUx1aHpiY053bG1VMGtVcDZBRVdnZUNMc192bk9ValViWHdlRWVaUVpDdWtTTUx3YTBzc0duUlp0dkRzUzZhTElzMVRoWW5PWnZzR1pRQ0lXbUdWTHpZM3BvUkFRRU5oVWpYalNJTlh4TEhybEpZSnpBdndRcHg3TDJubHRubjltZFE3NTlmRV9hTUtiSDRqNFc2MDZMQVFVb1ZVZElpa0NRVnAybWdMaHh0dldkblFPUmJZQWRuSVBzQU9pZjF2bUZTYzlpeVRJ0gHfAUFVX3lxTE9SU0ZlS1BaT2k2aU9KSXRKbm9KU2tfZzJGeEMxZjBJMTMzM29xblJjTGxOUnhuQzdvb2daS1RhNXVOeGwtNTVaQmVsQWY4VGdKVUxieXY5bDNsZzA4a0Fpem04d2dEMzNTT0g3M0xHMXMtVks5dXUtMlZCeGtBb19iekVqVUNLbUFSZFdjaVhBZGJ3R0pydVhaY19hZEx1VlFIeXRoQkdpWExIVkVLQkVHMGdZd1pJMDgtNnBDX2ZvdUMxRTlSYnlBZ1Y3LXpsaDQxajAwMG9jS1U1cXJ2MDg?oc=5"
-   },
-   {
-    "titulo": "Energisa já registrou 253 ocorrências de colisão em postes em 2026",
-    "fonte": "FaxAju",
-    "data": "2026-12-17T15:34:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSWpSX2dVLXZTMEFzdVFHTHloUllqcVJxVVA2ZXdzNGtYQUF3WENQTmVGenBNS1hsLWVSbWsyMGl1SHFsd1g1dWJlNkVuOEF2cUp1UTUzSmtvX3JtblR3OXpmNER1cVZQekloSzdEMWhIbVN1MFpuOEJVWWdJZzVNdFZ3MDFVT3Z2ejBZRi1yMWswRnRfV1dPRg?oc=5"
-   },
-   {
-    "titulo": "DESLIGAMENTO PROGRAMADO ENERGISA-PB | 20.12 a 23.12",
-    "fonte": "Jornal da Paraíba",
-    "data": "2026-12-17T03:00:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUERleGx2ajdzQW9uSHpZSjJlTEN2TzZwUzdwT2E5U1p1ZVZjZ2dJdWxialB3NzJtSWtfaGRPbGMzUnhMbVBEcWlycW03THR0R2FCQUlmdUg3NXZPUXp6RjRQM3ZpZDdWR2xRUXNpS1FsdWhxSnNjYVZVTnVHQWlQaFQtcTFMbDZkMFlsWFNUcF_SAZgBQVVfeXFMUC1OaW1NLWh4QzNHUHpuRGw0R0tVQ2d1eDlEZjIwMlJOeTAzVk91dXFsODNLQ2VkMTZ5WXkwQ2pIRGVORmVKSTdFNl90N2lOY2xwWnZENmI4YW8zazNfMWdDTlk4T2hZS1UyNzRuc0d5dS15bl9mMTRHNTNQQTNRNGctY084VHMwSkJHU3NLOUt2SGRsUHVJNGI?oc=5"
    }
   ],
   "EGIE": [
@@ -649,6 +646,12 @@
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRUp1eE9UaFE1SkdKNGk0amdtWWdwcTlrTU9qX1E5SldEN3NtS1lWRFVZVmRmM21LY1czM0pHMy1EazAxZHZRd25vX2RFVTVrblJxbFRpYnJrb29tczBwZnRXeE9saW9OaVp4VmN0cXV2OUNpZGdMc2s2dmhST1A1RF9FRzdkZ2dYMXREMUpORE9KTXdXZE5HNWNLMnlYQ0Rob0NSV3EyZDU1STZyMEdaWUFGWU5yb3hpT2dJbk9tRTZVZXdSeGxDaTktUTR0SDBIb2pUMzBJaVQxWk10?oc=5"
    },
    {
+    "titulo": "ENGIE utiliza solução inovadora para manutenção de aerogeradores na Bahia",
+    "fonte": "ENGIE Brasil",
+    "data": "2026-12-15T13:28:14+00:00",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOckJkVjkzRndkZFB6bldlR3ZyWHhEcHRQcWdtOEp5MFoxX2ZMZnphT3BDNldrUnZxczRVQk02VzdxekVtYWRpOEJPVWpXdEZ5WVZxSXBVb1d0Rm9WN1pOMEVuTmFHT3dOOWNVN3VyVjF4QktvSlhLam4wel82bUdHRHJsRQ?oc=5"
+   },
+   {
     "titulo": "ENGIE lança sétima edição do programa Mulheres do Nosso Bairro com mais de R$ 1 milhão para investimentos",
     "fonte": "Observatório do Terceiro Setor",
     "data": "2026-12-15T08:00:00+00:00",
@@ -661,25 +664,43 @@
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQS0J2MXZrc0NoR3JlSnQ5RFhaWkhZX05DbE9XVnVGb1NxdU02STNsR1h6WkdBV3V6dDI1a25rVjl4RnFuaW1fWElQeG5zVDdFVGRwZkdVakVXYjNoaFdjUEs4OWd6S1RSc1Y0R0MzZy1nb2RuQVZOZGdZdy1ORDNNN2hCY0oxZGplV0hQLVZGSngxU2hORUZUdC1HeFdtN25MMmZGUnBBRnhtSXU3ckI4c3kydzgtaTd0dFY5WTZkYw?oc=5"
    },
    {
+    "titulo": "Vulcabras, CPFL, Engie, Porto e TOTVS anunciam proventos; veja datas",
+    "fonte": "Jornal Opinião",
+    "data": "2026-12-14T18:09:21+00:00",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNHNMMTBNaUpWdG5HWWtwWlhfeG04ZU0xSlJzdXNTcEdFWi1KdkxTdXdjNUdvT0pFSE16Z2pCZlJ5dl96VWZDSU5hTjhjUXdYcGE0UGlzTUZNM19FbU16UUxtRG9IVlVBNnp3N3ZUUEI2MDRSUTRyQndiLTlqb2czUzFKbXBaSzBVd25HVWJTaXFzYkJha0E?oc=5"
+   },
+   {
     "titulo": "ENGIE Brasil é destaque no Selo Clima Paraná pelo oitavo ano consecutivo",
     "fonte": "Sala da Notícia",
     "data": "2026-12-14T14:55:48+00:00",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOelhld2hsZVcybGFBUXVqQW1zUFZpV19JNHJ4cndxWlNjTFl1M1JBdWQ0M1UyMlpUbUVtNHdKa2JOc1ltcFhieHpBZ2U0eERqUnNYV29Wb0VMX2RLRlZEdVRFcVM4TzJvRE9xREZHdmUtMEZDWUJFREVsd1dwSjVWaVVid3VjcHpGSkVzTzhmTXc3UjFkcHJtUENoY0VfdE5qcFdWRHdNNkxXS3c0c2V6c25kRk95NUpQSVFvbWRQdw?oc=5"
-   },
-   {
-    "titulo": "Momento B3: Porto, Engie Brasil Energia, Kepler Weber, Vulcabras e os principais destaques desta segunda-feira (14)",
-    "fonte": "ADVFN",
-    "data": "2026-12-14T12:00:12+00:00",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRzhCQnpka05zOW9kSlJYWFJFc0dmWGI0VXE0bjg4VWpFb25HSTNfbTJ1MWRxbHVzMHJod0k0clQxYnlWRXJza28tNFg5ZVdkWDByZ2FKT0UyZ1UxVUtRYWNxUXRuZndZb2NXdVktVGZhdF9jZmRpNW40UjB5ZEFNSzgzeGI2ZW9nZzlSZHJZX1BrR1hjREdfdlJwMEV0TWVwY09IbEJmMGxxUnoxdklzbmtSenMyZGxWRFJFQjVaMGNVeHRZOEM3Y0paLTdiYlVNYTBaVkY5SUcwcVdPRVE?oc=5"
-   },
-   {
-    "titulo": "Vulcabras, CPFL, Engie, Porto e TOTVS anunciam proventos; veja quem tem direito",
-    "fonte": "InfoMoney",
-    "data": "2026-12-14T11:18:46+00:00",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcXlmQnRvQW15emd1NzJLb1ptZzFHWUJRUDZMUDBiZ1E0VVM4TjBvdmI0YzhDR0lYaHhjQ2w0V3BZV0RoTjZjbGpyZU9xLWZUem5FRjI5MHpJNThmZHRhZ25wajRrNU1RUHZLMVloWTUwTERnZm01aTI4VTZJb2xPUnpSa08wUmRmaDluSnpWTEdrU1hsa0ZMQmc0alNrRFpRdDNwX0MzQXgxSEhOZ2VLc05LUmTSAboBQVVfeXFMUE1YR0Nwbld6NzBwdEk0SXA0TGQ0UEdlQXhLa3czTmR5T0RXd2Z4ZldRZUtWSGpSUnhQVFNZMHcyN2FlV3gwYm11UTVncEhYZDNFUzJZbDRDV21rd0pSdEM4YXk5ZTZCVDFxdWZxMndCUlBkYTJsVUYwNi1CSU5HNFZsQXdYMEFNM2hTNmtxVl9MMWtqc3FQX2NZR0FKcVFPLU5TYmlubElnanNzVk1aYVZ0dXhQTlk1Ynln?oc=5"
    }
   ],
   "EQTL": [
+   {
+    "titulo": "Grupo Equatorial abre inscrições para Programa de Estágio Superior 2027 com vagas no Maranhão",
+    "fonte": "Equatorial Energia",
+    "data": "2026-12-18T20:48:06+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLXV4aHZmNVU5VW95MTZicFpkTXZtNG5wN3NRQ05VbzZVenJPa2tUSElKZVA1R3JlQUtURndXM3pIUXY3NEtoeHBVR3BZSy1SbmR5NVdNRTVIekwyQzhpT20tZnN5dG9zWW91ZXJOSTZBZ2NKSWZLdGhkcUZ5WXF3bksxYnBaLVNGWE9hWkdrZmNpUU5XQUUtLXdyYUplbjRrdm1tOEFEUXBDaXJEZ3BadHRfX1hJVkFIRXg3VGRoWTJEQTlQdjR6cTNR?oc=5"
+   },
+   {
+    "titulo": "Festival de Natal Equatorial movimenta programação cultural de São Luís nesta sexta e sábado",
+    "fonte": "Equatorial Energia",
+    "data": "2026-12-18T19:53:57+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON2RkU2g1MzN6WENlMGRyd3NkMDJwaTFBVUd3Tk1PNURRR1JwdTE4UVVGaHZIbElMU2xpOHZhbjJQdDBOal9EenNIbnpqNFNnVVlqV2dFYmpkZVRRTUpnM0NiMUhnOHgzb3BYVFZDUS1qc3RSY3RvZGxkWUhQOG9CZTRGRFFlUTNHcTQ4UmlBS3o4aFJnald4QUI2RC1ueUZQX1EzU2lwaFlYOEM1eFFacGhBQTNGUkdMVzFOQnhpVl9KaWdiM2lKQg?oc=5"
+   },
+   {
+    "titulo": "Equatorial Maranhão forma 23 novos eletricistas em Imperatriz",
+    "fonte": "Equatorial Energia",
+    "data": "2026-12-18T19:51:52+00:00",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTUZkZXo4a1RlWF9UNVNnQ0xzdEtTdjg0WXNvclo2Mmh4Um9tMHFGM1Z2VHVVSVczb24yMTl2QXlfak9UNnJ3NExCTFhPUHpTeGtybHhGZ0lnXy1qR09JNGdDWDVyMWpBNnFFWXZHSV9rVGtoVHlaR2ZPZVBYTmRqcjh6TjdSWHUtalRZVVh1ekdnbDJEMnlkYTNWSm9GTGM?oc=5"
+   },
+   {
+    "titulo": "Equatorial Maranhão alerta para cuidados com a energia elétrica durante as férias escolares de fim de ano",
+    "fonte": "Equatorial Energia",
+    "data": "2026-12-18T19:45:57+00:00",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQall6dko1MEw1R3lBekZkMzFfRjJCR2x4Uy1GRU0zaHo3SXpsbXQ2QUxaa0lzUHdNeGJvWDF4QlZRTmR6bU9JOVVZbWNkVmJMUGo4dWoydDJYaERKeGFOODd1Um5mWk4tcjZ3WlJ6NnR1T09XRWR3bElQX2lSMlQzM3l3YnJyRlkzOEpXWFJJV0NLbjgwdXdzUEp4bjlJbXpMQWs0OUlHc3RaR0lQYjdCLUpENVZOS0JoY2NTTlYtNGtneTlRLXp6TEFyc0Z5UnNpZmJIaVJPSEZxdw?oc=5"
+   },
    {
     "titulo": "Escola de Eletricistas: Equatorial Pará celebra formação em parceria com o SENAI, em Marabá",
     "fonte": "Equatorial Energia",
@@ -699,37 +720,31 @@
     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMzRIMEZrd1pGOFhGeVM1cElHQmlxLTFueGpLTU9rY3ZUeVphcktWQ2htQzM2eVFRWU5zREx6UWN5YkRGMThBRi1BNDRJREdJRVlXR2lVY0FwTWxGUDVxb2I1NUxrQWd0STdITTlBYUtSRDRZdy1rSzhiRVJSYWlfc3hEWjl3djRtai00a0VXNFdjUzVtamkxejlVbFZzYUtxTDJVUXl3S0wyeUZjZjlNd3lvRmxhVjcxNEVTXzF4Nl9VdU5xOHNxS0JNSk82OFkzejI5TEx0RFh4dGgwaTVjeU5oQzRXa2MzUnJ5UzlUNA?oc=5"
    },
    {
-    "titulo": "Equatorial Piauí lança plano operacional para o fim de ano",
-    "fonte": "Equatorial Piauí",
-    "data": "2026-12-17T18:55:56+00:00",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVWlxUHZnazdVMWFSaEIwT2hHS1pWbDFEd2FqOW9jcEdWd2tTN2lNaFVmU19QaVZMSklYMEs4b3VKWW5yZ1QtVkxCVjBYUFl6R2R3RDRDd3psMXNQT3h6Yk1ib1YwUmtacU1kUWI1NlNsVkF4SXJ1M1Z4blp3U2YxQmQ2UDZNZjJnWVgtc0NuZzRoTnNMMnMyUUtyYw?oc=5"
-   },
-   {
-    "titulo": "Grupo Equatorial abre inscrições para Programa de Estágio Superior 2027 com vagas em Belém",
-    "fonte": "Equatorial Energia",
-    "data": "2026-12-17T15:29:53+00:00",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMktidk1GM1c1bFBXb3dvT2VFdFhXRmdsYmJENW9xWGMzNTBlY1JHYmxfaWNGN05ZM2ZBWGxxN2o2QVotREl4NUZaYTE5SjBFck1VendkRkRBSG5MeXhsaTl3djFiZXVuZDhueFVXNjZtZS11ZDNMOUV2TWRkdVVrWTA3ZjNzRlBxZkhTV0RFWEVoUW05QVNkRzQ0TjBITkRSZnJxb212NTU4YlBYclRYQ0hGV2lLclhldlhYajUzVU5ldGU5T2c?oc=5"
-   },
-   {
     "titulo": "Escola de Eletricista: Equatorial Pará e SENAI celebram formação da primeira turma em Altamira",
     "fonte": "Equatorial Energia",
     "data": "2026-12-17T14:53:16+00:00",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcTk1TzJLTGF2dXMwd1BxQjVRSmRGdjF5OU1kVm51MUxseWhVUTdiQzdqeGQ2eTNiRTBrVVg2d0xfdUFQS0JueHRrQ0t4R2tUVzlOcndCMWlEWUUwRVdzcm1ndnBNdFJZbkhOWGwtb0lXN05rQzZrSVJqSUhkUFJGcTU2NGtCVktUTU16MjJZTjl4UUNFQnVGdXZpTV9IS0xjck9QUWoxVFBTT0c3VkZ1ZThEX3BCTXhOYlp5NjMwLUJka0M1bHVjX2Fn?oc=5"
-   },
-   {
-    "titulo": "Equatorial Pará orienta consumidores sobre compra segura e uso consciente de presentes eletrônicos",
-    "fonte": "Equatorial Energia",
-    "data": "2026-12-17T14:45:54+00:00",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZzNxLWIzTFYzV0NLQXZTc2FKakVzM0JpUE5OZnJCUzZyNzh2bENSNHlhRUQ4Y3dRTlNGdmpORjZfMlktcjVldUVIVTZFSUhBWExlWjJ1X2JvRGYydGQwTUQwUk05MHBBS0V2ZzFzNGlEUTJMdGNrY3U0RlNtNVh1SlZJUmFtdmFGNnhuX0p3OG1GNncyc1AtRXljZzB0RXRHalFHX29PSWlTR3ZTZ1g5RFJDT3lSS1gwUEV1U1J5MFozcHNUdks3XzBIeWYyOVNW?oc=5"
-   },
-   {
-    "titulo": "Equatorial Pará avança em obras para levar mais qualidade e estabilidade ao fornecimento de energia em Tucuruí",
-    "fonte": "Equatorial Energia",
-    "data": "2026-12-17T13:46:30+00:00",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWHVKMFhsUnBwWUlBLWh2c3VQUThuU0laQzF2OURoLXFqNzZnaUNheF8weUxlbHhZSVBLMHNIMjFGRXp6QVVaV2szekVGV3ZVVEUySWd3djdnMGtUY09uVzY3ZUlQN0txUEJYMHlqanRPSk9ZQmxfMGhCWUdHZ0h3RV9qLXE5U0RNbzhHaU5Dak94Q1Qxb21qX3FpSlRrVUFqVEZHM0lYWUdvVFpFM2IxQXFjMDFOMHRsMzNUcEVZcHlmdmNYOTBNT0VzU1hZTlAwUzF0M1kyaWFpRlNLZmJlQg?oc=5"
    }
   ],
   "ISAE": [
+   {
+    "titulo": "Petrobras paga dividendos na semana do Natal junto com Isa Energia e Enel; veja o calendário",
+    "fonte": "Estadão",
+    "data": "2026-12-19T12:33:45+00:00",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUVYwUXZxRGJLcjh3TC1namVjVEdwRzRILTBWLXRhT3JVOHlRcVJyd25NUFRrM1dpT0M4cG5SQjgwQk0zY2kxYkFBZFF2bDhuc0NTYkFlaVpyUnJhTk52UlFNVmo3M1ZhRXdFcmllRTVUVE1CNlNtTkVOY0trRkRtZlZkSXlLSjFwaHJJMFZiWTRqNmRSRkpEdGVOa0Rwd1NYQ3AtbFZ2NTZfdWVQakhYdDd6bHpjcE1KYTYyZE9sT3hzVXRYNDVPZlN0WXFRclhtNm9qWGNmbkdmSzJPajFsUGJBazB5R3pw?oc=5"
+   },
+   {
+    "titulo": "ISA Energia (ISAE4) no 2T26: Ebitda cresce 23%, mas lucro cai 32%",
+    "fonte": "Nord Investimentos",
+    "data": "2026-12-19T08:35:44+00:00",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWU9iTHF2RG9IUll2LVZ6andvTlVIU1ptWjVabmloSG1BcHVrblRlZ2Njcnk4V3RQQzJwRTl1RElXNU16OHhpanp5SFZ6c0FQR3h0UVF0VFpTTi14dnVQeGx5UUk5ay1wdDZpWnV3NHl5YWtpSllHQ1RWdm5ydTVhaNIBhgFBVV95cUxOU0MtZk16Wi1IejdJei1IZnJWSzM0d29IOXgyWml2R0hhNGlvWGRKYmdCTDMzNTYwOXJOZUFZWGFnZVZaYjZkTEhVT3EwX2JDdUxCVUJaSmJ4N1Q4a28yMlpJaU80RzlyZGhTVFVkOGxhYXZLTU44S3lJVUI3UWtoaFJSbGxXUQ?oc=5"
+   },
+   {
+    "titulo": "ISA Energia investe R$ 131 bilhões em transmissão para o litoral paulista no verão",
+    "fonte": "Brasil Inovador",
+    "data": "2026-12-18T18:00:06+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQk4yNEFDWWtDYTZCbEFUc0ptSXI5SUQwNkllSkprN3JYaVF5QXd2d2JqcVZLTjNEeklrWnMwS1BPWVBxRWZiSi1BbUdoNGRscGljZGRSMkhGNWxxV0JyaTNNWGVBOU5oWE5uSE8yZlJydDNzN2R2emRsUVRXVzVTdGdXN2M1UmNtMEJtb3ZnRGViTmVfcmtZY2hmbWJEWDg5Z3FlRXBmQjUtQTRpb0dXemJKZDV3bkZTTlow?oc=5"
+   },
    {
     "titulo": "ISA Energia propõe solução para evitar reforço de R$ 2,5 bi na transmissão",
     "fonte": "MegaWhat",
@@ -759,77 +774,65 @@
     "fonte": "Money Times",
     "data": "2026-12-15T09:11:00+00:00",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZVNiSFcwS2FuZThtZkZHUHNlcE5fSzlwTjJScnFodktYSE1WNDk5d2x0MWRfUkdkQ3QyRTRraWJKbjlLbkNwT0x5OHZtd2VqVzg2YkNKSXJVVk9LLTNyTm1QLXZEdFFuZ1EzdEFfaUpidXJqaFQwM0xHb3AyOXoyRUxlLTVQc3FKc3ZlbFQ4X0p6Y29oUTAxcENNM0dLY1J4aE5UemN2LWd3THZFY2pKUUZGSlBmVkl4bG5HRW9QR2VoRG8?oc=5"
-   },
-   {
-    "titulo": "ISA Energia mira aporte bilionário para turbinar base regulatória em 2028",
-    "fonte": "Plantão Brasil",
-    "data": "2026-12-15T00:36:54+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdHFNSDBBa0IwYzhKLTRTUjdqWXZHam5RSkFZZ3JTYVRBSU5tMW9PTTMzbnotSjJjRmtmNm8ydjZJU1Z5WWFYcndlZHVQckFyRDVzMnFURkozXzVRN1lSSGc5cTdweWFqTzdXTExPc2Y1ZUFueVAtWUhiT1FGcEw2QlZreDdVb01zamxGVTFDZFg2RjJqLVhhUFprVE1zVTVBekNfRTAxY282RVpUVklPMTVBN3RFdHNla2Jj?oc=5"
-   },
-   {
-    "titulo": "ISA Energia projeta R$ 5 bilhões em investimentos na revisão de 2028",
-    "fonte": "Brasil 247",
-    "data": "2026-12-14T23:47:46+00:00",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMlB6LVRyM25xdVZER3M0OTdyUXZ3ckdiMnJaVjM2SWRWRngybjNFQ09wMGNGVy10ZDJxblJNanUtRzBoYUJPWTZld29aMGZIenpISm5jV2hwN2hwNmNVUWtDWFZvX1A1cWZNNTJETWhuRmpibzVwdDRxNGtsMmZMaXJnQ280NE9WQ0J5TjlRcklsWWhQSEFUYXFiOUdsaVRMblhsWUlR?oc=5"
-   },
-   {
-    "titulo": "Isa Energia pretende apresentar R$ 5 bi para RTP de 2028",
-    "fonte": "CanalEnergia",
-    "data": "2026-12-14T23:07:38+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY29LYTJBdUNoZnVhTk9FS2c4Y2EycnhFNXJGQXdDc2ZRQzcweVlMaXdXVDdoR1RVSDU4cGc1enJYZVQ2WG1EbGRBYUFsQ3l6bF9lbXVVdmVjNzg3dDdKTzZHb1I3LUU0eVFaNHpZZ18wNFlVT1RqRUV2YzR5dEliUkkxQUR5RHlLZUxuX01XcU84cWp4bHBlSXlnM255Y0tlYXlUenQwNjM?oc=5"
    }
   ],
   "ITUB": [
+   {
+    "titulo": "Itaú (ITUB4), Axia Energia (AXIA3) e mais 3 ações para bater o Ibovespa no curto prazo, segundo a Terra Investimentos",
+    "fonte": "Money Times",
+    "data": "2026-12-19T14:50:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOV3JWZXY2dTlTVnZKd1BpNWlMT2ROaExJVUFrZHZ1R2I3LVlYX2tIenZWeWUxLTlldVliQlZEOGZYTTg0Ylo4eEJtdVd1OTRYQmp2TlM3WFdfREYyWVNXLUxKclJ1TTFPYjE3OFEzNFp3dXNSanQ0YS01TTFzLVJ4VUF6UWpOZXh4Wl9sNm0zQjVXQ3E4Z0J0bGlkSl9jN1p4QzhpOEs4VjNDM1FhM25IRi1FdkdEUktPQ3pWU1pjYmZXbmVrejk1SlQzZkNiaTktMldiZmJVY0llVWpRUU1UTw?oc=5"
+   },
+   {
+    "titulo": "Klabin recebe R$ 1,2 bilhão com conclusão de parceria com Itaú Unibanco para reflorestamento comercial no Paraná",
+    "fonte": "Times Brasil | CNBC",
+    "data": "2026-12-19T11:40:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRjJpVUdMWnBuZmJqYW5BZzAwanlTQkoxS1RzLVBhenFEbEctZzJ3ck9FTUZDbndxR3VSczR3ck9QRGVHNWFab3JKQVcyS1JSUEJIMGtEdy1BNG9QcmpNTkJCT3Z3TE9ldnVKNkJpSzE5UF90enlhbms0UnZnQ29wSXhtRUdVUEJzMmxKaWUyRGVabVNKT0h4UXpFaTVKQVZrNmpWUWxVUUVxY1VVR0o1MXRZQXl1VWVLVEJLQ0MyeEU2WUhBazNLeHItQkNsWnZiLVVEd0NvMDYyaXdvLWNuWlBkTW0zRmxVekxyOUxSWQ?oc=5"
+   },
+   {
+    "titulo": "ITUB4: recomendações apresentam um porém perigoso",
+    "fonte": "Acionista.com.br",
+    "data": "2026-12-19T09:26:27+00:00",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kTXFjemhjN1BISlh3dy0tRzBEdko4d3JlWXV4VnJjZjJ6eVZzSTJFN3pMYk5MQlEycGNtVUxjVktvVWxVYnRoX01PSzBDTkg5R3owTnU1TWF1V1g0NnVHSnA0SHNwYzJtNi1BVlo3M0NZYWJfUnRMUExGaHhKZFU?oc=5"
+   },
+   {
+    "titulo": "ITUB4: uma mudança silenciosa ganhou força",
+    "fonte": "Acionista.com.br",
+    "data": "2026-12-19T06:59:59+00:00",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50MW1qMzdVOTJRUmhVRmx2dUF5Z0hETG83OWxZdmp3UkwySFlFR0pPd1pDdDdCWmQ0Uk8xNGdfTk5YbVh4dE5sOTE1d3ZmYzdUUExvYUV5SzNzQXZzTmo0dGI2WTA3Q3ZmWi1PM05JWTYtaFNpOFE?oc=5"
+   },
+   {
+    "titulo": "Petrobras (PETR4), Vale (VALE3) e Itaú (ITUB4): liderança resiste às mudanças do mercado",
+    "fonte": "Acionista.com.br",
+    "data": "2026-12-18T18:01:47+00:00",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5Zk1WcXV1QUU2YXl3UEZlNVduTDkyaGtjd2NuVmRlVmRVTnBOSW11empvSEZLeHZudy1ySFpsUmNyZ2dOeFlHVHFHY1QzaUJtR3o4UzVxeFJndEI1ejRHa2tyNDk4eUtKWUVydkplck43QQ?oc=5"
+   },
+   {
+    "titulo": "Itaú (ITUB4) vira favorito dos analistas para 2027, mesmo após corte nas projeções de lucro",
+    "fonte": "Guia do Investidor",
+    "data": "2026-12-18T17:39:52+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWkhQSFNRY2xOTVhndlRSbGRWZDFHZ054S0ZMaFdaMUR5R0hDa3k0aEs4a2lUSHB1RkFEb1Utd3NPYVZXbzRJN1U0VWkzOVo5RGw3cHJZNC1ZNDhUWkZtdEJpOVJkV0VTUkdQaE8tSHF2R2hUMmpUZ3NCTGNoT0tnanQ3QXg2RUpraHZwZUJWSDdudTZCejFhcTFKTFI5ODZYR3dfT2cyRkVlZjItdTI1VFUtMC04bjFmY1U4QUlCdW4zX0tQdnVnbA?oc=5"
+   },
+   {
+    "titulo": "Itaú Unibanco é homenageado por sua contribuição ao design brasileiro no BDA 2026",
+    "fonte": "Fator Brasil",
+    "data": "2026-12-18T13:31:42+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWXhxNkFhOGlUR0FoTGFWU2ZWNHh0TmZRUmtFZkF3UjVLbzM2Y0VCcEJoRGdyMFF4NlhlbEdrVTV0UFlpUUJtNG1abXlYVFJ4cVNfN05LazE5NF9wTGVKQmpuQnZuV3FBNm5Za0lpdmpnd3MwYjVKSmYzdzNfcTlLVXg3SzRucFdXWERSVDRDOGhTZjdYWVF0UEJNWFpZRG5HLWdaNmliNlNvam85bjZEdDViRjFyWVhtbmhhZ1dyemRDdHE1dGZ1Y2NqSQ?oc=5"
+   },
    {
     "titulo": "Bancos em 2027: Itaú (ITUB4) lidera preferências de analistas e Banco do Brasil enfrenta pressão sobre lucros",
     "fonte": "Gazeta Mercantil",
     "data": "2026-12-18T12:26:24+00:00",
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fbXg0ZXoxZ2h0QjNYaXRlZk44TTRZbHBhUDlzWHdveEdqc3doRDJob1BERjFWZHNzQmNBV1BZc1VReGx5MzRlb3BEak1pWkFnalA5Z21tbE96dW5uX3NPMkFwcFljM3ZiZ2pveWFFUUpSSk9qc3RORHowdzk?oc=5"
-   },
-   {
-    "titulo": "Itaú (ITUB4) ou Banco do Brasil (BBAS3)? Veja qual ação tem maior potencial",
-    "fonte": "Acionista.com.br",
-    "data": "2026-12-18T10:04:21+00:00",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd0NoeGJ2US1QcTQ2ZURCSmxCb1VlN2pLci1YOTZLZmViTXJjZGI4UThMT1l0RjBtRzhZN1hwR3A3QVpqU2lJbW9CcWkydTdHNC1tRmJVLXBJNjlBMTl2XzNya0NmeWkxUDVkdnc1NkYxWnBrdjQ1cHNmSkFFbUVUV3U5M2pwdW5aOWZpeklPZ0dxYTNUQ01GRzUzTkE?oc=5"
-   },
-   {
-    "titulo": "CFO do Itaú (ITUB4) diz estar pronto para matar o leão de 2027 sem mexer no dividendo extra; será?",
-    "fonte": "Money Times",
-    "data": "2026-12-18T10:00:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORVJiaFdzTFlfX0tZcFZpSnZWUHNNaXVuMUJTME5JdVdobGV0UmtfNXVvOGh6SVBZVDhCckgteVJHWS1xdXlkdFdwM0RqTERIaEFfQ051ajQ1ZUlzNTl5dXdSLWhyQ2ZGbWk3Sm9xa2NwTWpFSi0tc2xOU3RON25GanktODc1UFlKeENlYXFRWDNZbGJtUGh3QndKTEVOZTFsX1VnQUlRNkIzdjB2S2tzLUozenlEc0x1aE1lVQ?oc=5"
-   },
-   {
-    "titulo": "Bancos em 2027: Itaú (ITUB4) é favorito, e BB (BBAS3) segue como maior preocupação",
-    "fonte": "InfoMoney",
-    "data": "2026-12-18T08:00:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWF9vSkZfRVJXaUVBSVNNT0Q2OWlNQzBtSFJ1U3R2ZlpyNHkybkZHYkY5MVNjRkUxdXlqbXR5QWFrNUEtcHVYUVM4MjF1TzVLWFdSa0NIMWN4bjFuNXBGM1YtVjlBbU9KVGQ3d2FNMTVBMV9fNE12MDVpZVgxeEtqSmJNR1NDMUd1UjlN0gGQAUFVX3lxTFBET0xJakNXWWdPTzZRaWg3SmlTMklBaFV1M09DMjFRWkhJTENzcm1kOENVNHVYUWR2TGZpN2pETERfRkoyVHc1Z0k4M2pMQzh0OGRKaHNTcllvdVkwZVZpUXNsZmlUUmp2YTNuNHhVMjdpalBoVDZQeEplU0twZi1wb3dfckoyR3JNUVVtRmxxWQ?oc=5"
-   },
-   {
-    "titulo": "Itaú (ITUB4): preço-alvo revela potencial de valorização",
-    "fonte": "Acionista.com.br",
-    "data": "2026-12-17T23:14:04+00:00",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS0F0anVfS3F2ZlVMZnVGM21YOVYxV3NNd1p6bzBlVG5BRU5HUFVMWjctTVZ2Szg2UC1fYms4R04tNHd2Tlh2R0J4U18xRk1EVzFJOVRoS3JIS2hTNFJ5cFhrRzVMa1RKUlM0N1h6bGR6V2JpQVl4Qlg2YkNzT2k5c1AtWnFDUQ?oc=5"
-   },
-   {
-    "titulo": "Ações do Itaú Unibanco fecham perto da máxima da sessão, enquanto Stoch RSI em sobrecompra acende alerta",
-    "fonte": "Traders Union",
-    "data": "2026-12-17T14:13:34+00:00",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOHZrN3J0Y3ZpQ2hhYmZzbDN0OThHQXh0V3BKbzFwSnhwVEhMWWJCckQ1Yk9zeDEyWlNRX3RUaGJ0d0pYcjhqRjUtY1gyNWVrOVJxNlZOb0M4Q2ZNdm9DS08yaHFlcjFlT2gycE9QWDNaMGlRWUNmZ3Y5Sm12V182cUpBcWVzQ1pOVzZNTUtfYw?oc=5"
-   },
-   {
-    "titulo": "Itaú Unibanco entra no Minha Casa, Minha Vida para atender Faixa 3 e passa a disputar mercado com a Caixa",
-    "fonte": "Pinga Fogo Notícias",
-    "data": "2026-12-17T10:29:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcGpPQjVDZnV2SnpvMnZ3SnhPZGhCQndZT2J2QUN6Z21UVW5ZU2Joc2xDZ0Zva0ptMTVjbWtkQUJDV3oyR044TmdMNEY2WmFPX1ZyOGh4THBxcU9qbmQwa3NZWTFPV1NBVVJycFJvZFA0MXJ1MnlRODlvMFdYUmFZYldndW5FcmxRb19ucFI3dmNwYldoX000anF0TTJaSHAtWWJTeFhpR1pZTTg3ZmI3b1hpYjBQRGRfZE5uS08tdEpqemF5ZlNMZWFDeUhJX3dhQmZDQVRPZGdWUQ?oc=5"
-   },
-   {
-    "titulo": "B3 mantém Itaú Unibanco ON e Movida na 2ª prévia do Ibovespa para janeiro",
-    "fonte": "TradingView",
-    "data": "2026-12-16T20:50:25+00:00",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9qRE5MZWdZbnJyMXZqeWRmZW4zMlVkZVhvMHJhamRVNFhrdS1wZWhBNHViQ1JqNURUOWp4U1ZCTUhoMS1iY090b0tjN2VKUHdtdWh6dHlSZTdXX19TZjlzbkN3RGtkSl80ZFoySW9qOHR5ZmFTUjZJ?oc=5"
    }
   ],
   "ITSA": [
+   {
+    "titulo": "UBS BB prefere Itaúsa ao Itaú e aponta o que pode impulsionar a ação em 2027",
+    "fonte": "Estadão",
+    "data": "2026-12-19T10:56:41+00:00",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPY1RUWU5ERjNmMldKZ0RGVnc5ZWx1YW1lN0QybnA0RkF0SEZIUEZYci1tdkFRQVI4UUtRQkdOMzZNR3ZYYllKd1dUTktZdkJKSnpybFM3ajlXdmI1ZFpZcTBEVkxzQUFSN3JnR0drMG9hczh5amRYdmZwRk9JNko0RWdHRVVOeWl5Q1hvc3ZTMnc5QWY3MmNKRXRGTVFlVFMtN0V4aVhzTVAwSXMySXd3OGsta2ZvOFpYOTlSOXFEQkVsUHc5MzNrQzNlZkRRMWFKbFBjZw?oc=5"
+   },
    {
     "titulo": "Itaúsa reafirma restrição a investimentos em bets, tabaco, pornografia e armas de fogo",
     "fonte": "Times Brasil | CNBC",
@@ -837,16 +840,22 @@
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSlJLR2psdUFQTFBDSWRhMzBicUUxRTB2NzdTTU1DU1dNVUhPNG1zNWNPYkpCenVnQlhZU1h6aHZlVndhMEpqeUFLOEZzTk1uUTV6eGhTNlpOQUZKVXRHZWluNUwwRExNX1hJZmVyT2VTbUxBNW45M1hzUFBPdlFDTTc0R1RLY2xScGp3SlRRcHZncGd0WTRVZm0wWEpVelpoQ1RNN3luMEFlZGQ0em1rZmZmN0M4Z2pTSVZHMVRMSUhSSXl4aUI3V01idXU?oc=5"
    },
    {
-    "titulo": "UBS BB prefere Itaúsa ao Itaú e aponta o que pode impulsionar a ação em 2027",
-    "fonte": "Estadão",
-    "data": "2026-12-17T15:51:31+00:00",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPY1RUWU5ERjNmMldKZ0RGVnc5ZWx1YW1lN0QybnA0RkF0SEZIUEZYci1tdkFRQVI4UUtRQkdOMzZNR3ZYYllKd1dUTktZdkJKSnpybFM3ajlXdmI1ZFpZcTBEVkxzQUFSN3JnR0drMG9hczh5amRYdmZwRk9JNko0RWdHRVVOeWl5Q1hvc3ZTMnc5QWY3MmNKRXRGTVFlVFMtN0V4aVhzTVAwSXMySXd3OGsta2ZvOFpYOTlSOXFEQkVsUHc5MzNrQzNlZkRRMWFKbFBjZw?oc=5"
-   },
-   {
     "titulo": "Foto: Aos 53 anos, Ana Lúcia Villela é uma das maiores acionistas individuais da Itaúsa e ocupa a vice-presidência do conselho de administração da companhia",
     "fonte": "www.purepeople.com.br",
     "data": "2026-12-16T06:25:56+00:00",
     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPeG1ZVTFqU25MejlMaElJUVVfVUYzQnRZQWR0bnljenpOdHg4SE1hSGozQTNwb2t2d3cxVkZDc1hKdEdaNno2aFNzX3NWLW5PTW9tNm9KVWlYRS14MTVoVlYyaUZ6c0c0NEJJb0luRUN4RGYzWDc3WFFiaXI2a3ZXelJXLXBQUmhiYzZLSWs5aF80TWdFc0pHcUc3dXRnaGJpVGpuQXRQN2I2WUtKTGdYV0J6NXp1M1prVlFEaTlWX1FFV0lackNpRUJfUm9yZ0xaSVRyX1Z1c2JEdTFkUU02bDhSV09WekFsWVh3MGhxMW1TTmsydGliWEJTbGVQdmdnbnJ6dWZFa1c4SDhxX0pIalhBSkdhaC1qa0RjTnVzOA?oc=5"
+   },
+   {
+    "titulo": "Itaúsa registra lucro de R$ 4,09 bi no segundo trimestre de 2025, crescimento de 7,17%",
+    "fonte": "trademap.com.br",
+    "data": "2026-12-15T23:21:06+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pZ3lpNzFCaEFISWVnazgyU3JRVU1VSWpoSkE3QjdCcnM3Mmk4ejJpU2tUQ0lCbHIwd0QzWGZvVDBlTzNlSElsMmQtRnlQTWN2bXdieUlLSTA?oc=5"
+   },
+   {
+    "titulo": "ITSA4: Vale a pena comprar agora? Análise Completa!",
+    "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+    "data": "2026-12-14T22:58:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaXJLekhSQzREakhTODNJU1Zub25oUTE4dDJEN0pZdTBnRmE5UzlZUDNFZldRSFhtQlpkWWdtWllyWm1zaVQxZkYzXzVxZENydVplRTdwTktkV0c0N21hazlleUJBUENMVFhXR1VHY3kyZEZvNUVWZTlWallPT0FTUldyS19YREJUNE5NZFdXUy01eTFtaDFR?oc=5"
    },
    {
     "titulo": "Itaúsa registra lucro recorrente de R$ 5,1 bi no 3º tri de 2026",
@@ -865,27 +874,9 @@
     "fonte": "O Petróleo",
     "data": "2026-12-14T14:11:07+00:00",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcDFLRFN3ZklQSnpnZzVQS0ZGT0lpRnFXVllSR3hnVkt2QVpPU2tuaWlRQTN4UTN5RjJJN3RBRE5nV1o4N2FaVjJrNkw1aW5XdVRoanBIWmtNdkFSNldKMTduVmktZklqblgzSEhVQnBZakRzQnNBYzBIcGd3OEVFNGRqQ0xiV3hlWTAtYm1XcUtpWUx1?oc=5"
-   },
-   {
-    "titulo": "Estudo do Ibovespa, Vale3, Petr4, Itsa4, Bbse3, Lren3 e de Beef3",
-    "fonte": "Finance News",
-    "data": "2026-12-13T13:21:40+00:00",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNmZMMm1wWWNkemo0S2JxYm5uZVNGS2M5WjYwRWRlR1hDdkFGNXpRSXZKTndGenc0SHB2SHNCS1BmemdoeE5rRzRpZXNQcWJUdVk2eWgxRXZWUDluVWdya09oRlhKUlpUUDRhT3FNcUczWkluMmdiTGlobDdRQTJjNEw0SUc0Q2ZIWlZHTDJ4ekJkRk9jMUZCQnhNUQ?oc=5"
-   },
-   {
-    "titulo": "ITSA4: entenda a disputa judicial envolvendo a NTS e a agência reguladora",
-    "fonte": "Acionista.com.br",
-    "data": "2026-12-12T08:29:15+00:00",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTXRMQm1jc3ZYM1VHY0w4TkVHYy1ZaVlLNkROeFFYLWVMeG1vWnlTOWNGeUlrYUFxUGVDUlJDaWVVcnZUOGo2WUNZUlY1ak9EVm5lb3dTeDNTRmRrV2M0b0YyUi12SEY2RTQ2dVpkcnQ0Ymk5a1B6NWg3XzNMaGRtQ2J0dlo3cHNZbHZNUGNiOXYxUHd0d3U1U3RldjJ2Sk0?oc=5"
    }
   ],
   "PSSA": [
-   {
-    "titulo": "Porto Seguro (PSSA3): braço do Banco Mundial investe R$ 462 milhões na Porto Saúde; veja valuation",
-    "fonte": "Guia do Investidor",
-    "data": "2026-12-17T19:39:34+00:00",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNGN2TFVfbFp2X2FycTlHMjVZOGRaTG12enNYcmlvbzJHVnlLZktJb2ZSZVFYUHN0b1Y1Ykh1dEFGSExvb1ZyN3ZvbTNTTElYQk43MU5PdDNVU093aUJPYVJqTk8xME44TThxNm9JdUN2SjdpUjNiZ251YmNoVGZ3MktXc3BicUFrR0xhT09EdURxVGZEclFNbUdMTUlxZEROZVcwalhVT21ycUg2bk03N2xtUXlnY2xucHk1UElacnRxOENOQkV6Sm9hd09LUjQ?oc=5"
-   },
    {
     "titulo": "Banco Mundial injeta R$ 463 milhões e vira sócio da Porto Saúde (PSSA3)",
     "fonte": "Investidor10",
@@ -908,7 +899,7 @@
     "titulo": "Porto Seguro conclui investimento de R$ 462,9 milhões do IFC na Porto Saúde",
     "fonte": "ADVFN",
     "data": "2026-12-17T11:42:56+00:00",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSDlnZHdKWjlISU1FcFJlSVRTMGZMMUxVNDdTaHRPM0U4RUI0SFVjdzZvdnBsUmY0dnN1dGxVU0YzZUNBRXFzRkJKQURGWHU4RUxuVzlaNHJkdC03Z3o5THJvSXVhSDZId2lSSDNJN3gxYmF3U1pURlBTQ3BBbXNjbXNrWlFKZlAzTFdBY0RJWjcwQU5RUjByeTdmWmFiYWVXNHNkVmIya3R1X2NaakR3?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMTBDbVdpNnAzT3pQZUtGQW5SVFlJa1pmRTJHemJoVkFOWGRGVWZsUEQwNi1QdHNjcUN4ZlpaSE5WS09uNUp3OWdOSFJmQ1dVR0s5dm5oS3RFdVl2cHQ4YmR5b1h4dkZ2U2dkeVN1NHd4MUpwTzBUOEp4RTZ3czVfOU44Uk5ycDBBNi1PbjdxOGVNVmpfVTVGYmhVU3dlYV9LRFZtdnl4MWYtMHRPTlNtVw?oc=5"
    },
    {
     "titulo": "Porto Seguro conclui investimento de USD 80 milhões do IFC na Porto Saúde (PSSA3)",
@@ -927,120 +918,76 @@
     "fonte": "InfoMoney",
     "data": "2026-12-17T11:16:29+00:00",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPell4YnJTVG9JcG1mQXBjc2prRVpxcW1HazM1VnllRUJlZnlmWW5TeEZsQUF0THlGNlFnN2FnSEpDWlp4OXlJV09CcTkzMFhTVFhGVmFONzFmOXBCM290VDJKRjlOTjNzQm5BYmM0Z0dqaXc5WjJPVkViQkdjZ2tiNlBVQWllNFVIMlA1VVd5VUdpZERnNDk2d2ZNSmxFWTNMVlcyV0dXQmpkUHdKWkk5OHFFNGN0MTUw0gG-AUFVX3lxTE40R25zVk1UanhyLVFVakRzejJnV1hUcmpUQ2FqQXVQSTBkLVZjbmlpbG82Ym9SWkdHQkV4dTBXQmV2OWRUR1VuVHVBWUh5aTNMQkxUdUhzRnNkbERrY1RMdloyd2NSQlp2S05haHZZYW1qUk1TNUEwaUVkQ2I2dUZjaWFaN291b00xaFpId1lIUzI1SUY1Z1dQSFhHVXJhQjNmZm1NVGdvOVRRS3cwN3ZNQjZCR000VlRxQVBxQ0E?oc=5"
+   },
+   {
+    "titulo": "Fato relevante Porto Seguro: IFC conclui aporte e capitaliza a Porto Saúde",
+    "fonte": "ativovirtual.com.br",
+    "data": "2026-12-16T23:01:44+00:00",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMnNvbkt6Y0tXSHNMa2hFWXppVzdrbXRjLXl1QUlOeEk3VlhYalNqaEJJdUl0d2U2MVpreHBpZWZRSC11VVdoOEhZR1EzTEVFbzh4eTFWaXdvM0N1REctWS1CS3ZQVVluMFhJQmZ1NnRlYTNwbm11QmxoZkxFQTJUdjJINV9PQnphdWxaVjl6T1pTeVk3Y0dlOF9IeHlvelYxMGVtb2JWMW5sbXphNDVTd183Rmo5NlFEenpBRQ?oc=5"
    }
   ],
   "SBSP": [
    {
-    "titulo": "Proteção da população | MP alerta para crise na Sabesp",
-    "fonte": "Sintaema",
-    "data": "2026-12-18T14:40:15+00:00",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX3ZLM1BraVl0ZlZLQzdKR1ZtMGQwWk5PMHRUSWh5OE1pUnNuNDFFSGVDYnJCVURBTE9Uc3BJQnkxLWV2LTdRcmVlQWFacVJjZ3JxMWlieXYzeDcxcXBFY2NRMk1oU0lwUW9obVBzQjVBcVVuLUdwcmNLbnhmQzlNcA?oc=5"
+    "titulo": "Vigilância detectou bactéria fecal na água de 106 cidades atendidas pela Sabesp",
+    "fonte": "ICL Notícias",
+    "data": "2026-12-19T11:55:33+00:00",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03YmVhSVB1UHJFcUxjQWlYUURyWUU0ZHk1UldtbGtlM3pkTTZpSWs3ejZDd2lOcVdXNlh6UEFuNFNfc0N1MXZWUzJtaEN5dkh6VmZNbHV6M0d3aUM1dkM5UTBjWXF6Vl9kY2wybWs0UmZ1V2tTYjhJ?oc=5"
    },
    {
-    "titulo": "Tarcísio diz que há quem queira difamar a Sabesp após denúncias de contaminação",
+    "titulo": "Sabesp pede investigação de fake news sobre a qualidade da água",
     "fonte": "Estadão",
-    "data": "2026-12-18T10:46:30+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRDEweWdiNmtoN3hOcnk1bk1GT3Rud251TXNlVExSQzlmUDZMa09lVzdLM2FrMGJLQ0lFWmFPdFc3RnFlYXlGSXNHWk5iT1NzUUpIRU9Ya3pxc1JJM1NLcDJ4aHE4YmdEZkp0VndMWWFZUXd3cmotYWZjeHQ4dUtQYzFYYTlvWkJSUGxUakhIUF85cGxHU0lFNm9uWm15X3ZobF9Pbk90YXFsa2p0UUpJdHR4TGZtSlBXTG1mVFowMVdHMFk?oc=5"
+    "data": "2026-12-19T08:39:46+00:00",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTVZfUlNlNHJwUUVzUWdUSUFTOG1ZSlIza3UtNHlqUmdiUkZ3UGdHOHBveWdWQ2dzS1FGUlRIbkppN1lSQkRUM1pGX2htWjd1V2xXaU8xM1lGQ3ZWdXJiLTdJVERVR292YUZVZFhPMzFPbERhVW5qX2xQNzUtcG04YXVpaGtLVGpHMjJLQWNIMWxFRHZEemdBdlJBeG5Ua2RieE5VWHpmY1ZiOEN1M3phMnlPZTNZUEVhYWZ6T3JwVXVHTmpHM0dnTEw3a3BFRnVsa0FBdnZR?oc=5"
    },
    {
     "titulo": "Mendonça deu aula com secretária que conduziu privatização da Sabesp após decisão favorável no STF",
     "fonte": "ICL Notícias",
-    "data": "2026-12-18T08:00:11+00:00",
+    "data": "2026-12-18T21:00:11+00:00",
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JWWIxTkdjVHk5aW9HWUo4MFRlTklPekZlMlhiOTZ0RnRQeU9PaEQ0NjlubnFhc2x2eDVrb2I3MWlQT0pfRVVlVXRad0pQMmVPMkt5S1ZSajFyemVlaEFoZFRxd3V5UzE0VkFZMXk2dFJGNmgxVXQzWHlJT0I?oc=5"
    },
    {
-    "titulo": "Leitora volta a cobrar a Sabesp por vazamento de água",
-    "fonte": "Estadão",
-    "data": "2026-12-18T01:08:55+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmRnYW1rajNob0dQNjlzclc2cllNSlRuNzBBQldSOHZhZHdqMzZqS2lkWUdmYU8wNVFXZ3dZdmRtdWs0LXRHZWJ3OXYyTE1tX2ZOSGo0LW9ERE9UZDRNYjI2NTJ2ZktqZHFQeUdyVjhUUmlQVEhvOXhjMkZwYVE4emt6c2ZQLTNtckltandwSFh1cHdoazRIN21kLTdRNDJEdHk5b1Z6cVU5WlZVTTQ1d3FMaw?oc=5"
+    "titulo": "Água que Tarcísio não bebe: protestos expõem desastre da privatização e defendem reestatizar Sabesp",
+    "fonte": "Sintrajud",
+    "data": "2026-12-18T20:23:45+00:00",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcVdSM2JlN0xraTA5VzFSLWo3OHQ5S3dCUVNYYzM5azBwWUw1TjZlUE1pMFlEUWxIREtQeDVhMVBZUG5kS2lDeTFNMW1CelR1ZGN3d3lvWkFoUDNqaFRPRzAtZm0wTnJtSDh4RWh3ckQtX3VjbE05dFF4aHZtLTJzVEJPTm9la3RadkZJM3NlVjJOZVRiR3VzSzR3ZHZDajNaRlY4d1JiNFBONFpMazZVaVNzWFhhSjNaaUgybWwzZ0JJZ1U3OHlLbDNQSkNWdHJYQ25YMg?oc=5"
    },
    {
-    "titulo": "Justiça determina que Sabesp garanta abastecimento de água em Santos durante o verão",
-    "fonte": "Boqnews",
-    "data": "2026-12-17T20:01:04+00:00",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GZFJ0Vjl0RmJZQkhjU0dvUi1JbUt4NmJuWjJLdHRTdDB3VjkteDdVZ2NiUkNvWC1qY0xXcXZ5bk51RjBWWU84bDZ4Z2JtWHFNOFR2ZjBzVVRrQ3pVUUFEdW55RmFVWjRsOW9sVEZ5SFFBNm1q?oc=5"
+    "titulo": "Água mais barata para as grandes empresas, mais cara para o povo: a nova política da Sabesp",
+    "fonte": "Brasil Fora da Caverna",
+    "data": "2026-12-18T20:00:37+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZy1xV1JYQ3IwdEo5MzVuTW5JYm9VSVR0VUZ4U1E1Wk5OX09BS09lZzBKdHhDWDZwQ19qTVdxUTdWRUhtWW5TejZxR3ZuSThoejFCU1JTTWtCdU1PelkwcHJaRlEyN0l0cmRmSWVUVHlvLXRmTldIVThTaVRuNGRER1RyUFBCSlJKX2tvdGYzYnNRSEpPRGp5VkJYYXplSGc1T25ETXl1WWJVTVFMbzROdlJrZkR1U3preUd2MFRrV0d5WEE?oc=5"
    },
    {
-    "titulo": "Justiça obriga Sabesp a fornecer água em até seis horas em Santos, sob multa de R$ 50 mil",
-    "fonte": "ICL Notícias",
-    "data": "2026-12-17T18:51:14+00:00",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE83NXRvSVJfYnRwRWNIQ3Qwb0tBTnFnS2lxX1FxWE9YcEctb0xCNGpzSmZQRm1mVWF3LU4tRmotQWtPWGZBV21Scmk1Yk5TMnR6S2xnVVVyX2M1NUZkTTR4VUZMSWlKaFVlYjdLS2RSNTR1WjA?oc=5"
+    "titulo": "Sabesp: quem arcará com o reajuste da tarifa?",
+    "fonte": "Outras Palavras",
+    "data": "2026-12-18T19:26:23+00:00",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV2VQbnBlN2tCY2wxaGRmTWwxQ1JVTG5OWHY1ckx5Xy1yQm00ZkdYaTZnUkJfQkhBRVJiY2E1WGZNTkNzN2hiSDZXLUxVZUJ0LU1PLWpSM0ZmQ1c4Xzd1elpmMVpLUzBvd3RWbFdsbGJQYTM0QzZaX0p1WDFSUWlMNlduYVNvcEFxMHN4RXpjaw?oc=5"
    },
    {
-    "titulo": "Justiça concede liminar contra Sabesp e determina medidas para garantir água em Santos",
-    "fonte": "G1",
-    "data": "2026-12-17T17:49:18+00:00",
-    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNd0U3VE5aUFVSNmlhc2xtOElPaFRpMFNCSXlEXzdBY0tpZkgwcE83SHZGbkplc0xuQVBwSXJYZDE3ZXVKclY2RUhYcFhENXdCd3NnX0tvMUZDQ1E5UDVBakVldTBQME9sbHBoekRuQjQzd0p0SzViV0VFMkZZci1Ral9lVmFwblRUYUxDdlF4WndCblNfbnlnVmwzQVhvVXZ2LXJRQTNadVRjSVN6cm0wTWRLeTNFT0J3V0NfR200NzlwNTYtRlgxOERBSE41eGdVM3AzcW5XaDcybTVVaHd4R3RMY28tLWdDczFQUzVFMEJZa3Q0TTNMVFhKSTVudDBqajBVYWVXMNIBlgJBVV95cUxNQU9YM09fcG9WZHdNRC1kUEJSUlFfVUFxeGJ0TWZvS0taSkV5Q3E4TDNTZkwxNUVKdk10SGZUZThld3QwaHBEQ1hWRHVMUlZRNVpZVWlUeEVoRUpZYXlDSFRtUFY5TWVxYzEwUnpmTWNsRjJ1S0R4TnQxZ3FpMnJ3TEFkd05KV2NyZ2c0aU1TMU5xMDhoZFBMMmk4RVlsUVdheTJKSDd3QTI0ODU0Vm1BaUdNSDhwTG5PaGN5azVidmkzOXRzNnloYVdmdHRQdUtqVGhISWI2cVgzVWhUaGtDY3hjZnloZGpHVndDeko0RnMwY3lHd19jMk5HcDdqd3gxWm9NeWMtZ29ma2pmemQxcy1DV1ZzZw?oc=5"
+    "titulo": "Operação Pente-Fino chega a Itapevi e flagra abandono em área de reservatório da Sabesp",
+    "fonte": "Sintaema",
+    "data": "2026-12-18T18:36:30+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMzVJd0VrZTRsWjFEUGhUN1BoWGxZa21kTE5FaHRsb2RoQXZPS2FJdkxFME1HcWowOG00bzduaUJYY19TYlQ1djNFWGJXNDJjVXF1VG5Fd3FDcVh6bmdFTlNQXzRhWDlHLTg3a2Nkelk5QTJwdThJSmMzcXR0djBaSjR3?oc=5"
    },
    {
-    "titulo": "Água suja e suspeita de contaminação colocam em xeque plano da Sabesp para a Billings",
-    "fonte": "Jornal GGN",
-    "data": "2026-12-17T16:41:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLThPTElWY0x5M2VhXzc0WUVlOUo2REV6VGEwYVhpdWJDbFpUX3VkS2psLWp0cHh0M2ZTeEdpYzFnWGtwS0s0a0JzemhhU2R2NDZaMEV5Y2phdWI4YVZkbnJNdTBJRlpLWkZNWV9CYmZxbWYyY3MweXFtaEVFUG5idENZN2FXa1ROSHFQMlJwaXRyc2tPTFF1Q3pSN1BjVjFyelFucURSR2RwMXk5S3k1d3Nrbk9ZR2NTRGc?oc=5"
-   }
-  ],
-  "SAPR": [
-   {
-    "titulo": "Sanepar terá horário especial de atendimento durante as festas de fim de ano",
-    "fonte": "D'Ponta News",
-    "data": "2026-12-18T15:44:41+00:00",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSUxmejFKV0pmaS0tUE9LSWJJRXR5QzU0cHFfZGRjcjJQUk9EZ2dJMVItaVA2MElvOWtXMmRaaFZZWXRrdWdsRmpEdzBiZThKWElJRndWZEpnVi1TN2s3T1B6Q3FyV0Njblpyd0w4VFE1ODlCNGY0c2NUT0dPanhENzNETXdtRzJ6ZXJyWDNtaEVsd1VmR1lVQVNmYXBlcFVGZHNhVmloWUlQTlNYQm4w?oc=5"
-   },
-   {
-    "titulo": "Sanepar (SAPR4): Aprova SPE para biofazenda",
-    "fonte": "Acionista.com.br",
-    "data": "2026-12-18T14:11:28+00:00",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Mak9kRmY0U3cxc1JrTHBMemR5cXJBN0x3al9pNVlDQzdacFltOEc3amhGMVVzZGJHLVZVelFkXzRUUDlPRzRTdlFkNm1EVThOUHhQU3l2YmZtSHNtblFIOU42bkhUVTdmVl9nMnpEaDhLU0lN?oc=5"
-   },
-   {
-    "titulo": "Sanepar anuncia R$ 130,6 milhões em juros sobre capital próprio; veja valores por ação e datas",
-    "fonte": "ADVFN",
-    "data": "2026-12-18T14:05:42+00:00",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQazliZVhsWG0yQXJBSkR1TzZGVUdOM2NfdTdqU01CUjNFRmdSUXlwNmRNckE1UmdsUWtmZmNuT3VXWVV3RzFjTUlhOTdCZTdkdG8xS1lMb044aUxJRlA1WGxwbnFjcVVycXN1dmxTc216UXIwSFBPOEExa2p0aVRlRlp4eEZjSnIxSTI3SHp5Wkt1S0w0MjFnbWhNVnQyTXFVWXJHNTNoQ2pTNl9qeF9CeUtSRnV4Rjg4LWVKeU84RV9PZVR3Qy1J?oc=5"
-   },
-   {
-    "titulo": "Sanepar contrata Tecpar sem licitação por R$ 31,3 milhões para segurança digital em nuvem",
-    "fonte": "Jornal Plural",
-    "data": "2026-12-18T13:00:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ0J5cmRuY1BDLXhSSTQ5V3RNS1E4aFF3Xzc3eHFxTllMa1ptZWtzS3hIZ1A4S3MxTnBSS3BSV2ZScnpPWElndFl2V2RGU2lJbkpFcGdIajc1RUNFR3FoVlRHV0tKY19GWXFNamRyUTIyQXFHNzUxeVNKTTdVbVkwdnBvQUFMSm8?oc=5"
-   },
-   {
-    "titulo": "Tenda (TEND3), Marcopolo (POMO4), Sanepar (SAPR11) e outros destaques desta sexta-feira (18)",
-    "fonte": "Money Times",
-    "data": "2026-12-18T12:01:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSEE5WTZQOHlQVGd6bUVYeEFlQXEyMXRFdFphcUR2Ti0yMjU5TjZGaDN0bXBQS0tEdlRyMVQ0S3MtQk1mS2c5V2xUYzY1VmlTejdRQzV0d1hBSjFBbXUtekE5ZktORmV4U1EzUkpaUFJfR3dLaExTOXVEeTkxUXMxU0xxTnptQ2owemF1Y1dqTzZFOHRQamxjMkd4TG5tUDNZNU5TU0NSQ2dSc3cwdHpSa3dnVXhFQQ?oc=5"
-   },
-   {
-    "titulo": "Mercados nesta sexta, notícia da Suzano, Kepler Weber, JCP da Sanepar, Copasa, C&A, dividendo da Marcopolo e outros destaques",
-    "fonte": "Finance News",
-    "data": "2026-12-18T11:00:32+00:00",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPREtTY3NTQWFPN2RhZTByRGVINDJ5N0liUzNodm01S1M3MHM0WUZNVUtma05FS3pya3BObWhKT1lYX0JwZ05qdDFIUGwzY2dIbGp1cHp5ZTMzeTJWanlIWUJUMzlvMmd0OTRMN3BVLVBXaGFGSFpwRFlpbDJseUJCZjFJcDA5U3NaMDVfOWhKQmc0S2JST1I4N3pERTdIcE1iOEhBcUFTTkNnQ3dGaWpsVDlhTXE1T1pBNDFFT0FjQXdEeDdXZHpKNHF3aWlZWlRVTE9zR2JuNDRCM095UVhyMGtTYmNLYkYtLWc?oc=5"
-   },
-   {
-    "titulo": "Direcional, Renner, Sanepar, C&A e mais empresas anunciam proventos; veja valores",
-    "fonte": "InfoMoney",
-    "data": "2026-12-18T10:53:54+00:00",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQk5IWE5nZlJ3aEZ0dDRNajByeDNOb2drblVpZXpza2pTeXVmZFQycW9Sa0cxVjRlUF9kYXF1OVVibWl6dWhrSDQxQmdETUtsOFV6c3pNTGxJNDdQOEpwUGpSOXRXYXM2TlBJMUhSdFJoZ2c2dkFFSlB0Q3o1dHhwb3ZLeGdpb1JmdXFBdEdSUDZVckMzbWpUbkk2cy1GNXpEMmdGTUVIdUozY1BmSkRiUGdwQWJkd9IBuwFBVV95cUxOSWxLZVFIRnJiNWZuMlZaSTR0OUk1WV9laHZiZ2l2eHNpTThMZ0JwM2U3cUVVaVRBSGZJZVEtVERvVjBpd0lnZ0QxaEdZaVhjbEl0VGFRcDlFQTRDUXdYcklHQTRWNkFhQVZYMTc4d2F3aFNKWjgtbldkejVuem45V01xYkxiWkVyWkcwWHNycU9vZHh1YlFGYkprUGNSUVhQamFOc2p3RXlPaGxEdnhIUVhuSzV4eXV2T1Rr?oc=5"
-   },
-   {
-    "titulo": "Fortes chuvas comprometem abastecimento de água em Goioerê e Sanepar pede economia à população",
-    "fonte": "Goionews",
-    "data": "2026-12-18T02:02:53+00:00",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUy1PdVRVZkhHVW94Z0NUWHRJMktZSUNQaGZtSHF2Z3dBZFRud1NYSXVKOTZFbzVCWm9tSXRDcW94UWZVX1hrV0xlNjJfUHpVSktxS09qeWtNM2RWcDFNNjZpNVQySUxxSnJRWVdxZnpfSXF2REI4UWQ1TThfUXh0eVlMRE5uZmhCM0R4VXhCLWp0VWo2bU1Hd2o2U3lZR1ZlY1F5U0JTRHltalBiU2xCWHV2WHhreW55VDd3NkNYTHA4SnZEaTdLREw5S0o?oc=5"
+    "titulo": "Câmara aprova reajustes na água; Sabesp tem forma de limitar altas",
+    "fonte": "Pleno.News",
+    "data": "2026-12-18T18:08:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOVpCRFljQmE2S0cyaE1wLTZqRC15NTZaRk5iM2cxWS15djR3LWtnYUdsU003Y3BWNWJ5cjh2bV92WXRHdF9FR0JQVnFSMHR0Q1l0RjJlcU92TUVZVlNSRWN6dGZEZWJiYXo2djBNTXVUZmdKVllfM1ZKc2ZDZ0hQODN6Y1IyT0dvOERMN1U4bWQ3UkFfaXRHcGE4VC0?oc=5"
    }
   ],
   "SANB": [
+   {
+    "titulo": "Santander (SANB11) tem lucro de 2027 cortado em 9% e preço-alvo reduzido para R$ 25",
+    "fonte": "Guia do Investidor",
+    "data": "2026-12-18T17:57:17+00:00",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNUN2TEF5aDJSTHUyejM4aFdVeDBvRmlaSVhOckVnLWtlZFo5b1BsQVNxQlF4Q21xcjBmQlNnS29KSXFnZ1VwV1g1VlE1OGRMN3FJMnJIclUxMnVqZGhqZGduVEVYbjVKa1JZQWxKbURnMjV6cVZOYjFUMUlvWTFlZjlVWmc2VkFnSFh0YU9CRVpyYkZTWnpOY1NYNEJOcHpOWWt1Q3h4RGdCb25veXVqMU8zVTNPZG9rMGNjVQ?oc=5"
+   },
    {
     "titulo": "Santander corta projeção para o PIB e vê crescimento de 0,3% em 2027",
     "fonte": "CNN Brasil",
     "data": "2026-12-18T12:04:18+00:00",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNnd4a3k1Qm1zaGhGRlhnaWRtQmRjX2tPMUxsbHF0bkVveFl6NXk1eHdaaEI1Rk1tNU9uUEp2VTVKZ3FmaUliVHZZaGEtakt5UGhaODNfcFFPRnVBbkVHdV9RdE5zQTBSNVVZWkd0dU9qM2Q0VXBJNzlCazM1Z3ZadFhQUXg1dGVEWk8za0tTNTAtTS16VS1TTlJaTUNUTlJrbUEtOGpzc2Q?oc=5"
-   },
-   {
-    "titulo": "Santander (SANB11) avança em oferta de permuta de ações após registro da CVM e aval de acionistas",
-    "fonte": "Gazeta Mercantil",
-    "data": "2026-12-17T06:41:23+00:00",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hNDNLSEgxc1ZnWEpicWMzbDRLc0xFUFZRQjJKM1RDTjllandUck9uSnNOdXMxR0N2ZXBxUkZ4U1drSTRUMEpNM01ZMTZOM1lTS051czZqbC1VV0Q2U05sMnNwXzZ0V2FKa3FqdFlka29hNnpSRHc?oc=5"
    },
    {
     "titulo": "Oferta de permuta do Santander avança na CVM: veja quantas ações recebe quem tem 100 units de SANB11",
@@ -1061,25 +1008,43 @@
     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPazlLLUVtNkZCSXBPSnZvWHJwVWRfZFVtYjVNNUlzLTV6TGppLS1zVFJzWjlLV21aMmVHQnpxQWJSbGpDcWdxZ25iMDFhMUJsd2RjR1kyS20tVWhSS2RMbnFiWFRoeTFZbnRqbzg2SjJWSHppZlowcUJIWmxpbER4bm9yOGhPNlVNOS1ObzkwdEtlYzB6QVR1LXFkMkoxeWh6cWI0X3lvbXVNSTQ2aVR5bERPN0M3ckZ2Uy1RR0U3dzN2VFNVdi1KQVQ0RGRLeFltaE9yeE9GVlF4TlA3X3hmRFpCUEp4UQ?oc=5"
    },
    {
-    "titulo": "SANB11: OPA por BDRs avança e muda sua exposição",
-    "fonte": "ativovirtual.com.br",
-    "data": "2026-12-16T19:35:13+00:00",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN3p1VkpHVGgzWXlNS2ZHOWRKbnRLZkRBTjVJbVVpdWhhNmlaakVrd3UtY1JiT1BzMkQ0UllFcEdqV2x5MlcxTGIxWjlIb2xyRy13MTIySl9Qbk5rMlhVbFFHUVhiT2FDNUw1SkRpZmtGZGs2R2tnWm05dHBydzRwWWpEUXp5TTJRYmV5Z095cTBFVjAwOC1PUmFB?oc=5"
-   },
-   {
-    "titulo": "Santander avança com OPA de permuta após ‘ok’ da CVM; veja o que muda para investidor",
-    "fonte": "Money Times",
-    "data": "2026-12-16T19:18:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORTJPbWRoT2hrbHRldFRFdGROdW1GRkZNaV9nUW9nYnVMSk9hWFFhX1dLcklUcGd0UXVTU2lmdGxUY2g4eTJhUjFPS3BSTzZ5U2JncTZyQWFfUm9TVElWYmh0RWZ2b0lKMFNVTThzdXl1Wm5yZTJJclBsaUVCNmpJeUY4Tm54U3FsX1Z1T055blA5anctQ3B1djA2QmJ2Nm43WVFkNTV2amNnUjFFSmNtUmxkdw?oc=5"
-   },
-   {
     "titulo": "Santander avança na OPA e prepara troca de SANB11 por BDR`s na Espanha",
     "fonte": "Investidor10",
     "data": "2026-12-16T19:12:16+00:00",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLXBCN2JlUjhvVVE1ZmNobUh2UUJqXzRSRnJNdENPZUt1UlVmQTNienJwdDZCSVNUNGpFVWhJSk1nNk1iMU5YR1NQQWMxaFZDd1k2NHAyUklfY2ZhWkVQajVsM05GN2VPZGdzUi1hUjIyUUlmajJ2a1pwZjBOd1lPcmx3NVRBZmtTZEU3ZXF6bTlxVlFfVnBFVnZYOGE5TUhXV21KREVaZVg2N3hTcFNzR25neEdFd9IBuwFBVV95cUxNSmVUSE9nS3lXOFFrUExTYjFVaFhnWk5iLXhnc2NlbFZ3cVdEN1dGbU1qellOeTBTakRveDAtTjN2cGVNaFRfT0ktTkJBWUVYSXBIekk3YVNCUXVQcm5BN3VYRzBsWkpwQU9xem9nNmQwZjMxWnlVWkpPclRBWjRfcHowUVhNS3JRNlJ2Uy1MVmFIaFJLbUZPX1YxR25XR25RaldRYzlnejdSZ3l4OHF2a2lBR3N0dDAyaGtV?oc=5"
+   },
+   {
+    "titulo": "Geraldo Rodrigues Neto assume o private banking do Santander Brasil em janeiro",
+    "fonte": "Funds Society",
+    "data": "2026-12-16T17:11:25+00:00",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ09YVDNyTVpHczNpVlBfeVE1MXNJdHZ6R203OXBlYlJIYS1fTEpSVERuc21sLTdYN1BhcTNpMm9GcXVYWEhGdVg5alVUa1l0TThnNmk1SUtxV3EtcFhRbjhJaXBJWUdud1I3WjhDQnduRVR2NWkwTkNzbmkzRmVyaGpjZUlBSEZEV25yaDhxLUt5N3lXdEZTaFNVS2FHdEFkNGlycUJHSG8tbHhkbm05eDlpaVFXNG8?oc=5"
+   },
+   {
+    "titulo": "Fato relevante Santander (SANB11): OPA de permuta tem 5 protocolos na CVM e SEC",
+    "fonte": "ativovirtual.com.br",
+    "data": "2026-12-16T08:00:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQzRMeFpaVmY1TzlDZ3hqcENkcXQ1VTlLQlF0LXQyRHByaVI5U3BSVUkwZEJHMVR1WmUtYkRSVVlEWUwwaW14a1VEd1dHdGN5dWk4NmdiWFpvcVY4ZWdMMk8waUpoUVYtLVlrcm5xaE9SN1JJeEp2M0hDaXBpNGhWTlRFS0JvdFhnb0Q4R1p6UlJYd0JKV2ZReVM3VVVBLVp5TTRPSHN4NlNlTVU1OEpMWE1mRzU4RHNrMHl1aThfejk?oc=5"
    }
   ],
   "VIVT": [
+   {
+    "titulo": "Vivo é condenada no Rio por permitir que golpistas abrissem linha em nome de advogado",
+    "fonte": "Agenda do Poder",
+    "data": "2026-12-18T23:45:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd005NjkxVk1jWWJXZ1FzcWcxM3MxVUsyanZHSDM1WExFb3RKT0RmTDJhY0hBNmRPYTBSYVM3aWdxaURSSUF5dDRnQS1Yd2RiX0JGWG82dV9qV2RjcWVmeWxWd2JVTWlBY2RUMnI2aVM2NU1nVDBjd05pUlZWcHp1UUllQ3NndzZwRGFMcU1jQUVfV05naXIzaXZud2t6WFJNTUhRS2lsSWZzSjRyTFc5U1c3cm4xdw?oc=5"
+   },
+   {
+    "titulo": "Vivo é condenada por deixar golpistas ativarem linha em nome de advogado no Rio",
+    "fonte": "G1",
+    "data": "2026-12-18T23:01:04+00:00",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbExPRmVMeEc1QjFyZEx4bW94TEpBejNOWTNxbWh5bXRZZ2F6NkNmZWMxX2JwZUFfeXd3SV9sdWloQ29rMTA1Ul9la3oyMkx3bnRqcDhIVTAtVkRDajByemtMXzFCTkk1c2VUdk9MS1YxV3lJdWRTUmxSTFhCTU9CekNYLUxJd3NXdE1IME5oekRKTVFPLW13cWRPa09kWEpwWk1UZUdQaDJZY19aeG1XeDVsVlI2SEJtTE1aLXFXUlI2VThQZHpvVkp4X2FUbUVWOXBseTVlcXRlRWPSAeoBQVVfeXFMUDllVHREYkc1MXRGUFJneHlfdFFST1lVYnM3MUI5NVRXRjFLVlhLR2d4WW9UUVFSTElMRG5ZTHk3aUtQUDRWTXc0cU4xMDRmamgxQ202YzRiX04tSFBuMl91am5IanNTVDZ4bnliVzdhenZhUmF2TnlpeW1HQ2M2UzJLSVR2RWQwb3UzQVVsbC1IQXpJUkhFRHVpdVlNbXBQVG1rTV9NbnROQTlWTVlTWVJRS0V5Xzc3YWthcno5X0FxR0FPX1ZhVWFwWmxYRXdmbzhsam0tVmxNbEthbkQyamdxbkxzMXN0Zk5R?oc=5"
+   },
+   {
+    "titulo": "Vivo supera Claro na portabilidade e TIM perde 139 mil linhas em novembro",
+    "fonte": "Gazeta Mercantil",
+    "data": "2026-12-18T16:59:28+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWjlRcG0zenQ3NDRiR2dVMXJvMHlWMW80QjVibjItYTA1anJmR2FWUGI1ZVktZG92MFZvNjdGaDhnX2JhT1hhOHhKOTFtTG9qYXV2bHg3a0tQbXktZFo4WVk2ZjVMOVVMamtnT1lySURBODlLZGlZRmpyY3BvaXdmQTdR?oc=5"
+   },
    {
     "titulo": "TIM e BradSaúde pagam JCP; Telefônica, Rede D’Or, Frasle, Multiplan e Cemig divulgam datas de proventos",
     "fonte": "Times Brasil | CNBC",
@@ -1105,28 +1070,10 @@
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWjFKTDQtRXB0aW5peVFLUW94YmEwUkl5M25BN0VzS0tJYXlXZFRPckk0YXY2VFphLTF5am5BUVp5YWJWbS1rbE1kX1ltRFZYWHZhbGtlM0hmdHRub2ZVSWdkT2RsMm9uYy1BYWIwRzVJZVI4Y2xyN05mM3JnWDRkUEk4UzRZRmhPZWtMZHJFdHd4U3hpd2o4SnhqdW9HM0RRTU9QVnlkcjVtRUd4?oc=5"
    },
    {
-    "titulo": "Momento B3: Bradsaúde, Tim, Telefônica Brasil, Raízen e os principais destaques desta terça-feira (15)",
-    "fonte": "ADVFN",
-    "data": "2026-12-15T11:40:27+00:00",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOHVFakI4bDJBcFJZbW1aRW8wb2EwaWxLZktudjRFakpHTmlXMFAtTGRGNEJXc1R1eVZjbHlDUXNrVFdMYkgwTHk0SVlhOE5LdmhKSFM3TkpXUkRMbWxIYndiaTM5NU1qZHBsSjQ0VmExZjVBazR1eG00dlV6N2JIWUlnZzVsbUNSaXRxSlZpYTBsUUUtZ3N0d2NPUTRkMUJaa3BQNWlTcXpSUUFFWnJidkhiUXg2LXYwUnMybmVVTWU1djlFS3dRLWpoUEk?oc=5"
-   },
-   {
     "titulo": "JCP: Tim, Vivo e Cemig anunciam pagamentos de proventos",
     "fonte": "SpaceMoney",
     "data": "2026-12-15T11:20:00+00:00",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaFhYdDBaMl9NcjItWkNvV3Noc2ExcEM2c1otLUdvdGktS3pMRTJJeXpKSk9vZzBQeS1BUUtaV0VlbW5WaFBnQnFibHZVSTR4UXAxbHBkdTVCWE5sQ3R2VFpQMWE0bWdmYm8zNEZYeTZmekloMXNWM2NjdDVmMk1ROFB1bWV5ekVSeFNMN0VOQzNDemVoTGtIYkNJcVJ4bERiaXRHeg?oc=5"
-   },
-   {
-    "titulo": "Tim, Vivo, Cemig, BradSaúde, Rede D’or e mais empresas anunciam proventos",
-    "fonte": "InfoMoney",
-    "data": "2026-12-15T11:11:57+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdVduN05sVGNXUEtHNm9qWnZsMWlDbzJpOU51Y1U0ZE90S0I4V1hKenlvVFZwVndfYzBKSzM2ZmxsZ1l2Ql9ZQXJRa3E2RDV3LWFONVNYck1Pdm9NQUxjWlR4ZHVIdk91SzNnWWo0U2FmNmJscGtqQWtoeldrUGwwUEdBblZyWENHWlN5WHB2cWNUTnU1TDlTMHJzdlE5cHNlTzJBTElMM3VRRjTSAbABQVVfeXFMTThOQlBPZzZKTDJNSHBPblZXeXlWSzc1UC1ic0I1Q1FyVlNhYzRDQzZDTEJvU3hGQ3JmcUVFRVRwQ0NXc0owNzhwdWVnQnI2WnozODJpOXRCQkNua0RYQV9UUHpHcmZ4WmRnVmp1UDlET2pObnB5Q1lYdjhMb2JNU3d0YlE3cGpIRThHdWRRWmlpT1pndlh0elEtOW9CdVJWWktWQ2JiM2JKbDBRWVl4Z28?oc=5"
-   },
-   {
-    "titulo": "Agenda de empresas: Petrobras recebe R$ 9,7 bi em subvenções; Telefônica paga R$ 577,5 milhões em proventos",
-    "fonte": "Valor Econômico",
-    "data": "2026-12-15T11:06:27+00:00",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNV2RZSEZ5eHN3RWF2MTFQWE1YbFU1SEh2NFoxSzd2UlJxSHJKZ2dxbUxiQmtPMEwwNFRJTUotMHltSlZKZ1ViZDgtMHdSR3ZBN3l0b3FONWdENTN1YWpDR0JUTHI5RVEwOU9SczBraFlpWl9pdlNmMFFDU2Vqc2p0T3FORVQwa3JzS1JXM3FTT0ZwZ0MwenpiQUNNWGp4UjRLM2I4X2VwRkc3UzNlOTM2Y2hQSzYwZDdLdWpxUmM2TFhxNGlQTFdzR1JobUZWQlYwakhwbkFjSVVZSDh6T21Xbkc1R0Ixb2wwUmxrNVJ1aHjSAf8BQVVfeXFMT0dwSDhCc0lGbG8tVVlvZU9rRGViVHhva3R2M0ZjUjhEUUZqU3JkU0RJQ21mV29Yb3Y2MUw5UElCZkhhZVMzVkNLRDRmcGt2QmZPVVBSQ0VNMHhsb0d5RGRQNHJ0QVZrZlBTX3llWlE3Z25SUXlQMDZSZm5NS1dROHlObDd3bjhzOG9wZ0MwQkRUZ2xKOUNHUHVJVGlsOXAtWjduRy1zSHB1V1JTODlDNXNEdFZNbXZOUTZ1YlIzOEswc1J3d09XYzQ0c3M2OWJuZTRQNkRRZmFva0EyM0hUczk4WThvQ0U0SmR1Tmw4b1VTX2h3X2V1X2NuWFk2LU5n?oc=5"
    }
   ],
   "TIMS": [
@@ -1135,12 +1082,6 @@
     "fonte": "TELETIME News",
     "data": "2026-12-15T19:21:50+00:00",
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84bHJaQTJyQ1FpdXFIeFBXRmVBXzFEcHZsNjkyS3VsUTVOdkkwOEVTamdHRURLb2ViQlVmYTJ3R3hmN1NpcUNPNWoyUTBuZF95RE5wdnNIZ3FualZnZU5mREJ0VjhzWnh2UWhBamhOTQ?oc=5"
-   },
-   {
-    "titulo": "TIMS3: JCP acumula R$ 1,74 bilhão; data de corte 21/12",
-    "fonte": "ativovirtual.com.br",
-    "data": "2026-12-15T17:50:55+00:00",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSUl2Zml0UG93Q3h2MXphdDQ0RnhuRWpmcXM1RTFlM1dyMUYzQ1lUZG9RREdCQmxlS0kyWnQzQzE5ZmNyR1kzX2dESG5TUTFzMjhrSS1BV1NZeENubUY2RXRodXhSeG5EaERpNWIzanVYWGZBRktEVDFKYk5OZG4xWUZjb19YdGM4Z21ZWEY2dEZ0cWw4bnlSeW5LbGU?oc=5"
    },
    {
     "titulo": "TIM (TIMS3) abre os cofres com R$ 435 milhões em JCP; veja quem recebe",
@@ -1177,41 +1118,39 @@
     "fonte": "Investidor10",
     "data": "2026-12-15T00:14:59+00:00",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS3RGd01ZYXcyR2NjWFprQlBsOGppN05xdVpkN1hUZjVCc2YwU1V5cEFBSmdfU1JMUTZ4djJiYUFoN0tKM3BVczdmOWFSazFvYUl5M3pWcVFBWTBxbjY0ZHdIaWlNV1hkcWRMRnhYWWNaY0dibHk1YXFMUTgtOS13Nm5mcURpTUVlN3VtSUtybGo0dlpWaFlaZVZLNVMwNmxG0gGmAUFVX3lxTE9aR3ptamhxcjdGVWZ4LTBFd2NEdkYtVUdvSHZOLUl5Y0RJZWtQVmg3andNVXpreGdqWk1LZFNob3l0Smx3VzJINzJQWnNIeDMwaHFySl94dlJkQzZ6RWRVZzVVYnh6WFpLUGVtMzdFN1ZRQ0tCcHh5T1Uzek0zalF0WXVDc05jQWhKRS1ncWxxclpyMzlrS0ZXRmw1SDJ2aTFzb0JIdlE?oc=5"
-   }
-  ],
-  "TAEE": [
-   {
-    "titulo": "iNFRAideias: Taesa defende critério técnico em relicitações de transmissão",
-    "fonte": "Agência iNFRA",
-    "data": "2026-12-16T16:45:28+00:00",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbzhQbWUxN2l0RVktbXVXRElWZVVLOHQybTh1Y0VBSjlKOTBtNXNRdnh0Q3VZOTlmRkNmVzVVN3ROdjJzZ2d2MXVDcE1jakJlaXphWDF1UVZ3RzZkVVV6alo4cl9XSjhWTlFzdHdha0NkOFl0UXJ6WUZjaXZXSmVQTlZmR3UwSDN1SXlVMm40d1d6U29SbU44Q1VJQjBRd3dSUmZERkZrQQ?oc=5"
    },
    {
-    "titulo": "Taesa (TAEE11) pagará R$ 363,8 milhões em dividendos: quanto o investidor pode receber em 2027?",
-    "fonte": "O Petróleo",
-    "data": "2026-12-14T20:19:43+00:00",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORVpnYzJhM24zRHR6UG0yUlNjWjBEZ3YwT0xVQXdEWEdranlsR2tJd3lvcTd5ZHFjckY4emFtZm42N3VxWkstVGNWMDQtYzdwdnFlOU5SdHhnUDR0c29KQ21RdjVmanJvcXl2TzBpZGgtcnJrcU5WTXhjS2ZFaXl6cUxwRUo2bUR4SnNRRmdQMGVfTW02ZDlhdW81Q3J6WVpsN1N5SVFITXREWkdfckQxU1pnSTVadw?oc=5"
-   },
-   {
-    "titulo": "Quando Taesa (TAEE11) paga dividendos? Confira o calendário",
-    "fonte": "Suno - Investimentos Inteligentes",
-    "data": "2026-12-07T08:00:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzVFpnaEZJVDJLcTliN2lhZlM0TWoyVVQzWHVqMHgzWXhOZjlFSmN0WVljQUszNUxOajExZS1MOE1hMHZxdlV5SUlkNjk2aVRic3poX09iYXRya21vV3lkRzRJQzhGQVpHa2RlWGVxNHFwa1VCOHfSAXtBVV95cUxNWXJBT2h3eG1IMlk4WnduVTlIWDhsXzFKNlJ0dkZqTDltNHVQY0VyTXk4RndIODlvcEVUQ1p4bG5HTEdyMDdJSm8xZXpqaVpmVWhiVDd3My1wQjRiaXNXeHBva0s1WWU5ZV9RdkVwd2hpR1FrdW5PLTlNQ00?oc=5"
-   },
-   {
-    "titulo": "TAEE11: R$ 1,06 por unit em janeiro, sem data fixa",
-    "fonte": "ativovirtual.com.br",
-    "data": "2026-12-07T08:00:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYWtYajBkUXUtZXFfTDRUVjFyaWZDUFdJbndLNzRlVE1FZ0tYM1dZblExVlFjX1A4OTNnYkxxWXAtdkItZkhYc3RCNHdkSXk4YWxkcnZlVVM5SlVjS2pFUlRnSzAzWW5EcTRfUHBvMEtESGU3WkxJNTdJWjhHOWFycFlwSE1RUHl4UnoyOE54SGQ0TXRmZ0MyZA?oc=5"
-   },
-   {
-    "titulo": "TAEE11 vale a pena? O que o lucro de R$ 364 mi e a dívida a 4,7x mudam na tese",
-    "fonte": "ativovirtual.com.br",
-    "data": "2026-12-06T10:45:35+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYUpDRFZNZGw1Tk43SGJCUGVqQkxNMjkwaXFWNEVSTTQ2RGJTZ1lCSjA5NlhqenBNWVFhLThUaUNFU2VTaXI2T1Z0NVU1bEdXT2YzSGdnbXJjcW1vMjBpZEVJdUk0TDhNY21YTkI1Y2dDMEZSOUtxQ2xCemRkVWxfUmI5aFNwdVFyOEo3Rkk5RHk0cDFNSEQ1V25tdC1wMVRYZEpEeFRRLWcxNFA0VndveG4xbkVRYk1tR3VzQy1PdjQ?oc=5"
+    "titulo": "TIM (TIMS3) anuncia R$ 435 milhões em juros sobre capital próprio; veja quem recebe",
+    "fonte": "Money Times",
+    "data": "2026-12-14T22:25:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVEpoT0dkbDBYaGppQk1ESEt4bmJxZFc2NGZSZlZNbkRBOTg4aWZkVVdfTnA0MHQzeDlrLWowT3JXaTlFM0YxaFN6YUdjcW1nZnpoazBGaXduRmpuUkRZTmExSzBIbjVTWlZ3WDE2eXpFdmhiV0tZNmxFeU1rbGdkcElfQnIydEdMc3RxaVBYUDM5M1hfZzFtbkZFdjhVSEFzblptZUtPeFhKSS1ZQy04?oc=5"
    }
   ],
   "KLBN": [
+   {
+    "titulo": "Klabin recebe R$ 1,2 bilhão com conclusão de parceria com Itaú Unibanco para reflorestamento comercial no Paraná",
+    "fonte": "Times Brasil | CNBC",
+    "data": "2026-12-19T11:40:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRjJpVUdMWnBuZmJqYW5BZzAwanlTQkoxS1RzLVBhenFEbEctZzJ3ck9FTUZDbndxR3VSczR3ck9QRGVHNWFab3JKQVcyS1JSUEJIMGtEdy1BNG9QcmpNTkJCT3Z3TE9ldnVKNkJpSzE5UF90enlhbms0UnZnQ29wSXhtRUdVUEJzMmxKaWUyRGVabVNKT0h4UXpFaTVKQVZrNmpWUWxVUUVxY1VVR0o1MXRZQXl1VWVLVEJLQ0MyeEU2WUhBazNLeHItQkNsWnZiLVVEd0NvMDYyaXdvLWNuWlBkTW0zRmxVekxyOUxSWQ?oc=5"
+   },
+   {
+    "titulo": "Klabin conclui acordo com Itaú e recebe R$ 1,2 bilhão",
+    "fonte": "SpaceMoney",
+    "data": "2026-12-18T22:59:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUGZmb3E0VUh4cHIxRVlYd0U2TmZ4SC1rRmt5N2RxUkFVR1BuYzFhYjJlbTNHSHozSjltbTI4YVIxbWY0SHFCLTc2VFN3cnNrWGJtMlpoUElLZ0s5S0ZZYzVUNEcxWnU0R1owWnFzNm90YjdQYkN5bkRKb3JDOXZaSGln?oc=5"
+   },
+   {
+    "titulo": "Klabin recebe R$ 1,2 bilhão do Itaú em negócio para exploração de madeira no Paraná",
+    "fonte": "InvestNews",
+    "data": "2026-12-18T22:35:15+00:00",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE15dzItYjRJQzR1TFh1a1dfRnVfc0FLTmxpSi1TUS1HbmlobVNGSHRYeWtDQzE4eVpYb1NFMi14Q2VzX3JkaWFUb28temJaQlNiT1RzeUVUemVTQUcyS3VWcHBzWk5kTWx5MEhIQXJDYjUyLTZJcHliU0MzWEvSAYIBQVVfeXFMT3ByMERmMkVUWHZKYzZqUUh0QUlvQUZvUWdDUFVZTXZzQlVSMWo3aHJPWXFyUE9iNTJwalZNaGpYRUw3U1VBQmtPRHdNVHJ2YjhrdTJzc2xpWU9iYXUzMjRqWlBaNVNZMzgzUERvdDR3R0k2M1FvUnBIVHFiZE5wdWxpdw?oc=5"
+   },
+   {
+    "titulo": "Klabin (KLBN11) recebe aporte de R$ 1,2 bi e conclui operação",
+    "fonte": "Visno Invest",
+    "data": "2026-12-18T21:10:46+00:00",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1gtQld6LU9XNkdqVHQ5bVhNeEdhVUVGZGFCdUVtUTJ6b2RUMzM0QTJ0dWpwQnpFV1o2LWdmSjhZdHZtX05ST2tGTkQxZW0yWHUyZ0JRT1gzazdjdjQ0eTdOSElXXzJSNXZ3Smc4YnJmcnRPZy1KSnpKSktvd1haSFp6TzRGTGdRbzVpWlNhdWxIT0g2dnVybDk0Yw?oc=5"
+   },
    {
     "titulo": "A explosão há um mês na Klabin",
     "fonte": "Edson Varela",
@@ -1219,22 +1158,10 @@
     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vVzRtNE1ING1yZG1hTWhodC0yalFFeE53bDd5c3VwSWZPQ2piWk9OT0M4TVJJSDhsN1lEb1NFdGRsa21xVWdXcmw3ZjZtX3dBeGlybXdrUV94cW9BT3Q4TnI1aGE5TVF1WWt3Tk5lbmNJdw?oc=5"
    },
    {
-    "titulo": "Klabin (KLBN11): Itaú BBA muda recomendação para compra após queda de 34%; veja preço-alvo",
-    "fonte": "Guia do Investidor",
-    "data": "2026-12-17T20:43:24+00:00",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU3p0T0FBNGJJQ2VUREx5RkptSVRlOHp4OUV5bVFKaHlCZHRVMWtoMWwzd1NmOG9nQ2JWc01BQ21SNlZTVnExSU14Zm91Ri0wdTRYa0Z2U0ZrVkNQMXZXdzlmWFZrRG5tN2pFemJ6Q2JYU3J2SlBSejdEak1TSG5EbnJVazNYb202N3ZWcDR5eXdOS2dZcmoyVFQ2VVpIRmVUWXc3SE5KbENzR09fMDE3VThabW83dndjclFlNWhJTzlSeHpO?oc=5"
-   },
-   {
     "titulo": "Klabin (KLBN11): Itaú BBA corta preço-alvo em 19%, mas recomenda compra",
     "fonte": "Acionista.com.br",
     "data": "2026-12-17T19:05:26+00:00",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UaFBiMEJRaDl6Nm40OWZjU3BVeU1HQzFnajdHZGkwY3lkRXZiOEd2VXBRdEdHZnJqUm0yNVB5elltZUxSLVYwbjFtcFVYMFNfZGV4dHJJekJselRKVm1ONWJydUpFMEhqRkRwRHBB?oc=5"
-   },
-   {
-    "titulo": "Klabin volta aos preços do início da pandemia e Itaú BBA enxerga oportunidade",
-    "fonte": "Estadão",
-    "data": "2026-12-17T18:13:06+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPam9uY2ZOSkZweE0zZXloLVBDczJWTVhITGZrSmxwTjMwYVNWcVpzeGVLRnptR09fclNCUmQ2bzM2VzQ1OUo1a2lzUHZmdnJmWDRQdUx2UXVzYTRLVmhwMTVhNlR0ZTdxRkd1VkxRZnpRa2tvaUhIWVhoUTRSTUpLcFI4NHVjV3Q4LUp4Z1d4bk9CSU1ULWtTTS1wZkFoNUppS1dPRlAyWFJ2alNYeGc0bW1pVlh1cldXOVlKZjRaUjZ2UUdIZ01ndzgya9IB0AFBVV95cUxQMC1aM3pFMnpEQXYyUUVjb3R0SW8yOVpldUFsbG9FUkZqMnphcTY3QWpMdU9NeFZqM28zLW5SQk5DNTRBOExjclgwZi01VldTTVRxNE5GVG5lLWlpbDVBMFhfTDlTenFEU3BoeUkzM01TY2EwS0tVVHlabUFUV0dnd3NDa3VqbFA1anNmWWljalkxRzdhblJ4NjdnMkxCc2R4blN1TWVkR2lfTlNVaEJoVWk5WGlfemlGQkxTMjc5N2RZd3RYS2Vhd1RrMUVSVW5P?oc=5"
    },
    {
     "titulo": "KLBN11: Itaú BBA eleva para compra e mira 2027",
@@ -1247,82 +1174,94 @@
     "fonte": "BPMoney",
     "data": "2026-12-17T16:00:00+00:00",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOVB6ZDRFQWEybGJtSE94TG9zLVJURzljVlM4YW9BVjNQbHFFYW9ZZ0NfaW9zbE0wX3R5V1lYRFoyZDFNdk4zRVJEeHdRWXN6amhyUk5PLUwyR0NzWXh1cXQwbGkzVk9LUmdtYXF1aGNTbkp2UUpOdnctVHN6SVFjcDVXU2cwZDVzWF96allvbVpjX25Wb21XY01STU80ci1nR3ZBMnBROE0tb2ZMcFd5YVdn?oc=5"
-   },
-   {
-    "titulo": "Nem resultados melhores, nem virada operacional: por que o Itaú BBA elevou a Klabin (KLBN11) para compra?",
-    "fonte": "Seu Dinheiro",
-    "data": "2026-12-17T15:50:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNVBQVC1XMmRiM2dmclFZM1l1VFU5dG9tX05IVHpTakU2VUwzMEI1RWZkU2s3NlJDd1V6Q05HLVFUMm5vNDZWanJRR1hzUXk5YmVMTDl5ektZUE5DeHFOcUFmVFlid01oOFpTY09XamRYSEROVkEyelZ0U3BwRFZWYjRlSWdNU2ItZVdYeWpMYlhqaHdKRGRFdW9SMmtfOTFpRnRkUzBPVWhDajlVTjFVZTFHczNvUnotRF9qaHdLV3lVdHlWcjVhUG9ONHVNRWNfYkZLNDZEQUVGc1JaVGV1R3pn?oc=5"
-   },
-   {
-    "titulo": "Klabin (KLBN11): Itaú BBA vê motivos para comprar mesmo sem melhora dos resultados no curto prazo",
-    "fonte": "Money Times",
-    "data": "2026-12-17T13:50:28+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaExsV0Eybm85NWtUR0QxUUNoVkVUV0V2aW5LMGpDZXVOWkJPTFAtUFRfSmFkWkJRVHVlVm5DRnlPX3d3bUctNnpqSEJMOUZVUE1TLXdoZWdtQjJsX2VINERPY21keGgwOFlRWW5NVXdFcTE5TUs0MjFMaFlsQWJRV3gxUDctNGNsRzhwcF9zS0hPZG0zbjlUekZHRm9tRFA5SjVoczNHY2s1S044M3BkaEZYR3pjb3l1YUg4UGNoTFVTdTFIdm4xblJR?oc=5"
    }
   ],
   "PETR": [
    {
-    "titulo": "Petrobras (PETR4) lidera ranking de ações mais negociadas pelo nono mês seguido; confira a lista",
-    "fonte": "Bora Investir",
-    "data": "2026-12-18T15:18:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUDg0Z3poSkNZVXNpSnQ3ZmRGal9JQnV3MW9aN19Ec1hMVERvbmRUWXRRZW5oOHMyQWVpTW8wNTJCZVJEOWRjWGQ5cGUyRk1VeTV6alJnV1ZwZnFnRVdWNmNnX1dVTEtMN0dKSk4ydmdKdFloNGFVci1ZTExvMUg0SEppbTZLdDVPM2tZRTdHVkFjWUxVaEhJWHB5ZzlnNi1HM3hxUW9ybUFvWlVyTmlwbnZ5NExMVGx3blRWT1JPQVhqcll1bUw0cVRVQ0ZKSVQzbUYxZWRFemtVaHJPTW5wME93NlFocDJkbTJ0MHE4aDdOaVlUTkFpc1BKckFkUQ?oc=5"
+    "titulo": "Petrobras paga dividendos na semana do Natal junto com Isa Energia e Enel; veja o calendário",
+    "fonte": "Estadão",
+    "data": "2026-12-19T12:30:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTUlaUDBZTHRGMGh2MzZPTEdGR0syMktBckgyOUZ3Sm82MkItTmF2eHBFOFJuajIwaDV4V0dTVmRBazlrcTFPcDJqamg2TndlcFNUQlhfZlhzb3lOcXNJcl95X3NBaHpybnVjbFZ5bWNRLVJCdzFIc0VHbklJNWNhc3d0TkhZbjJwUXNBN2pWN09UQjE3dnZXRmhhc29WZlUtQWZWM1VXMDBJTjVEUGEzQVJhSy1ES0NlT3R4SWVmVlExeHViMUtzekU4Z2JLRHZPbWNkb2VXamk4UU5QU1HSAeMBQVVfeXFMTUlFeUhiTW05Yml6X3B0NE1hZHFRQTRvVk52bTNpTVdtT3lnNGpOaU95aVF2U1VaZ3NaRmdhZVVicnQ2WVgtM0h5b2ZPcUpMRGxzdUJ5SmkyMTkweldBYXhTclRMQ1hwdzBFUGhZOW5GNktxZlhvZ19pMGJhVHB5MlgydUNzY1U4VGdCc0pLN25rTk9XRU1iQjJ1RkNUdW4zclY3a1pzZHNwVUNEdmc3OGRHaDBuZjFCbEs3WFlhbmF1NkpGX2NTZFRHem1pX3BDMGJGTFl6NU4wdWtid3BzTkQ5ZUk?oc=5"
    },
    {
-    "titulo": "Petrobras destina mais de R$ 51 milhões a projetos para catadores",
-    "fonte": "UOL Economia",
-    "data": "2026-12-18T14:51:42+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONGtzWGlycC0ySWZqQTkyNmZtYXp6d3Y1YjhZTmMtTW5WdGIzUlVXZFhtd0s3eGhxZkgwOEVWNjJYODRRZ3lGT3VNVTBTZ2Flc2lLeUJwWS1JV2NQR1l6UWtFZmNYV05hZS1BOTJReEZlam5INVlxR0xWVmdybGRnMl9aU2tSR2F5VVZsc0xzVWtNSWM3SUZyN0xkdE9KMzlaQWFtQlpGak00am1CWS1FRWRTeGd0Vnc4bjR5dV9KSmRjMlE?oc=5"
-   },
-   {
-    "titulo": "Final inédita entre Ferroviária e Palmeiras encerra temporada do Paulistão F Petrobras em 2026",
-    "fonte": "Agência Petrobras de Notícias",
-    "data": "2026-12-18T12:40:37+00:00",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNS0RIT3VyaUx5N2RHbE5VQS1CaFlQUlZPRmcyMlNvb09QSkYtSHBfRVpqdVNTZXhwYnFsR2pDcmYwQVN6V2x0blJsVDl1ZmI3Vi1JbWUxenNVSG5yb05XdngyS2tSMVo3dUc2eUdmU2laVThWT29ZZnpTQUl4bXQ3MmJ3dDBIdDFmMElHbEhVbmlMWTR6VHZLMV83elBqdzdDQ2w4aHlhS0hwa1JieWhrbTl1aUZzblJRYUNsU1E5MmpoTzdWZjVRaVJTa25aamJPZlRPU1g5YUMxRW1EVE5udnNoMHJad01lV0E?oc=5"
-   },
-   {
-    "titulo": "FUP apresenta à Petrobrás propostas dos trabalhadores para a transição energética",
-    "fonte": "FUP - Federação Única dos Petroleiros",
-    "data": "2026-12-17T23:49:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTEFlaVlfZ3pNVWNaUHlBMmJzTnFtZkxiTV9rV1dodWdLRVBiWUVHLV9QYzBsZXJfdWFINDVoV21rUnVNQ2Q5UFFiNHlFUnhpTDJseWRyS3hoVnZ2YVFlTTJyYURjcFlYQjRhQkh0eXJxYTU2ejZLTkhJUFg4bjlWWDFOZ3Foek5OOWI1dW5WY2pmdVpFQlNrVzZIQTJ6UUNhNjdj?oc=5"
-   },
-   {
-    "titulo": "IBP defende autorização para gás com menos metano em unidade da Petrobras",
+    "titulo": "Abividro critica Petrobras e governo em meio à discussão do Gas Release",
     "fonte": "Agência iNFRA",
-    "data": "2026-12-17T23:02:40+00:00",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTmp3NE9TSFoxQUozT01ic0Vyekdvd0tPdVZqNUttelpvYXA0UTBlOHdOWER1VTI5NVVjQng2NzNpeHNJRE4tZG1Sc0RWcGVaRHB6REZvNDVQUUVTRXRveGNfekY2bmVwMjdnZnZCMi10WVNka1JCNXdYRmgtRXZyMm1UR2ozdzIzVlh0OEhWTTBhcjI3VEZ1TDhJeXF6U3lNYUFSanZLdw?oc=5"
+    "data": "2026-12-18T22:21:32+00:00",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbS1kRVFKcXhXc1hBVkJza0ppemRudXZadlphQTBQQjY2bGlzWEVTTlU4Tl85eWJieWdVSGc5YmNwTDdCbF85SmE1bUZPYjcycEh4bnZqLVUwNGtKdTN1ZU1mbFNTbWt1eEJNeFIyQmpIYkNnOEJFWkFyNzFaUFoxVHktdmtGazZEWHJVSGlyd3c0UDdpd1c4QlpJMkdhZnc4eE9xMQ?oc=5"
    },
    {
-    "titulo": "Ibovespa Sobe Quase 1% com Petrobras e Petróleo; Dólar Cai a R$ 5,67",
-    "fonte": "Forbes Brasil",
-    "data": "2026-12-17T21:56:29+00:00",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRjhkTG5CQmtBUWJtWXl4eHFPb1FWY19aSzBpd3djTm9qSWpKa2hvakpVMWJoMXJ6ZlNwWDU4ZlZjbUtSVFlrYU91aEdMM2ZLbVhrVXlFV0ZTODMyMlVZcUx0cHI4eDZUUFJGQ1NDZVhFWDFaQjFwYWdFLTJfYjk0dGpxOVhNYWRlTllXQ20tTEtvX0Y4anlOSEpvd1FoN1N3RFNkai1SNlVsS3Nm?oc=5"
+    "titulo": "ANP: Pietro rebate Petrobras e reclama de críticas de Magda após entendimento",
+    "fonte": "Agência iNFRA",
+    "data": "2026-12-18T22:21:32+00:00",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSHRhai12UG1rSm8zajhyMTZnLXgzUDhRMkdRR0VrZ21va1Y3b3hEMmQ1cjV4dERPZXdQOE9DS2d1WVZuQlZ5Y2wzckNnZVl1eDRxZDB2M1k5VXA5R0ZNOENaRTBZbTVQTlJrVXJjNzhmOWRHUndFOWRrMVd3LVNsd2M4a1BkNXl1NmhOcGM4SHM0Y0U2NkhKSg?oc=5"
    },
    {
-    "titulo": "Ibovespa sobe com apetite ao risco no exterior; petróleo impulsiona Petrobras",
-    "fonte": "UOL Economia",
-    "data": "2026-12-17T21:36:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSzcwcXJNeWxyOEhRQ1Y1RUdUWEhBNndzek4zNXhlNUJOei1vRl9nVjY2OHRobU5mVlFaWENYWHJHRnY3MGFSb0stQ084UDg2NVRLbnJUOHVidlplWjhLM3VfZjFILWdfYnpQWDdBQ3hvc2szamNkYktYZzJESGphc3NCNHIzMFBkRG5QMk1MdE5lUUxKWHJpNS1oYVRXeGpRSnh1Q3o5M2JTd0hMN3BEM2dpd2VfMHRsYy13WVBkakhNejVlTzRPZ21LLU05M3VHek1lZzBzRTA4bEZ4TEE?oc=5"
+    "titulo": "Petrobras reforça apoio a iniciativa da CGU pelo combate a fraudes e corrupção",
+    "fonte": "Agência Petrobras de Notícias",
+    "data": "2026-12-18T22:16:47+00:00",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQN3piRl9iQlhXZjVFZnNqOGVnWHl4bHplNnhXc3FESkY3d1o4R2tuZHN4SnM4OGxjSjNLaTR5LWlucXVPV2h6NlhQb0Fnc2pSVzhaNGlmTU9uNWpJbVlWc0loZ1RlWEpzTEkxMUpSZk9uUmpSQUxJTUhjSEx6ZUhJbXhBWjJOYW5KLUphd2RSdy1iaDZ4RzJOSnV1UHBYaFV2Zm1BN2ZMWjhpeXpPcVpZSmpNVWxxc3ZoWVUxcXA3bWRHbHlzQi1IX3VxOHVzQnhab2RCWmpuUVlXdw?oc=5"
    },
    {
-    "titulo": "Ibovespa recupera os 165 mil pontos com maior apetite por risco e alta da Petrobras",
+    "titulo": "Petrobras recebe terceira sentença favorável em arbitragens movidas por minoritários",
     "fonte": "Valor Econômico",
-    "data": "2026-12-17T21:21:40+00:00",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbjkyT3ppUFE2MG00Qzh1QU54aHV2V09mc0RUOXNBcmlud19CS3BUMENYYXVHcUNISkhKN1Y5c3dNWktocm8xbV9QM0RobWxMU1dYUkFNeVdoTkZqS3pqUVFKU3h4UXNDbUxjbVZ1Q3ZzQm1MQ0p1TWpucEFlLWdmd3FGYmlJaFBhdDIzRVhxWl9lSUVXUTB5bGhHTEhBR2gwc2NpTUVCWWpfOHIxSk9UOGJQb1VfejdfTGRvcjNKUG5jblEyWnpqZ09ISWZySVpkaHRFemtyZTLSAecBQVVfeXFMTVF5cEVESVFaOUVSNU00RUpCN3ZUVldhazQ0cE12cFNXQm9BVWFreXkybWtpQ1FEeXgzdlU0YWJTcGdTQ3JiVVUtMVBRWEV4ajBYSnZHVDZTZEYwbU9MR1pHVnVrRF9qU0hNbUY3NUZEcGI3MTFTQVowN0RhZlJsSnJNeER0VTBVdWZXOXhFSUFTS1ZDRlEyOEN0aldFRUQtVUplVXZSaW9nZTJiYkxaclR6R1dmTnFRRnQ2NEFlNWVVY3pnQS1hUTZsMkc2NnhkaGRlZnFIRGx3UEFwa0NfQmktWFZXNXhJ?oc=5"
+    "data": "2026-12-18T21:58:20+00:00",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUzBCZG1rODh4aHhiaUg2UkFQWWlRcjRIU3NVcjRnOG9raEh4WUFQV1VTYzhJUlpqZFZhRDdGNnJYU1dSMG5YVVVhTkdsbERzV3NYcUhDSW45d0toRVNmblFZWWFhM0psbTI4ZS0tQ1R6VktieHMyelRWWTRDUGRIdVF3c2Q3TThJSXduU2VVZklmcUtzS1kyR05OUUEtTEkyRWQ5Y0RSNklUQ045WXdJM0pyZUZLUWw0Rm42UHc3UEVRZDNrbkxJbElYalVQZVpuUEJLWGJUYWtZQdIB6AFBVV95cUxOTjRHVDU4VDNHQW5mZFpqckJZX3FzZFFKd1dfck43UVZnb2gtamVFY1o2Y3VGcTNjQ3YzdXJuY2lUMldyVWIweHVFQXd1bFZFcXRTY3pOUU5xVGxqUndLZEpDX1YtS3JPUnZ5d2p6bFZjQUZib1BCLW4wcnJTVXV3N3BxRTFBVWRmQTNDMWd2QlJRRzVLanRMdGdVdnlZYVBpTUlOVTFpMThBaXVfYkVpbEhuUXBUay1uaHpja2xBRkYzMXRNLUVRT3RzRGFlSDVnSWd4djdTUHNUNzRpR0pTWFVkTEJvb01j?oc=5"
+   },
+   {
+    "titulo": "Petrobras Sustenta Ibovespa nos 165 Mil Pontos e Dólar Cai a R$ 5,66",
+    "fonte": "Forbes Brasil",
+    "data": "2026-12-18T21:54:27+00:00",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVHpkbDdJdE1vMjIyX1dPV2lxZWxkTE55M1V0QnJPWW9DZkI0MU1lWE1KOFpCSWJaWUxRMHlJYUtsTnExQTg0MU1vSVFHdzZRNk8wOWVTcTZPaFRDSXVOVl8yTloxNVNnQXUyMmU5VkEtTW5HeFRyd0pPQm5MS2lBMUhSaWVGbkUtZ3RYMzZSSG9FamZqNzJISTg0V0FtWGJuaC13ZVY0TFFhRHkxSEVR?oc=5"
+   },
+   {
+    "titulo": "Petrobras obtém sentença favorável na Câmara de Arbitragem do Mercado da B3",
+    "fonte": "Agência Petrobras de Notícias",
+    "data": "2026-12-18T21:39:56+00:00",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNjFwcklGb2NtUmktVXZraHlYS25LWTkxTGtnUkdTeG5qTXBrQVAzYkJZS1NQUl9Ga3Zoc295TDhTbnJtUGluc1lCYlAwTmxKcmhxc1BDcVdiX1JrRHduSXhEa2UyWmxySmo0YndUS1RjT1pLTUZVY1FXeEo3MFZWSDZnUVBFWGlYYmdpeUtKSUdUbDh4QUhpTy1rODFiUEFPanRqbFBibndsNFp2OTRsM0NUUXc5b0xaNFpSNnlGMWZQbEM1TXVNODVud0F5QWdVQjZScw?oc=5"
+   },
+   {
+    "titulo": "Petrobras tem decisão final favorável em processo sobre perdas por falhas de informação",
+    "fonte": "UOL Economia",
+    "data": "2026-12-18T21:21:32+00:00",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVjFkdzJDOVgxR3NkbFowZGM0QTVXUlFwY1BtMHJGWUs3TTNsTVNRWFo1dEJDcHA5WjR2cllweEdBclBIVTRhNFF1Y0xfcmpMdzQwZi1VeW5xdXg0OGQxUGMzV3hvLWxNMW1HT2lmVjZyNnRQbTVDSU5ncEgzTm1EMHFEQ3RBelRjMjN5LTBUcHFwMFNOY1h1Uy15UXJEcUpCOEVwaDc5RkdQXzBLNXVUa0JhZ1k4SVY2eGNXUGZzd0dKUVlNZS1WTlhEX0xWS0hWVW5yTnhUbExxZTFYZTNhdA?oc=5"
    }
   ],
   "VALE": [
+   {
+    "titulo": "VALE3: cobre e custo decidem o caixa de 2027",
+    "fonte": "ativovirtual.com.br",
+    "data": "2026-12-19T10:08:40+00:00",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOWh2RWlpckdpeURNT1JpNGk5dy1CVTZ2Y0VfbnU4QjRzWi05c1JBT2dYMXhPSE5Bc3h3UGh6ekl5SkNfMlg5TEF4WXpXWUdZazZHOVozRlFtN0pCdS1LUURwbG5vN0FZTDRnUTRJSmZXSGl0Y2xqTUhlYjFPTWVfc3JVSF85ejlCdmIzbEF1Y2lRQ0tR?oc=5"
+   },
+   {
+    "titulo": "Vale em 2027: minério sob pressão e aposta no cobre",
+    "fonte": "SpaceMoney",
+    "data": "2026-12-19T09:20:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ1ZoVkw0YmJ0aF9fTm1aRzFHZGdMaFdSc0NQSVItRWdMNzE1bjZKNnoyY04tdzh4MzNMdG11QzFaU2E1RVNsR0RibUM3MWliT28zSW5KTGluX1luWE9Cd2puemlJZmRMcWNzM3Z5SHFkbktPdHFaS3RNZ3R0MXBabl9SRy1laUsybmNjTjkxbTc1TldYVWJUcUlXZl9WbE9t?oc=5"
+   },
+   {
+    "titulo": "Tendência do Ibovespa revela sinais perigosos e VALE3 pode ser o motivo",
+    "fonte": "Acionista.com.br",
+    "data": "2026-12-19T08:12:56+00:00",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWkRsZURKWUJ1NDJHeTlVY05VSFNSeWlSbXhZNW9rWmd2cTRRNmo1bDJhN3BldE55RERZcmhLbldFS0tWTDFlY1FvRnp6SVJSNjVvWjhyWm91UWpkbDN3d0JIYXpqRkNsOXgxbXdxSk1rXzdkRGxWdFltWWRvUWZNMTB5LVdkWDlmSWV0QXhsS3NRV2Y5VUFvUDhQSGJFdw?oc=5"
+   },
+   {
+    "titulo": "O que esperar da Vale (VALE3) em 2027?",
+    "fonte": "InfoMoney",
+    "data": "2026-12-19T08:00:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uenU0ZDRDaTJNN0E2RnZxeXh5UU9sMEVWOVE3cVhkMmpzSmdVbE5jYUtLbnJKdWVRWVEyOWFnSFBTazR0TDFsY1FiYlZFUlBVNG5aR2c4eFdPTEZfR085RzMtdldJNGlnN19YZjA2Y1djVUJFcVRKRTRpUnVLMU3SAYQBQVVfeXFMTVVkemhPekZoMEMxYmJUSjRDQ3ZFNXg4MXRMT1IzbVpzZmtJZno4TWF4TDRXdGkyTnpUUXBfM0VhRHBVb195LUtoX1EzQ3pfd3JBaV9wLWFiQTZkS3hfVDl0Smh5YktYTFBBYmpCUi00NnB3T1RkTUdJQm13Y2d2Xy1WckVo?oc=5"
+   },
+   {
+    "titulo": "Petrobras (PETR4), Vale (VALE3) e Itaú (ITUB4): liderança resiste às mudanças do mercado",
+    "fonte": "Acionista.com.br",
+    "data": "2026-12-18T18:01:47+00:00",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5Zk1WcXV1QUU2YXl3UEZlNVduTDkyaGtjd2NuVmRlVmRVTnBOSW11empvSEZLeHZudy1ySFpsUmNyZ2dOeFlHVHFHY1QzaUJtR3o4UzVxeFJndEI1ejRHa2tyNDk4eUtKWUVydkplck43QQ?oc=5"
+   },
    {
     "titulo": "VALE3 avança com a Bolsa em queda: o que mudou?",
     "fonte": "Acionista.com.br",
     "data": "2026-12-18T04:07:13+00:00",
     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZV0pEamc4QVhYWXlJUnVGU0Q0Q0hpVENIdUhVZXk5cEhSSlBNSVhoLTlkZ19ZejhoYjhPWHhGWGVLVExTQXZTQzZHN0xmRTNndDluRXJnYldQVmdDNXpveEdvcmtyMFRFVUJJSFY2cUFOeWlMazc5d09rWQ?oc=5"
-   },
-   {
-    "titulo": "Tendência do Ibovespa revela sinais perigosos e VALE3 pode ser o motivo",
-    "fonte": "Acionista.com.br",
-    "data": "2026-12-18T03:23:41+00:00",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWkRsZURKWUJ1NDJHeTlVY05VSFNSeWlSbXhZNW9rWmd2cTRRNmo1bDJhN3BldE55RERZcmhLbldFS0tWTDFlY1FvRnp6SVJSNjVvWjhyWm91UWpkbDN3d0JIYXpqRkNsOXgxbXdxSk1rXzdkRGxWdFltWWRvUWZNMTB5LVdkWDlmSWV0QXhsS3NRV2Y5VUFvUDhQSGJFdw?oc=5"
    },
    {
     "titulo": "Por que Vale (VALE3) está protegida enquanto CSN Mineração (CMIN3) sofre?",
@@ -1335,30 +1274,6 @@
     "fonte": "O Petróleo",
     "data": "2026-12-17T18:42:36+00:00",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZE5aaUhDVEhEMmszOVhQdlJJTk9oNm5Qa2lVajIxbUNsdGhLdkhGM3VEUjZycXdUNFBJRmZiOVRqem5vWHJlY1d0blR2aE4xR0d5TEVtSjNVdEpUQ3FmbWxTZGdvcjYyWXZTdjBCUGUwVVRrRFR3RktiX1hNODRDbkdQekpMX0lHUHU2Qk1xVFg?oc=5"
-   },
-   {
-    "titulo": "Vale (VALE3): o novo rumo da ação e a percepção do mercado",
-    "fonte": "Acionista.com.br",
-    "data": "2026-12-17T14:21:34+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNDJNd3lHM3RKOHhKeG5yMlJPZWNqZ0I5YTROMjhJNVdYcGpiV3BnLTV2cFltOWVnVVdKSmZTT3NPZ3FvamtzNFZJZ2d6ODZwbnE3Ul9vR3plSDg2SDlEMDVlYlB1a0ZUZWFjOS1rWHFnTUpCWWczcXpoVTBXb2p3eG5RZWh4Zmhs?oc=5"
-   },
-   {
-    "titulo": "Vale (VALE3) recupera espaço e volta a superar Itaú (ITUB4) na segunda prévia do Ibovespa",
-    "fonte": "Valor Investe",
-    "data": "2026-12-16T20:30:01+00:00",
-    "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOX2h6VDQ5Ry1sdFNLM2FNUnJOUXpWT1N1b2lGZVNTTmdCdzZoVUItS2lxbmhRcXYyT0puQWtZR05YbVNIZkpRcXpROEw4cUY1Y0lpeG9mUlNhRmhGalJocWNZRjVBRWhiSGJVSENLZjR5VnpNZ3pla3B6Y2Jldm14bXVScUJndG5XbVRlbS1vb21GT2E5X1Ryb1JXWjNGZGxUWUJvN3Bqck5QWUdKN1luQ3FGTmJ1NnplUVdwSWotZXZpTnpxV3hiTnEyVGVJaVJvQXJNWVZrTzY0bzliS0MwcjRiQ1c0Yk5hYmlRNEYtaDJETXVuS0tSYzBMcmhEamlKWlVZRVk2R2ZuVFAtanJj0gGeAkFVX3lxTE9QVFZnMkUxOUxuckhNSjMwOTF0ODdtMGd4cmRROWpFd25nUGtOYlZkbVlPNHBCUmhGMExiTXJHdW5PTGNwWlFmcTJNZTV6WnJVRURWY3k0S0JjLXZXZkNEVjk4YVc4TlJDUHY4WDV5bFdQY0s5b3NUODQ1NXJXb0J1clhNRkF2UDRZaFNEME5DLU9BOFJDSHhRX0Y3dWp3c3FQamM1ZXdHOUNIQ1BFZjFFUHZydURDZ1RRSDVwdEc3VFFqb1NzSzR6NnVmeUhZS0tGdkduaHdQRU5Ec2pYdnFIQ3RFZDd6REkwYTdHZEdUNldxVkEtbzFqNlRoamdFSWZKVnI4dzNUY1FLYVpoLWdSUURHanlHbG9iSmZYcEE?oc=5"
-   },
-   {
-    "titulo": "JPMorgan enxerga desconto em Vale3 até 2027",
-    "fonte": "SpaceMoney",
-    "data": "2026-12-16T20:07:00+00:00",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zOHNLZGJ1SWZDMnNUX3lJUGZhQ1QwZHdFYS1TRm9IaVNIWF9GcE9LbTZVeXhpUFJXMllfX0t1VnhXdHJGVVByV3FfOWlBNVZ1d0xudVNxNVNTS0s5V0psWUtHYzJUTEJ0Mnh0cjdhS1dpM05IMm05ZEJpREhJQQ?oc=5"
-   },
-   {
-    "titulo": "Vale amplia perdas na semana para mais de 6% e atinge menor preço desde outubro de 2025",
-    "fonte": "Estadão",
-    "data": "2026-12-16T19:31:04+00:00",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQd0ZlNkN2T29DcjdHazdrNHlza3djNkM4MkpxcFJjNFJ5Ql83RTJ2SmtrenJhcTdJOURybFc3TTBwUjJKQVB2YVUtWVJ6b05QenZRT1FXVHpTM3ZzbF9HenVmcWtpTm14amc3dXhmcjFrUTdqM3pNdjJqcHFmcWxPOE1HQXF5MnBWSnh2UXNOT0x3Mk1WaXpMM2tTVmpmY1NpanZOMUhJVFdqdDM1MWRCSXQ4TmJxNFBBaFpISHdEOWxlT3ltOXZmamZKbjNBc3F1bkVmUUtBcWNfNjVfUlhYbnFB0gHjAUFVX3lxTFBkSkw0WkdZdXVTSzg5U2c0aVFtejV4SW5zdFJmc1JnNk5xOTdLQVRIZlFXTnlDTHRySE4zTk5tUjVmOEdIdWtVcTFuMTJid0dYaTVDbXRHblhtQ21MTnVycHJKYUF1R0dlT1BiT2VCN2ZYR1Y0ODNWdjdYZnBwVlVnWjFmMVlhcVZUQUZxMmNQeW1SWi1ITkg2OUFNM2JQU1hwcVdUZDdUNFFCV21ZWjJIU1l4U2EwMWlYcC1PZmxIdUgwZXdvUzlldFhIbHM1UjM3SzQtRWQtWmdYMU1xN01UN0hn?oc=5"
    }
   ]
  }
