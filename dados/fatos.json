@@ -1,8 +1,1124 @@
 {
- "atualizado_em": "2026-12-20T09:11:16+00:00",
+ "atualizado_em": "2026-12-22T16:57:52+00:00",
  "fonte": "CVM – documentos eventuais (IPE)",
- "ultimo_documento": "2026-12-11",
+ "ultimo_documento": "2026-12-18",
  "por_emissor": {
+  "TIMS": [
+   {
+    "data": "2026-12-18",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Mudança de Auditores Independentes",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602620&numSequencia=1127326&numVersao=1"
+   },
+   {
+    "data": "2026-12-14",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Dividendos/Juros sobre Capital Próprio",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600660&numSequencia=1125366&numVersao=1"
+   },
+   {
+    "data": "2026-11-30",
+    "categoria": "Fato Relevante",
+    "assunto": "Incorporacao ISystems",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1595056&numSequencia=1119762&numVersao=1"
+   },
+   {
+    "data": "2026-11-30",
+    "categoria": "Fato Relevante",
+    "assunto": "ISystems Incorporation",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1595085&numSequencia=1119791&numVersao=1"
+   },
+   {
+    "data": "2026-11-25",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "TIM e SBA celebram novo contrato de longo prazo para infraestrutura de rede",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593875&numSequencia=1118581&numVersao=1"
+   },
+   {
+    "data": "2026-11-10",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Mudança de Auditor Independente",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587186&numSequencia=1111892&numVersao=1"
+   },
+   {
+    "data": "2026-11-09",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Apresentação de Resultados 3T26",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586514&numSequencia=1111220&numVersao=1"
+   },
+   {
+    "data": "2026-11-04",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Notícia divulgada na mídia",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583942&numSequencia=1108648&numVersao=1"
+   },
+   {
+    "data": "2026-10-30",
+    "categoria": "Fato Relevante",
+    "assunto": "Incorporacão I-Systems",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1582516&numSequencia=1107222&numVersao=1"
+   },
+   {
+    "data": "2026-10-30",
+    "categoria": "Fato Relevante",
+    "assunto": "Incorporação I-Systems - versão inglês",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1582522&numSequencia=1107228&numVersao=1"
+   }
+  ],
+  "TAEE": [
+   {
+    "data": "2026-12-18",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Comunicado de Incorporação de Ananai a TAESA Holding aprovado em AGE",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602649&numSequencia=1127355&numVersao=1"
+   },
+   {
+    "data": "2026-12-15",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Comunicado ao Mercado - Participação em Evento Online - Videocast Agência Infra",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1601042&numSequencia=1125748&numVersao=1"
+   },
+   {
+    "data": "2026-12-04",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Entrada em operação comercial total do reforço da EATE",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596886&numSequencia=1121592&numVersao=1"
+   },
+   {
+    "data": "2026-11-26",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Eleição de Presidente do Conselho de Administração",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594267&numSequencia=1118973&numVersao=1"
+   },
+   {
+    "data": "2026-11-12",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "REUNIÃO PÚBLICA COM  INVESTIDORES E RESULTADOS 3T26",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588094&numSequencia=1112800&numVersao=1"
+   },
+   {
+    "data": "2026-11-12",
+    "categoria": "Fato Relevante",
+    "assunto": "Fato Relevante - Incorporação Ananaí",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588152&numSequencia=1112858&numVersao=1"
+   },
+   {
+    "data": "2026-11-11",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Dividendos 3T26",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588007&numSequencia=1112713&numVersao=1"
+   },
+   {
+    "data": "2026-10-16",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Participação em evento online - Podcast Ágora",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1577667&numSequencia=1102373&numVersao=1"
+   },
+   {
+    "data": "2026-10-15",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Alteração na Diretoria",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1577552&numSequencia=1102258&numVersao=1"
+   },
+   {
+    "data": "2026-09-16",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Eleição de Presidente do Conselho de Administração",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1568852&numSequencia=1093558&numVersao=1"
+   }
+  ],
+  "BBSE": [
+   {
+    "data": "2026-12-18",
+    "categoria": "Fato Relevante",
+    "assunto": "Lucro ou Prejuízo e Atribuição de Proventos em Dinheiro",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602636&numSequencia=1127342&numVersao=1"
+   },
+   {
+    "data": "2026-12-14",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Informativo mensal de desempenho - Outubro 2026",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600334&numSequencia=1125040&numVersao=1"
+   },
+   {
+    "data": "2026-11-18",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Mudança na composição do comitê de auditoria estatutário",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1591101&numSequencia=1115807&numVersao=1"
+   },
+   {
+    "data": "2026-11-16",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Indicação de candidatos a membro do Conselho de Administração por acionistas minoritários",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1589964&numSequencia=1114670&numVersao=1"
+   },
+   {
+    "data": "2026-11-12",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Data prevista para realização da Assembleia Geral Extraordinária",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588372&numSequencia=1113078&numVersao=1"
+   },
+   {
+    "data": "2026-11-12",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Apresentação de Resultados do 9M26",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588228&numSequencia=1112934&numVersao=1"
+   },
+   {
+    "data": "2026-11-09",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Informativo mensal de desempenho - setembro 2026",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586226&numSequencia=1110932&numVersao=1"
+   },
+   {
+    "data": "2026-11-04",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Apresentação de Resultados do 3T26",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583676&numSequencia=1108382&numVersao=1"
+   },
+   {
+    "data": "2026-11-03",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Chamamento para indicação de candidatos ao Conselho de Administração",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583255&numSequencia=1107961&numVersao=1"
+   },
+   {
+    "data": "2026-11-03",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Relatório de Análise do Desempenho do 3T26 (Inglês)",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583462&numSequencia=1108168&numVersao=1"
+   }
+  ],
+  "PETR": [
+   {
+    "data": "2026-12-18",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Petrobras informa sobre decisão favorável em arbitragem.",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602617&numSequencia=1127323&numVersao=1"
+   },
+   {
+    "data": "2026-12-14",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Petrobras recebe pagamento de novas parcelas dos Programas de Subvenção Econômica do diesel e gasolina",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600768&numSequencia=1125474&numVersao=1"
+   },
+   {
+    "data": "2026-12-10",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Petrobras informa sobre a forma de distribuição da remuneração aos acionistas relativa ao 3T26",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599541&numSequencia=1124247&numVersao=1"
+   },
+   {
+    "data": "2026-11-23",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Plano de Negócios Petrobras 2027- 2031",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592801&numSequencia=1117507&numVersao=1"
+   },
+   {
+    "data": "2026-11-23",
+    "categoria": "Fato Relevante",
+    "assunto": "Petrobras informa sobre remuneração extraordinária aos acionistas",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592677&numSequencia=1117383&numVersao=1"
+   },
+   {
+    "data": "2026-11-23",
+    "categoria": "Fato Relevante",
+    "assunto": "Petrobras retorna ao setor de etanol com aquisição de participação em produtora no Centro-Oeste",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592757&numSequencia=1117463&numVersao=1"
+   },
+   {
+    "data": "2026-11-23",
+    "categoria": "Fato Relevante",
+    "assunto": "Petrobras aprova Plano de Negócios 2027-2031",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592762&numSequencia=1117468&numVersao=2"
+   },
+   {
+    "data": "2026-11-17",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Relatório Fiscal 3T26",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590808&numSequencia=1115514&numVersao=1"
+   },
+   {
+    "data": "2026-11-16",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Notícia divulgada na mídia",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590178&numSequencia=1114884&numVersao=1"
+   },
+   {
+    "data": "2026-11-16",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Petrobras recebe pagamento de novas parcelas do Programa de Subvenção Econômica do diesel",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590187&numSequencia=1114893&numVersao=1"
+   }
+  ],
+  "BBDC": [
+   {
+    "data": "2026-12-18",
+    "categoria": "Fato Relevante",
+    "assunto": "ALTERAÇÕES NA COMPOSIÇÃO DO CONSELHO DE ADMINISTRAÇÃO DO BRADESCO",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602626&numSequencia=1127332&numVersao=1"
+   },
+   {
+    "data": "2026-12-16",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Dividendos/Juros sobre Capital Próprio",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1601471&numSequencia=1126177&numVersao=1"
+   },
+   {
+    "data": "2026-12-16",
+    "categoria": "Fato Relevante",
+    "assunto": "Pagamento de juros sobre o capital próprio complementares",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1601458&numSequencia=1126164&numVersao=1"
+   },
+   {
+    "data": "2026-12-04",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Notícia Divulgada na Mídia",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1597197&numSequencia=1121903&numVersao=1"
+   },
+   {
+    "data": "2026-11-26",
+    "categoria": "Fato Relevante",
+    "assunto": "INDICAÇÃO PARA O CARGO DE MINISTRO DE ESTADO DA FAZENDA",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594285&numSequencia=1118991&numVersao=1"
+   },
+   {
+    "data": "2026-10-22",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Bradesco 3T26 - Apresentação Resultados",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1579526&numSequencia=1104232&numVersao=1"
+   },
+   {
+    "data": "2026-10-22",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Report On Economic and Financial Analysis",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1579518&numSequencia=1104224&numVersao=1"
+   },
+   {
+    "data": "2026-10-22",
+    "categoria": "Fato Relevante",
+    "assunto": "Renovação do Programa de Recompra de Ações de própria emissão",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1579530&numSequencia=1104236&numVersao=1"
+   },
+   {
+    "data": "2026-10-13",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Declaração de Aquisição de Participação Acionária Relevante - Art.12 da Instrução CVM nº358/02",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1576899&numSequencia=1101605&numVersao=1"
+   },
+   {
+    "data": "2026-10-08",
+    "categoria": "Fato Relevante",
+    "assunto": "Homologação do Aumento de Capital pelo Banco Central do Brasil, com a consequente atualização do Fato Relevante de 30 de setembro de 2026, que declara Juros sobre o Capital Próprio",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1575663&numSequencia=1100369&numVersao=1"
+   }
+  ],
+  "KLBN": [
+   {
+    "data": "2026-12-18",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Closing Operação Florestal",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602627&numSequencia=1127333&numVersao=1"
+   },
+   {
+    "data": "2026-12-15",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "CDP",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1601022&numSequencia=1125728&numVersao=1"
+   },
+   {
+    "data": "2026-12-09",
+    "categoria": "Fato Relevante",
+    "assunto": "Modificação de Projeções Divulgadas",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1598759&numSequencia=1123465&numVersao=1"
+   },
+   {
+    "data": "2026-11-25",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Adiamento Klabin Day e atualização ocorrência Otacílio Costa",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593815&numSequencia=1118521&numVersao=1"
+   },
+   {
+    "data": "2026-11-18",
+    "categoria": "Fato Relevante",
+    "assunto": "Fato Relevante - Caldeira de Recuperação de Otacílio Costa",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1591019&numSequencia=1115725&numVersao=1"
+   },
+   {
+    "data": "2026-11-16",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Emissão de Pré-Pagamento de Exportação",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590097&numSequencia=1114803&numVersao=1"
+   },
+   {
+    "data": "2026-11-09",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Financiamento Term Loan",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586538&numSequencia=1111244&numVersao=1"
+   },
+   {
+    "data": "2026-11-06",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Operação Florestal",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585868&numSequencia=1110574&numVersao=1"
+   },
+   {
+    "data": "2026-11-05",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Apresentação Institucional 3T26",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584846&numSequencia=1109552&numVersao=1"
+   },
+   {
+    "data": "2026-10-29",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Apresentação de Resultados 3T26",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1581460&numSequencia=1106166&numVersao=1"
+   }
+  ],
+  "CPFE": [
+   {
+    "data": "2026-12-17",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Celebração dos Termos de Compromisso Compensação Regulatória por Eventos de Restrição de Geração",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602198&numSequencia=1126904&numVersao=1"
+   },
+   {
+    "data": "2026-12-11",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Pagamento da última parcela de dividendos",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600037&numSequencia=1124743&numVersao=1"
+   },
+   {
+    "data": "2026-12-03",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Retificação do valor da 7° parcela de dividendos",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596471&numSequencia=1121177&numVersao=1"
+   },
+   {
+    "data": "2026-12-02",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Renúncia de Membro Suplente do Conselho Fiscal",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596020&numSequencia=1120726&numVersao=1"
+   },
+   {
+    "data": "2026-12-02",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Participação da CPFL no Leilão de Reserva de Capacidade de Bateria nº 5/2026",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596287&numSequencia=1120993&numVersao=1"
+   },
+   {
+    "data": "2026-11-24",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Dividendos/Juros sobre Capital Próprio",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592983&numSequencia=1117689&numVersao=1"
+   },
+   {
+    "data": "2026-11-16",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Apresentação de Resultados 3T26",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1589891&numSequencia=1114597&numVersao=1"
+   },
+   {
+    "data": "2026-11-09",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Dividendos/Juros sobre Capital Próprio",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586133&numSequencia=1110839&numVersao=1"
+   },
+   {
+    "data": "2026-10-14",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Alteração da data da Conferência de Resultados do 3T26",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1577105&numSequencia=1101811&numVersao=1"
+   },
+   {
+    "data": "2026-10-02",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Dividendos/Juros sobre Capital Próprio",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1573762&numSequencia=1098468&numVersao=1"
+   }
+  ],
+  "CMIG": [
+   {
+    "data": "2026-12-17",
+    "categoria": "Fato Relevante",
+    "assunto": "Acordo com Parte Relacionada",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1601805&numSequencia=1126511&numVersao=1"
+   },
+   {
+    "data": "2026-12-14",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Pagamento da 2ª parcela dos proventos",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600544&numSequencia=1125250&numVersao=1"
+   },
+   {
+    "data": "2026-12-11",
+    "categoria": "Fato Relevante",
+    "assunto": "CEMIG divulga plano de investimentos de R$ 40,5 bilhões para 2027/2031",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600128&numSequencia=1124834&numVersao=1"
+   },
+   {
+    "data": "2026-12-10",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Dividendos/Juros sobre Capital Próprio",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599589&numSequencia=1124295&numVersao=1"
+   },
+   {
+    "data": "2026-12-03",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Cemig mantém a classificação \"A List\" no CDP",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596576&numSequencia=1121282&numVersao=1"
+   },
+   {
+    "data": "2026-12-02",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Alteração do Banco Escriturador",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596238&numSequencia=1120944&numVersao=1"
+   },
+   {
+    "data": "2026-11-30",
+    "categoria": "Fato Relevante",
+    "assunto": "Eleição de Presidente da CEMIG",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1595193&numSequencia=1119899&numVersao=1"
+   },
+   {
+    "data": "2026-11-13",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Apresentação 3ITR2026",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588998&numSequencia=1113704&numVersao=1"
+   },
+   {
+    "data": "2026-10-16",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Alteração do banco depositário do programa de ADRs",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1578029&numSequencia=1102735&numVersao=1"
+   },
+   {
+    "data": "2026-10-05",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Moodys's reafirma ratings da Cemig para \"AAA.br\"",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1574104&numSequencia=1098810&numVersao=1"
+   }
+  ],
+  "CSMG": [
+   {
+    "data": "2026-12-17",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Dividendos/Juros sobre Capital Próprio",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602059&numSequencia=1126765&numVersao=1"
+   },
+   {
+    "data": "2026-12-17",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Alteração na Diretoria Executiva",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602119&numSequencia=1126825&numVersao=1"
+   },
+   {
+    "data": "2026-12-10",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Apresentação de Resultados do 3T26",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599478&numSequencia=1124184&numVersao=1"
+   },
+   {
+    "data": "2026-12-08",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Declaração de Alienação de Participação Acionária Relevante - Art.12, §4º, da Instrução CVM nº358/02",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1597908&numSequencia=1122614&numVersao=2"
+   },
+   {
+    "data": "2026-12-07",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Declaração de Alienação de Participação Acionária Relevante - Art.12, §4º, da Instrução CVM nº358/02",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1597888&numSequencia=1122594&numVersao=1"
+   },
+   {
+    "data": "2026-11-11",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Declaração de Alienação de Participação Acionária Relevante - Art.12, §4º, da Instrução CVM nº358/02",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588016&numSequencia=1112722&numVersao=1"
+   },
+   {
+    "data": "2026-11-10",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Apresentação de resultados do 3T26",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586826&numSequencia=1111532&numVersao=1"
+   },
+   {
+    "data": "2026-11-10",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Eleição de Diretor Financeiro e de RI",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587246&numSequencia=1111952&numVersao=1"
+   },
+   {
+    "data": "2026-11-06",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Declaração de Aquisição de Participação Acionária Relevante - Art.12 da Instrução CVM nº358/02",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585798&numSequencia=1110504&numVersao=1"
+   },
+   {
+    "data": "2026-11-03",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Declaração de Alienação de Participação Acionária Relevante - Art.12, §4º, da Instrução CVM nº358/02",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583586&numSequencia=1108292&numVersao=1"
+   }
+  ],
+  "ABCB": [
+   {
+    "data": "2026-12-17",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Declaração de Alienação de Participação Acionária Relevante - Art.12, §4º, da Instrução CVM nº358/02",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1601812&numSequencia=1126518&numVersao=1"
+   },
+   {
+    "data": "2026-12-11",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Novo Diretor de Relação com Investidores",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600101&numSequencia=1124807&numVersao=1"
+   },
+   {
+    "data": "2026-11-16",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Apresentação Associação com Angá Asset Management",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1589724&numSequencia=1114430&numVersao=1"
+   },
+   {
+    "data": "2026-11-14",
+    "categoria": "Fato Relevante",
+    "assunto": "Associação com Angá Asset Management",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1589681&numSequencia=1114387&numVersao=1"
+   },
+   {
+    "data": "2026-11-06",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Apresentação ABC Day 2026 / APIMEC",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585281&numSequencia=1109987&numVersao=1"
+   },
+   {
+    "data": "2026-11-05",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Live CNN Money",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584321&numSequencia=1109027&numVersao=1"
+   },
+   {
+    "data": "2026-10-19",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Homologação de aumento de capital",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1578172&numSequencia=1102878&numVersao=1"
+   },
+   {
+    "data": "2026-10-13",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Declaração de Aquisição de Participação Acionária Relevante - Art.12 da Instrução CVM nº358/02",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1576543&numSequencia=1101249&numVersao=1"
+   },
+   {
+    "data": "2026-09-29",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Emissão de Letras Financeiras Subordinadas Perpétuas",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1572597&numSequencia=1097303&numVersao=1"
+   },
+   {
+    "data": "2026-09-25",
+    "categoria": "Fato Relevante",
+    "assunto": "Programa de Recompra",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1571441&numSequencia=1096147&numVersao=1"
+   }
+  ],
+  "SAPR": [
+   {
+    "data": "2026-12-17",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Dividendos/Juros sobre Capital Próprio",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602051&numSequencia=1126757&numVersao=1"
+   },
+   {
+    "data": "2026-12-17",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Aprovação, pelo CA, da constituição de uma SPE para implantação e exploração de Biofazenda",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1602082&numSequencia=1126788&numVersao=1"
+   },
+   {
+    "data": "2026-12-02",
+    "categoria": "Fato Relevante",
+    "assunto": "Aprovação, pelo Conselho de Administração, do Plano Plurianual de Investimentos 2027 a 2031",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596054&numSequencia=1120760&numVersao=1"
+   },
+   {
+    "data": "2026-12-01",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Publicação da Resolução Agepar nº 92/2026 - Desoneração das tarifas de saneamento básico",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1595485&numSequencia=1120191&numVersao=1"
+   },
+   {
+    "data": "2026-11-12",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Apresentação 3T26 e Reunião Pública",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588741&numSequencia=1113447&numVersao=1"
+   },
+   {
+    "data": "2026-11-12",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Apresentação 3T26",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588742&numSequencia=1113448&numVersao=1"
+   },
+   {
+    "data": "2026-10-28",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Resposta ao Ofício nº 246/2026/CVM/SEP/GEA-2",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1581334&numSequencia=1106040&numVersao=1"
+   },
+   {
+    "data": "2026-10-28",
+    "categoria": "Fato Relevante",
+    "assunto": "Resultado da Licitação para de Locação de Ativos - SAINP",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1581303&numSequencia=1106009&numVersao=1"
+   },
+   {
+    "data": "2026-10-26",
+    "categoria": "Fato Relevante",
+    "assunto": "Fato Relevante - Homologação do Acordo do 1º TA ao Termo de Compromisso Ambiental relativo à repactuação de Termos de Acordos Judiciais (TAJ)",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580311&numSequencia=1105017&numVersao=1"
+   },
+   {
+    "data": "2026-10-13",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Abertura, pela Agepar, da Consulta Pública nº 006-2026 sobre Atualização da metodologia de reajuste tarifário",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1576820&numSequencia=1101526&numVersao=1"
+   }
+  ],
+  "PSSA": [
+   {
+    "data": "2026-12-16",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Mudança na Diretoria Executiva",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1601297&numSequencia=1126003&numVersao=1"
+   },
+   {
+    "data": "2026-12-16",
+    "categoria": "Fato Relevante",
+    "assunto": "Investimento IFC - Porto Saúde",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1601462&numSequencia=1126168&numVersao=1"
+   },
+   {
+    "data": "2026-12-14",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Reporte Setorial - Out/26",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600700&numSequencia=1125406&numVersao=1"
+   },
+   {
+    "data": "2026-12-11",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Dividendos/Juros sobre Capital Próprio",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600093&numSequencia=1124799&numVersao=1"
+   },
+   {
+    "data": "2026-11-30",
+    "categoria": "Fato Relevante",
+    "assunto": "Investimento na Porto Saúde",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594638&numSequencia=1119344&numVersao=1"
+   },
+   {
+    "data": "2026-11-19",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Dividendos/Juros sobre Capital Próprio",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1591960&numSequencia=1116666&numVersao=1"
+   },
+   {
+    "data": "2026-11-17",
+    "categoria": "Fato Relevante",
+    "assunto": "Deferimento de pedido de cancelamento voluntário do registro da controlada Porto Serviço S.A.",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590733&numSequencia=1115439&numVersao=1"
+   },
+   {
+    "data": "2026-11-10",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Reporte Setorial - Set/26",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586975&numSequencia=1111681&numVersao=1"
+   },
+   {
+    "data": "2026-11-05",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Call de Resultados - 3T26",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584379&numSequencia=1109085&numVersao=1"
+   },
+   {
+    "data": "2026-11-05",
+    "categoria": "Fato Relevante",
+    "assunto": "Modificação de Projeções Divulgadas",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584315&numSequencia=1109021&numVersao=1"
+   }
+  ],
+  "EQTL": [
+   {
+    "data": "2026-12-15",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Retificação de valor de proventos",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600815&numSequencia=1125521&numVersao=1"
+   },
+   {
+    "data": "2026-12-03",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Data de pagamento de Proventos",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596790&numSequencia=1121496&numVersao=1"
+   },
+   {
+    "data": "2026-12-01",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Reajuste Tarifário Equatorial Piauí",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1595703&numSequencia=1120409&numVersao=1"
+   },
+   {
+    "data": "2026-11-30",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Aumento de Capital - SOP",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1595112&numSequencia=1119818&numVersao=1"
+   },
+   {
+    "data": "2026-11-30",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Dividendos/Juros sobre Capital Próprio",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1595113&numSequencia=1119819&numVersao=1"
+   },
+   {
+    "data": "2026-11-23",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Declaração de Aquisição de Participação Acionária Relevante - Art.12 da Instrução CVM nº358/02",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592410&numSequencia=1117116&numVersao=1"
+   },
+   {
+    "data": "2026-11-21",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Aquisição de Participação Relevante",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592283&numSequencia=1116989&numVersao=1"
+   },
+   {
+    "data": "2026-11-17",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Revisão Tarifária Periódica - CEEE-D",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590628&numSequencia=1115334&numVersao=1"
+   },
+   {
+    "data": "2026-11-16",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Apresentação Institucional 3T26",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590218&numSequencia=1114924&numVersao=1"
+   },
+   {
+    "data": "2026-11-12",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Apresentação de Resultados 3T26",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588307&numSequencia=1113013&numVersao=1"
+   }
+  ],
+  "ALUP": [
+   {
+    "data": "2026-12-15",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Relatório de Rating 2027",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1601204&numSequencia=1125910&numVersao=1"
+   },
+   {
+    "data": "2026-12-10",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Data de Pagamento dos Dividendos relativos ao 3T26",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599778&numSequencia=1124484&numVersao=1"
+   },
+   {
+    "data": "2026-12-04",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Energização de Reforço (RBNI) na EATE",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596885&numSequencia=1121591&numVersao=1"
+   },
+   {
+    "data": "2026-12-04",
+    "categoria": "Fato Relevante",
+    "assunto": "Vitória de projeto no Leilão Aneel 06/2026",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1597121&numSequencia=1121827&numVersao=1"
+   },
+   {
+    "data": "2026-11-27",
+    "categoria": "Fato Relevante",
+    "assunto": "Descruzamento de Ativos (TNE e STN)",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594308&numSequencia=1119014&numVersao=1"
+   },
+   {
+    "data": "2026-11-12",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Declaração de Alienação de Participação Acionária Relevante - Art.12, §4º, da Instrução CVM nº358/02",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588141&numSequencia=1112847&numVersao=1"
+   },
+   {
+    "data": "2026-11-06",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Apresentação de Resultados 3T26",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585278&numSequencia=1109984&numVersao=1"
+   },
+   {
+    "data": "2026-11-04",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Realocação da data da reunião pública com analistas",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584183&numSequencia=1108889&numVersao=1"
+   },
+   {
+    "data": "2026-11-03",
+    "categoria": "Fato Relevante",
+    "assunto": "Vitória em Leilão realizado no Chile (Projeto Pelarco - El Trueno)",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583597&numSequencia=1108303&numVersao=1"
+   },
+   {
+    "data": "2026-10-30",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Declaração de Aquisição de Participação Acionária Relevante - Art.12 da Instrução CVM nº358/02",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1581977&numSequencia=1106683&numVersao=1"
+   }
+  ],
+  "CXSE": [
+   {
+    "data": "2026-12-15",
+    "categoria": "Fato Relevante",
+    "assunto": "Renúncia de Conselheiro de Administração",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600817&numSequencia=1125523&numVersao=1"
+   },
+   {
+    "data": "2026-12-14",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Relatórios de Desempenho Mensal Setembro e Outubro 2026",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600374&numSequencia=1125080&numVersao=1"
+   },
+   {
+    "data": "2026-11-16",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Apresentação Institucional 3T26",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590214&numSequencia=1114920&numVersao=1"
+   },
+   {
+    "data": "2026-11-12",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Incidente de segurança cibernética",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588148&numSequencia=1112854&numVersao=1"
+   },
+   {
+    "data": "2026-11-10",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Apresentação de Resultados 3T26",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586828&numSequencia=1111534&numVersao=1"
+   },
+   {
+    "data": "2026-11-09",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Dividendos 3T2026",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586617&numSequencia=1111323&numVersao=1"
+   },
+   {
+    "data": "2026-10-16",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Relatório de Desempenho Mensal - Agosto 2026",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1577742&numSequencia=1102448&numVersao=1"
+   },
+   {
+    "data": "2026-10-16",
+    "categoria": "Fato Relevante",
+    "assunto": "Rescisão do Contrato de Distribuição no Banco Pan",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1578017&numSequencia=1102723&numVersao=1"
+   },
+   {
+    "data": "2026-09-21",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Relatório de Desempenho Mensal Julho/2026",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1569829&numSequencia=1094535&numVersao=1"
+   },
+   {
+    "data": "2026-09-04",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Apresentação Institucional 2T26",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1565338&numSequencia=1090044&numVersao=1"
+   }
+  ],
+  "SANB": [
+   {
+    "data": "2026-12-15",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "OPA -  Acionistas com Posição em Livro",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1601006&numSequencia=1125712&numVersao=1"
+   },
+   {
+    "data": "2026-12-15",
+    "categoria": "Fato Relevante",
+    "assunto": "OPA - Concessão de Registro e EGM - Santander Espanha",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1601007&numSequencia=1125713&numVersao=1"
+   },
+   {
+    "data": "2026-12-03",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Recompra de Letras Financeiras",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596596&numSequencia=1121302&numVersao=1"
+   },
+   {
+    "data": "2026-11-16",
+    "categoria": "Fato Relevante",
+    "assunto": "Novo Laudo de Avaliação OPA Voluntária",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590267&numSequencia=1114973&numVersao=1"
+   },
+   {
+    "data": "2026-11-12",
+    "categoria": "Fato Relevante",
+    "assunto": "OPA - Aumento Relação de Permuta",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588092&numSequencia=1112798&numVersao=1"
+   },
+   {
+    "data": "2026-10-28",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Apresentação de Resultados 3T26 - Versão em Português",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580899&numSequencia=1105605&numVersao=1"
+   },
+   {
+    "data": "2026-10-28",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Apresentação de Resultados 3T26 - Versão em Inglês",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580900&numSequencia=1105606&numVersao=1"
+   },
+   {
+    "data": "2026-10-09",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Dividendos/Juros sobre Capital Próprio",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1576237&numSequencia=1100943&numVersao=1"
+   },
+   {
+    "data": "2026-09-21",
+    "categoria": "Fato Relevante",
+    "assunto": "OPA",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1570267&numSequencia=1094973&numVersao=1"
+   },
+   {
+    "data": "2026-08-31",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Atualização OPA",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1563188&numSequencia=1087894&numVersao=1"
+   }
+  ],
+  "VIVT": [
+   {
+    "data": "2026-12-14",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Dividendos/Juros sobre Capital Próprio",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600578&numSequencia=1125284&numVersao=1"
+   },
+   {
+    "data": "2026-12-01",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Dividendos/Juros sobre Capital Próprio",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1595244&numSequencia=1119950&numVersao=1"
+   },
+   {
+    "data": "2026-11-10",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Data de pagamento de JSCP deliberados em fevereiro de 2026",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587189&numSequencia=1111895&numVersao=1"
+   },
+   {
+    "data": "2026-11-10",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Apresentação de Resultados 3T26",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587193&numSequencia=1111899&numVersao=1"
+   },
+   {
+    "data": "2026-10-30",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Esclarecimentos sobre questionamentos da CVM/B3 - Notícia veiculada na imprensa",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1581920&numSequencia=1106626&numVersao=1"
+   },
+   {
+    "data": "2026-10-14",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Dividendos/Juros sobre Capital Próprio",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1577175&numSequencia=1101881&numVersao=1"
+   },
+   {
+    "data": "2026-09-14",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Dividendos/Juros sobre Capital Próprio",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1568085&numSequencia=1092791&numVersao=1"
+   },
+   {
+    "data": "2026-08-14",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Deliberação de JSCP",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1558156&numSequencia=1082862&numVersao=1"
+   },
+   {
+    "data": "2026-07-31",
+    "categoria": "Fato Relevante",
+    "assunto": "Incorporação Fibrasil",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1550766&numSequencia=1075472&numVersao=1"
+   },
+   {
+    "data": "2026-07-27",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Apresentação de resultados 2T26",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1548479&numSequencia=1073185&numVersao=1"
+   }
+  ],
+  "ISAE": [
+   {
+    "data": "2026-12-14",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Investor Day",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600397&numSequencia=1125103&numVersao=1"
+   },
+   {
+    "data": "2026-12-07",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Dividendos/Juros sobre Capital Próprio",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1597854&numSequencia=1122560&numVersao=1"
+   },
+   {
+    "data": "2026-12-02",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Alteração de participação relevante - SPX",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596070&numSequencia=1120776&numVersao=1"
+   },
+   {
+    "data": "2026-11-30",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Alteração de participação relevante",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594936&numSequencia=1119642&numVersao=1"
+   },
+   {
+    "data": "2026-11-23",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Conferência NY",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592304&numSequencia=1117010&numVersao=1"
+   },
+   {
+    "data": "2026-11-04",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Divulgação de resultados",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583707&numSequencia=1108413&numVersao=1"
+   },
+   {
+    "data": "2026-10-19",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Participação em evento online",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1578388&numSequencia=1103094&numVersao=1"
+   },
+   {
+    "data": "2026-10-13",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "Alteração de participação relevante",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1576753&numSequencia=1101459&numVersao=1"
+   },
+   {
+    "data": "2026-09-29",
+    "categoria": "Aviso aos Acionistas",
+    "assunto": "Dividendos/Juros sobre Capital Próprio",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1572663&numSequencia=1097369&numVersao=1"
+   },
+   {
+    "data": "2026-09-08",
+    "categoria": "Comunicado ao Mercado",
+    "assunto": "UBS Global Emerging Markets Conference",
+    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1565414&numSequencia=1090120&numVersao=1"
+   }
+  ],
   "BBAS": [
    {
     "data": "2026-12-11",
@@ -63,130 +1179,6 @@
     "categoria": "Comunicado ao Mercado",
     "assunto": "Notícia divulgada na Mídia - Ofício 311/2026",
     "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593229&numSequencia=1117935&numVersao=1"
-   }
-  ],
-  "PSSA": [
-   {
-    "data": "2026-12-11",
-    "categoria": "Aviso aos Acionistas",
-    "assunto": "Dividendos/Juros sobre Capital Próprio",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600093&numSequencia=1124799&numVersao=1"
-   },
-   {
-    "data": "2026-11-30",
-    "categoria": "Fato Relevante",
-    "assunto": "Investimento na Porto Saúde",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594638&numSequencia=1119344&numVersao=1"
-   },
-   {
-    "data": "2026-11-19",
-    "categoria": "Aviso aos Acionistas",
-    "assunto": "Dividendos/Juros sobre Capital Próprio",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1591960&numSequencia=1116666&numVersao=1"
-   },
-   {
-    "data": "2026-11-17",
-    "categoria": "Fato Relevante",
-    "assunto": "Deferimento de pedido de cancelamento voluntário do registro da controlada Porto Serviço S.A.",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590733&numSequencia=1115439&numVersao=1"
-   },
-   {
-    "data": "2026-11-10",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Reporte Setorial - Set/26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586975&numSequencia=1111681&numVersao=1"
-   },
-   {
-    "data": "2026-11-05",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Call de Resultados - 3T26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584379&numSequencia=1109085&numVersao=1"
-   },
-   {
-    "data": "2026-11-05",
-    "categoria": "Fato Relevante",
-    "assunto": "Modificação de Projeções Divulgadas",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584315&numSequencia=1109021&numVersao=1"
-   },
-   {
-    "data": "2026-10-16",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Reporte Setorial Ago26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1577727&numSequencia=1102433&numVersao=1"
-   },
-   {
-    "data": "2026-10-02",
-    "categoria": "Fato Relevante",
-    "assunto": "Pedido de Cancelamento de registro de Companhia Aberta - Porto Serviço",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1573987&numSequencia=1098693&numVersao=1"
-   },
-   {
-    "data": "2026-09-21",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Reporte Setorial Mensal - Jul/26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1569828&numSequencia=1094534&numVersao=1"
-   }
-  ],
-  "CPFE": [
-   {
-    "data": "2026-12-11",
-    "categoria": "Aviso aos Acionistas",
-    "assunto": "Pagamento da última parcela de dividendos",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600037&numSequencia=1124743&numVersao=1"
-   },
-   {
-    "data": "2026-12-03",
-    "categoria": "Aviso aos Acionistas",
-    "assunto": "Retificação do valor da 7° parcela de dividendos",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596471&numSequencia=1121177&numVersao=1"
-   },
-   {
-    "data": "2026-12-02",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Renúncia de Membro Suplente do Conselho Fiscal",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596020&numSequencia=1120726&numVersao=1"
-   },
-   {
-    "data": "2026-12-02",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Participação da CPFL no Leilão de Reserva de Capacidade de Bateria nº 5/2026",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596287&numSequencia=1120993&numVersao=1"
-   },
-   {
-    "data": "2026-11-24",
-    "categoria": "Aviso aos Acionistas",
-    "assunto": "Dividendos/Juros sobre Capital Próprio",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592983&numSequencia=1117689&numVersao=1"
-   },
-   {
-    "data": "2026-11-16",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Apresentação de Resultados 3T26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1589891&numSequencia=1114597&numVersao=1"
-   },
-   {
-    "data": "2026-11-09",
-    "categoria": "Aviso aos Acionistas",
-    "assunto": "Dividendos/Juros sobre Capital Próprio",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586133&numSequencia=1110839&numVersao=1"
-   },
-   {
-    "data": "2026-10-14",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Alteração da data da Conferência de Resultados do 3T26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1577105&numSequencia=1101811&numVersao=1"
-   },
-   {
-    "data": "2026-10-02",
-    "categoria": "Aviso aos Acionistas",
-    "assunto": "Dividendos/Juros sobre Capital Próprio",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1573762&numSequencia=1098468&numVersao=1"
-   },
-   {
-    "data": "2026-09-04",
-    "categoria": "Aviso aos Acionistas",
-    "assunto": "Dividendos/Juros sobre Capital Próprio",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1565092&numSequencia=1089798&numVersao=1"
    }
   ],
   "EGIE": [
@@ -251,130 +1243,6 @@
     "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1557133&numSequencia=1081839&numVersao=1"
    }
   ],
-  "CMIG": [
-   {
-    "data": "2026-12-11",
-    "categoria": "Fato Relevante",
-    "assunto": "CEMIG divulga plano de investimentos de R$ 40,5 bilhões para 2027/2031",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600128&numSequencia=1124834&numVersao=1"
-   },
-   {
-    "data": "2026-12-10",
-    "categoria": "Aviso aos Acionistas",
-    "assunto": "Dividendos/Juros sobre Capital Próprio",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599589&numSequencia=1124295&numVersao=1"
-   },
-   {
-    "data": "2026-12-03",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Cemig mantém a classificação \"A List\" no CDP",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596576&numSequencia=1121282&numVersao=1"
-   },
-   {
-    "data": "2026-12-02",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Alteração do Banco Escriturador",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596238&numSequencia=1120944&numVersao=1"
-   },
-   {
-    "data": "2026-11-30",
-    "categoria": "Fato Relevante",
-    "assunto": "Eleição de Presidente da CEMIG",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1595193&numSequencia=1119899&numVersao=1"
-   },
-   {
-    "data": "2026-11-13",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Apresentação 3ITR2026",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588998&numSequencia=1113704&numVersao=1"
-   },
-   {
-    "data": "2026-10-16",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Alteração do banco depositário do programa de ADRs",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1578029&numSequencia=1102735&numVersao=1"
-   },
-   {
-    "data": "2026-10-05",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Moodys's reafirma ratings da Cemig para \"AAA.br\"",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1574104&numSequencia=1098810&numVersao=1"
-   },
-   {
-    "data": "2026-09-23",
-    "categoria": "Aviso aos Acionistas",
-    "assunto": "Indicação de Candidatos ao Conselho de Administração e pedido de Adoção do Voto Múltiplo",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1570992&numSequencia=1095698&numVersao=1"
-   },
-   {
-    "data": "2026-09-17",
-    "categoria": "Aviso aos Acionistas",
-    "assunto": "Dividendos/Juros sobre Capital Próprio",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1569176&numSequencia=1093882&numVersao=1"
-   }
-  ],
-  "ABCB": [
-   {
-    "data": "2026-12-11",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Novo Diretor de Relação com Investidores",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1600101&numSequencia=1124807&numVersao=1"
-   },
-   {
-    "data": "2026-11-16",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Apresentação Associação com Angá Asset Management",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1589724&numSequencia=1114430&numVersao=1"
-   },
-   {
-    "data": "2026-11-14",
-    "categoria": "Fato Relevante",
-    "assunto": "Associação com Angá Asset Management",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1589681&numSequencia=1114387&numVersao=1"
-   },
-   {
-    "data": "2026-11-06",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Apresentação ABC Day 2026 / APIMEC",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585281&numSequencia=1109987&numVersao=1"
-   },
-   {
-    "data": "2026-11-05",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Live CNN Money",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584321&numSequencia=1109027&numVersao=1"
-   },
-   {
-    "data": "2026-10-19",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Homologação de aumento de capital",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1578172&numSequencia=1102878&numVersao=1"
-   },
-   {
-    "data": "2026-10-13",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Declaração de Aquisição de Participação Acionária Relevante - Art.12 da Instrução CVM nº358/02",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1576543&numSequencia=1101249&numVersao=1"
-   },
-   {
-    "data": "2026-09-29",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Emissão de Letras Financeiras Subordinadas Perpétuas",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1572597&numSequencia=1097303&numVersao=1"
-   },
-   {
-    "data": "2026-09-25",
-    "categoria": "Fato Relevante",
-    "assunto": "Programa de Recompra",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1571441&numSequencia=1096147&numVersao=1"
-   },
-   {
-    "data": "2026-09-17",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Leilão de sobras de ações não subscritas",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1569118&numSequencia=1093824&numVersao=1"
-   }
-  ],
   "SBSP": [
    {
     "data": "2026-12-11",
@@ -435,192 +1303,6 @@
     "categoria": "Comunicado ao Mercado",
     "assunto": "Apresentação de Resultados 3T26",
     "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584865&numSequencia=1109571&numVersao=1"
-   }
-  ],
-  "ALUP": [
-   {
-    "data": "2026-12-10",
-    "categoria": "Aviso aos Acionistas",
-    "assunto": "Data de Pagamento dos Dividendos relativos ao 3T26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599778&numSequencia=1124484&numVersao=1"
-   },
-   {
-    "data": "2026-12-04",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Energização de Reforço (RBNI) na EATE",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596885&numSequencia=1121591&numVersao=1"
-   },
-   {
-    "data": "2026-12-04",
-    "categoria": "Fato Relevante",
-    "assunto": "Vitória de projeto no Leilão Aneel 06/2026",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1597121&numSequencia=1121827&numVersao=1"
-   },
-   {
-    "data": "2026-11-27",
-    "categoria": "Fato Relevante",
-    "assunto": "Descruzamento de Ativos (TNE e STN)",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594308&numSequencia=1119014&numVersao=1"
-   },
-   {
-    "data": "2026-11-12",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Declaração de Alienação de Participação Acionária Relevante - Art.12, §4º, da Instrução CVM nº358/02",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588141&numSequencia=1112847&numVersao=1"
-   },
-   {
-    "data": "2026-11-06",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Apresentação de Resultados 3T26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585278&numSequencia=1109984&numVersao=1"
-   },
-   {
-    "data": "2026-11-04",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Realocação da data da reunião pública com analistas",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584183&numSequencia=1108889&numVersao=1"
-   },
-   {
-    "data": "2026-11-03",
-    "categoria": "Fato Relevante",
-    "assunto": "Vitória em Leilão realizado no Chile (Projeto Pelarco - El Trueno)",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583597&numSequencia=1108303&numVersao=1"
-   },
-   {
-    "data": "2026-10-30",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Declaração de Aquisição de Participação Acionária Relevante - Art.12 da Instrução CVM nº358/02",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1581977&numSequencia=1106683&numVersao=1"
-   },
-   {
-    "data": "2026-10-19",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Declaração de Alienação de Participação Acionária Relevante - Art.12, §4º, da Instrução CVM nº358/02",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1578491&numSequencia=1103197&numVersao=1"
-   }
-  ],
-  "CSMG": [
-   {
-    "data": "2026-12-10",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Apresentação de Resultados do 3T26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599478&numSequencia=1124184&numVersao=1"
-   },
-   {
-    "data": "2026-12-08",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Declaração de Alienação de Participação Acionária Relevante - Art.12, §4º, da Instrução CVM nº358/02",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1597908&numSequencia=1122614&numVersao=2"
-   },
-   {
-    "data": "2026-12-07",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Declaração de Alienação de Participação Acionária Relevante - Art.12, §4º, da Instrução CVM nº358/02",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1597888&numSequencia=1122594&numVersao=1"
-   },
-   {
-    "data": "2026-11-11",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Declaração de Alienação de Participação Acionária Relevante - Art.12, §4º, da Instrução CVM nº358/02",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588016&numSequencia=1112722&numVersao=1"
-   },
-   {
-    "data": "2026-11-10",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Apresentação de resultados do 3T26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586826&numSequencia=1111532&numVersao=1"
-   },
-   {
-    "data": "2026-11-10",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Eleição de Diretor Financeiro e de RI",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587246&numSequencia=1111952&numVersao=1"
-   },
-   {
-    "data": "2026-11-06",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Declaração de Aquisição de Participação Acionária Relevante - Art.12 da Instrução CVM nº358/02",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585798&numSequencia=1110504&numVersao=1"
-   },
-   {
-    "data": "2026-11-03",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Declaração de Alienação de Participação Acionária Relevante - Art.12, §4º, da Instrução CVM nº358/02",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583586&numSequencia=1108292&numVersao=1"
-   },
-   {
-    "data": "2026-10-19",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Cronograma de Divulgação de Resultados - 3T26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1578305&numSequencia=1103011&numVersao=1"
-   },
-   {
-    "data": "2026-10-09",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Release Operacional - 3T26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1576190&numSequencia=1100896&numVersao=1"
-   }
-  ],
-  "PETR": [
-   {
-    "data": "2026-12-10",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Petrobras informa sobre a forma de distribuição da remuneração aos acionistas relativa ao 3T26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1599541&numSequencia=1124247&numVersao=1"
-   },
-   {
-    "data": "2026-11-23",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Plano de Negócios Petrobras 2027- 2031",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592801&numSequencia=1117507&numVersao=1"
-   },
-   {
-    "data": "2026-11-23",
-    "categoria": "Fato Relevante",
-    "assunto": "Petrobras informa sobre remuneração extraordinária aos acionistas",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592677&numSequencia=1117383&numVersao=1"
-   },
-   {
-    "data": "2026-11-23",
-    "categoria": "Fato Relevante",
-    "assunto": "Petrobras retorna ao setor de etanol com aquisição de participação em produtora no Centro-Oeste",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592757&numSequencia=1117463&numVersao=1"
-   },
-   {
-    "data": "2026-11-23",
-    "categoria": "Fato Relevante",
-    "assunto": "Petrobras aprova Plano de Negócios 2027-2031",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592762&numSequencia=1117468&numVersao=2"
-   },
-   {
-    "data": "2026-11-17",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Relatório Fiscal 3T26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590808&numSequencia=1115514&numVersao=1"
-   },
-   {
-    "data": "2026-11-16",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Notícia divulgada na mídia",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590178&numSequencia=1114884&numVersao=1"
-   },
-   {
-    "data": "2026-11-16",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Petrobras recebe pagamento de novas parcelas do Programa de Subvenção Econômica do diesel",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590187&numSequencia=1114893&numVersao=1"
-   },
-   {
-    "data": "2026-11-16",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Petrobras convida para seu webcast sobre o Plano de Negócios 2027-2031",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590212&numSequencia=1114918&numVersao=1"
-   },
-   {
-    "data": "2026-11-12",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Petrobras celebra acordo para assumir 100% da Logum",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588095&numSequencia=1112801&numVersao=1"
    }
   ],
   "ENGI": [
@@ -685,68 +1367,6 @@
     "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587724&numSequencia=1112430&numVersao=1"
    }
   ],
-  "KLBN": [
-   {
-    "data": "2026-12-09",
-    "categoria": "Fato Relevante",
-    "assunto": "Modificação de Projeções Divulgadas",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1598759&numSequencia=1123465&numVersao=1"
-   },
-   {
-    "data": "2026-11-25",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Adiamento Klabin Day e atualização ocorrência Otacílio Costa",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593815&numSequencia=1118521&numVersao=1"
-   },
-   {
-    "data": "2026-11-18",
-    "categoria": "Fato Relevante",
-    "assunto": "Fato Relevante - Caldeira de Recuperação de Otacílio Costa",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1591019&numSequencia=1115725&numVersao=1"
-   },
-   {
-    "data": "2026-11-16",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Emissão de Pré-Pagamento de Exportação",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590097&numSequencia=1114803&numVersao=1"
-   },
-   {
-    "data": "2026-11-09",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Financiamento Term Loan",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586538&numSequencia=1111244&numVersao=1"
-   },
-   {
-    "data": "2026-11-06",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Operação Florestal",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1585868&numSequencia=1110574&numVersao=1"
-   },
-   {
-    "data": "2026-11-05",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Apresentação Institucional 3T26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1584846&numSequencia=1109552&numVersao=1"
-   },
-   {
-    "data": "2026-10-29",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Apresentação de Resultados 3T26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1581460&numSequencia=1106166&numVersao=1"
-   },
-   {
-    "data": "2026-10-27",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580858&numSequencia=1105564&numVersao=1"
-   },
-   {
-    "data": "2026-10-15",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Comunicado ao Mercado -Aditivo ao contrato de financiamento",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1577579&numSequencia=1102285&numVersao=1"
-   }
-  ],
   "BRSR": [
    {
     "data": "2026-12-08",
@@ -807,68 +1427,6 @@
     "categoria": "Comunicado ao Mercado",
     "assunto": "Apresentação de Resultados 2T26",
     "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1556798&numSequencia=1081504&numVersao=1"
-   }
-  ],
-  "ISAE": [
-   {
-    "data": "2026-12-07",
-    "categoria": "Aviso aos Acionistas",
-    "assunto": "Dividendos/Juros sobre Capital Próprio",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1597854&numSequencia=1122560&numVersao=1"
-   },
-   {
-    "data": "2026-12-02",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Alteração de participação relevante - SPX",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596070&numSequencia=1120776&numVersao=1"
-   },
-   {
-    "data": "2026-11-30",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Alteração de participação relevante",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594936&numSequencia=1119642&numVersao=1"
-   },
-   {
-    "data": "2026-11-23",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Conferência NY",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592304&numSequencia=1117010&numVersao=1"
-   },
-   {
-    "data": "2026-11-04",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Divulgação de resultados",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583707&numSequencia=1108413&numVersao=1"
-   },
-   {
-    "data": "2026-10-19",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Participação em evento online",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1578388&numSequencia=1103094&numVersao=1"
-   },
-   {
-    "data": "2026-10-13",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Alteração de participação relevante",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1576753&numSequencia=1101459&numVersao=1"
-   },
-   {
-    "data": "2026-09-29",
-    "categoria": "Aviso aos Acionistas",
-    "assunto": "Dividendos/Juros sobre Capital Próprio",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1572663&numSequencia=1097369&numVersao=1"
-   },
-   {
-    "data": "2026-09-08",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "UBS Global Emerging Markets Conference",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1565414&numSequencia=1090120&numVersao=1"
-   },
-   {
-    "data": "2026-08-04",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Apresentação de Resultados 2T26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1551492&numSequencia=1076198&numVersao=1"
    }
   ],
   "VALE": [
@@ -933,192 +1491,6 @@
     "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587172&numSequencia=1111878&numVersao=1"
    }
   ],
-  "TAEE": [
-   {
-    "data": "2026-12-04",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Entrada em operação comercial total do reforço da EATE",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596886&numSequencia=1121592&numVersao=1"
-   },
-   {
-    "data": "2026-11-26",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Eleição de Presidente do Conselho de Administração",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594267&numSequencia=1118973&numVersao=1"
-   },
-   {
-    "data": "2026-11-12",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "REUNIÃO PÚBLICA COM  INVESTIDORES E RESULTADOS 3T26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588094&numSequencia=1112800&numVersao=1"
-   },
-   {
-    "data": "2026-11-12",
-    "categoria": "Fato Relevante",
-    "assunto": "Fato Relevante - Incorporação Ananaí",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588152&numSequencia=1112858&numVersao=1"
-   },
-   {
-    "data": "2026-11-11",
-    "categoria": "Aviso aos Acionistas",
-    "assunto": "Dividendos 3T26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588007&numSequencia=1112713&numVersao=1"
-   },
-   {
-    "data": "2026-10-16",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Participação em evento online - Podcast Ágora",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1577667&numSequencia=1102373&numVersao=1"
-   },
-   {
-    "data": "2026-10-15",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Alteração na Diretoria",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1577552&numSequencia=1102258&numVersao=1"
-   },
-   {
-    "data": "2026-09-16",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Eleição de Presidente do Conselho de Administração",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1568852&numSequencia=1093558&numVersao=1"
-   },
-   {
-    "data": "2026-09-03",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "TAESA  Apresentação Eficiencia para Transmitir o Futuro_PressTrip",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1564384&numSequencia=1089090&numVersao=1"
-   },
-   {
-    "data": "2026-08-25",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Comunicado ao Mercado - Energização de Reforço em São Pedro (3º Banco de Autotransformadores)",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1561263&numSequencia=1085969&numVersao=1"
-   }
-  ],
-  "BBDC": [
-   {
-    "data": "2026-12-04",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Notícia Divulgada na Mídia",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1597197&numSequencia=1121903&numVersao=1"
-   },
-   {
-    "data": "2026-11-26",
-    "categoria": "Fato Relevante",
-    "assunto": "INDICAÇÃO PARA O CARGO DE MINISTRO DE ESTADO DA FAZENDA",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1594285&numSequencia=1118991&numVersao=1"
-   },
-   {
-    "data": "2026-10-22",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Bradesco 3T26 - Apresentação Resultados",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1579526&numSequencia=1104232&numVersao=1"
-   },
-   {
-    "data": "2026-10-22",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Report On Economic and Financial Analysis",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1579518&numSequencia=1104224&numVersao=1"
-   },
-   {
-    "data": "2026-10-22",
-    "categoria": "Fato Relevante",
-    "assunto": "Renovação do Programa de Recompra de Ações de própria emissão",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1579530&numSequencia=1104236&numVersao=1"
-   },
-   {
-    "data": "2026-10-13",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Declaração de Aquisição de Participação Acionária Relevante - Art.12 da Instrução CVM nº358/02",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1576899&numSequencia=1101605&numVersao=1"
-   },
-   {
-    "data": "2026-10-08",
-    "categoria": "Fato Relevante",
-    "assunto": "Homologação do Aumento de Capital pelo Banco Central do Brasil, com a consequente atualização do Fato Relevante de 30 de setembro de 2026, que declara Juros sobre o Capital Próprio",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1575663&numSequencia=1100369&numVersao=1"
-   },
-   {
-    "data": "2026-10-02",
-    "categoria": "Aviso aos Acionistas",
-    "assunto": "Homologação do Aumento de Capital pelo Conselho de Administração",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1573905&numSequencia=1098611&numVersao=1"
-   },
-   {
-    "data": "2026-09-30",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Leilão de Sobras de Ações não subscritas no Aumento do Capital Social com subscrição de Novas Ações",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1572984&numSequencia=1097690&numVersao=1"
-   },
-   {
-    "data": "2026-09-30",
-    "categoria": "Fato Relevante",
-    "assunto": "Pagamento de juros sobre o capital próprio intermediários",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1572956&numSequencia=1097662&numVersao=1"
-   }
-  ],
-  "EQTL": [
-   {
-    "data": "2026-12-03",
-    "categoria": "Aviso aos Acionistas",
-    "assunto": "Data de pagamento de Proventos",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596790&numSequencia=1121496&numVersao=1"
-   },
-   {
-    "data": "2026-12-01",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Reajuste Tarifário Equatorial Piauí",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1595703&numSequencia=1120409&numVersao=1"
-   },
-   {
-    "data": "2026-11-30",
-    "categoria": "Aviso aos Acionistas",
-    "assunto": "Aumento de Capital - SOP",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1595112&numSequencia=1119818&numVersao=1"
-   },
-   {
-    "data": "2026-11-30",
-    "categoria": "Aviso aos Acionistas",
-    "assunto": "Dividendos/Juros sobre Capital Próprio",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1595113&numSequencia=1119819&numVersao=1"
-   },
-   {
-    "data": "2026-11-23",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Declaração de Aquisição de Participação Acionária Relevante - Art.12 da Instrução CVM nº358/02",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592410&numSequencia=1117116&numVersao=1"
-   },
-   {
-    "data": "2026-11-21",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Aquisição de Participação Relevante",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1592283&numSequencia=1116989&numVersao=1"
-   },
-   {
-    "data": "2026-11-17",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Revisão Tarifária Periódica - CEEE-D",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590628&numSequencia=1115334&numVersao=1"
-   },
-   {
-    "data": "2026-11-16",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Apresentação Institucional 3T26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590218&numSequencia=1114924&numVersao=1"
-   },
-   {
-    "data": "2026-11-12",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Apresentação de Resultados 3T26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588307&numSequencia=1113013&numVersao=1"
-   },
-   {
-    "data": "2026-11-11",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Mudança na composição do comitê de auditoria estatutário",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588004&numSequencia=1112710&numVersao=1"
-   }
-  ],
   "ITUB": [
    {
     "data": "2026-12-03",
@@ -1181,68 +1553,6 @@
     "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1570579&numSequencia=1095285&numVersao=1"
    }
   ],
-  "SANB": [
-   {
-    "data": "2026-12-03",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Recompra de Letras Financeiras",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596596&numSequencia=1121302&numVersao=1"
-   },
-   {
-    "data": "2026-11-16",
-    "categoria": "Fato Relevante",
-    "assunto": "Novo Laudo de Avaliação OPA Voluntária",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590267&numSequencia=1114973&numVersao=1"
-   },
-   {
-    "data": "2026-11-12",
-    "categoria": "Fato Relevante",
-    "assunto": "OPA - Aumento Relação de Permuta",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588092&numSequencia=1112798&numVersao=1"
-   },
-   {
-    "data": "2026-10-28",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Apresentação de Resultados 3T26 - Versão em Português",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580899&numSequencia=1105605&numVersao=1"
-   },
-   {
-    "data": "2026-10-28",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Apresentação de Resultados 3T26 - Versão em Inglês",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580900&numSequencia=1105606&numVersao=1"
-   },
-   {
-    "data": "2026-10-09",
-    "categoria": "Aviso aos Acionistas",
-    "assunto": "Dividendos/Juros sobre Capital Próprio",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1576237&numSequencia=1100943&numVersao=1"
-   },
-   {
-    "data": "2026-09-21",
-    "categoria": "Fato Relevante",
-    "assunto": "OPA",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1570267&numSequencia=1094973&numVersao=1"
-   },
-   {
-    "data": "2026-08-31",
-    "categoria": "Aviso aos Acionistas",
-    "assunto": "Atualização OPA",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1563188&numSequencia=1087894&numVersao=1"
-   },
-   {
-    "data": "2026-08-19",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Emissão de Letras Financeiras",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1559533&numSequencia=1084239&numVersao=1"
-   },
-   {
-    "data": "2026-07-30",
-    "categoria": "Fato Relevante",
-    "assunto": "OPA",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1549941&numSequencia=1074647&numVersao=1"
-   }
-  ],
   "CPLE": [
    {
     "data": "2026-12-02",
@@ -1303,192 +1613,6 @@
     "categoria": "Fato Relevante",
     "assunto": "FR 06/26 - Deslistagem das Ações da Latibex",
     "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1569123&numSequencia=1093829&numVersao=1"
-   }
-  ],
-  "SAPR": [
-   {
-    "data": "2026-12-02",
-    "categoria": "Fato Relevante",
-    "assunto": "Aprovação, pelo Conselho de Administração, do Plano Plurianual de Investimentos 2027 a 2031",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1596054&numSequencia=1120760&numVersao=1"
-   },
-   {
-    "data": "2026-12-01",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Publicação da Resolução Agepar nº 92/2026 - Desoneração das tarifas de saneamento básico",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1595485&numSequencia=1120191&numVersao=1"
-   },
-   {
-    "data": "2026-11-12",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Apresentação 3T26 e Reunião Pública",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588741&numSequencia=1113447&numVersao=1"
-   },
-   {
-    "data": "2026-11-12",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Apresentação 3T26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588742&numSequencia=1113448&numVersao=1"
-   },
-   {
-    "data": "2026-10-28",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Resposta ao Ofício nº 246/2026/CVM/SEP/GEA-2",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1581334&numSequencia=1106040&numVersao=1"
-   },
-   {
-    "data": "2026-10-28",
-    "categoria": "Fato Relevante",
-    "assunto": "Resultado da Licitação para de Locação de Ativos - SAINP",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1581303&numSequencia=1106009&numVersao=1"
-   },
-   {
-    "data": "2026-10-26",
-    "categoria": "Fato Relevante",
-    "assunto": "Fato Relevante - Homologação do Acordo do 1º TA ao Termo de Compromisso Ambiental relativo à repactuação de Termos de Acordos Judiciais (TAJ)",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1580311&numSequencia=1105017&numVersao=1"
-   },
-   {
-    "data": "2026-10-13",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Abertura, pela Agepar, da Consulta Pública nº 006-2026 sobre Atualização da metodologia de reajuste tarifário",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1576820&numSequencia=1101526&numVersao=1"
-   },
-   {
-    "data": "2026-09-09",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Destituição Diretor Administrativo e Eleição de Diretores Administrativo e Comercial",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1566192&numSequencia=1090898&numVersao=1"
-   },
-   {
-    "data": "2026-09-02",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Aprovação, pelo CA, da assinatura do 1º TA ao Termo de Compromisso Ambiental relativo à repactuação de Termos de Acordos Judiciais (TAJ)",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1564182&numSequencia=1088888&numVersao=1"
-   }
-  ],
-  "VIVT": [
-   {
-    "data": "2026-12-01",
-    "categoria": "Aviso aos Acionistas",
-    "assunto": "Dividendos/Juros sobre Capital Próprio",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1595244&numSequencia=1119950&numVersao=1"
-   },
-   {
-    "data": "2026-11-10",
-    "categoria": "Aviso aos Acionistas",
-    "assunto": "Data de pagamento de JSCP deliberados em fevereiro de 2026",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587189&numSequencia=1111895&numVersao=1"
-   },
-   {
-    "data": "2026-11-10",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Apresentação de Resultados 3T26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587193&numSequencia=1111899&numVersao=1"
-   },
-   {
-    "data": "2026-10-30",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Esclarecimentos sobre questionamentos da CVM/B3 - Notícia veiculada na imprensa",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1581920&numSequencia=1106626&numVersao=1"
-   },
-   {
-    "data": "2026-10-14",
-    "categoria": "Aviso aos Acionistas",
-    "assunto": "Dividendos/Juros sobre Capital Próprio",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1577175&numSequencia=1101881&numVersao=1"
-   },
-   {
-    "data": "2026-09-14",
-    "categoria": "Aviso aos Acionistas",
-    "assunto": "Dividendos/Juros sobre Capital Próprio",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1568085&numSequencia=1092791&numVersao=1"
-   },
-   {
-    "data": "2026-08-14",
-    "categoria": "Aviso aos Acionistas",
-    "assunto": "Deliberação de JSCP",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1558156&numSequencia=1082862&numVersao=1"
-   },
-   {
-    "data": "2026-07-31",
-    "categoria": "Fato Relevante",
-    "assunto": "Incorporação Fibrasil",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1550766&numSequencia=1075472&numVersao=1"
-   },
-   {
-    "data": "2026-07-27",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Apresentação de resultados 2T26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1548479&numSequencia=1073185&numVersao=1"
-   },
-   {
-    "data": "2026-07-27",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Política de Direitos Humanos",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1548519&numSequencia=1073225&numVersao=1"
-   }
-  ],
-  "TIMS": [
-   {
-    "data": "2026-11-30",
-    "categoria": "Fato Relevante",
-    "assunto": "Incorporacao ISystems",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1595056&numSequencia=1119762&numVersao=1"
-   },
-   {
-    "data": "2026-11-30",
-    "categoria": "Fato Relevante",
-    "assunto": "ISystems Incorporation",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1595085&numSequencia=1119791&numVersao=1"
-   },
-   {
-    "data": "2026-11-25",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "TIM e SBA celebram novo contrato de longo prazo para infraestrutura de rede",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1593875&numSequencia=1118581&numVersao=1"
-   },
-   {
-    "data": "2026-11-10",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Mudança de Auditor Independente",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587186&numSequencia=1111892&numVersao=1"
-   },
-   {
-    "data": "2026-11-09",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Apresentação de Resultados 3T26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586514&numSequencia=1111220&numVersao=1"
-   },
-   {
-    "data": "2026-11-04",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Notícia divulgada na mídia",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583942&numSequencia=1108648&numVersao=1"
-   },
-   {
-    "data": "2026-10-30",
-    "categoria": "Fato Relevante",
-    "assunto": "Incorporacão I-Systems",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1582516&numSequencia=1107222&numVersao=1"
-   },
-   {
-    "data": "2026-10-30",
-    "categoria": "Fato Relevante",
-    "assunto": "Incorporação I-Systems - versão inglês",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1582522&numSequencia=1107228&numVersao=1"
-   },
-   {
-    "data": "2026-10-02",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Resultado Final Oferta Poste",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1573995&numSequencia=1098701&numVersao=1"
-   },
-   {
-    "data": "2026-09-18",
-    "categoria": "Fato Relevante",
-    "assunto": "Information Regarding The Public Offer Addressed To Telecom Italia S.P.A. Shareholders",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1569674&numSequencia=1094380&numVersao=1"
    }
   ],
   "BPAC": [
@@ -1613,130 +1737,6 @@
     "categoria": "Fato Relevante",
     "assunto": "Declaração de juros sobre capital próprio",
     "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1534704&numSequencia=1059410&numVersao=1"
-   }
-  ],
-  "BBSE": [
-   {
-    "data": "2026-11-18",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Mudança na composição do comitê de auditoria estatutário",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1591101&numSequencia=1115807&numVersao=1"
-   },
-   {
-    "data": "2026-11-16",
-    "categoria": "Aviso aos Acionistas",
-    "assunto": "Indicação de candidatos a membro do Conselho de Administração por acionistas minoritários",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1589964&numSequencia=1114670&numVersao=1"
-   },
-   {
-    "data": "2026-11-12",
-    "categoria": "Aviso aos Acionistas",
-    "assunto": "Data prevista para realização da Assembleia Geral Extraordinária",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588372&numSequencia=1113078&numVersao=1"
-   },
-   {
-    "data": "2026-11-12",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Apresentação de Resultados do 9M26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588228&numSequencia=1112934&numVersao=1"
-   },
-   {
-    "data": "2026-11-09",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Informativo mensal de desempenho - setembro 2026",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586226&numSequencia=1110932&numVersao=1"
-   },
-   {
-    "data": "2026-11-04",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Apresentação de Resultados do 3T26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583676&numSequencia=1108382&numVersao=1"
-   },
-   {
-    "data": "2026-11-03",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Chamamento para indicação de candidatos ao Conselho de Administração",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583255&numSequencia=1107961&numVersao=1"
-   },
-   {
-    "data": "2026-11-03",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Relatório de Análise do Desempenho do 3T26 (Inglês)",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583462&numSequencia=1108168&numVersao=1"
-   },
-   {
-    "data": "2026-11-03",
-    "categoria": "Fato Relevante",
-    "assunto": "Modificação de Projeções Divulgadas",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1583332&numSequencia=1108038&numVersao=1"
-   },
-   {
-    "data": "2026-10-23",
-    "categoria": "Fato Relevante",
-    "assunto": "Renúncia membro do Conselho de Administração e CTPR",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1579928&numSequencia=1104634&numVersao=1"
-   }
-  ],
-  "CXSE": [
-   {
-    "data": "2026-11-16",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Apresentação Institucional 3T26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590214&numSequencia=1114920&numVersao=1"
-   },
-   {
-    "data": "2026-11-12",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Incidente de segurança cibernética",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1588148&numSequencia=1112854&numVersao=1"
-   },
-   {
-    "data": "2026-11-10",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Apresentação de Resultados 3T26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586828&numSequencia=1111534&numVersao=1"
-   },
-   {
-    "data": "2026-11-09",
-    "categoria": "Aviso aos Acionistas",
-    "assunto": "Dividendos 3T2026",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1586617&numSequencia=1111323&numVersao=1"
-   },
-   {
-    "data": "2026-10-16",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Relatório de Desempenho Mensal - Agosto 2026",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1577742&numSequencia=1102448&numVersao=1"
-   },
-   {
-    "data": "2026-10-16",
-    "categoria": "Fato Relevante",
-    "assunto": "Rescisão do Contrato de Distribuição no Banco Pan",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1578017&numSequencia=1102723&numVersao=1"
-   },
-   {
-    "data": "2026-09-21",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Relatório de Desempenho Mensal Julho/2026",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1569829&numSequencia=1094535&numVersao=1"
-   },
-   {
-    "data": "2026-09-04",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Apresentação Institucional 2T26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1565338&numSequencia=1090044&numVersao=1"
-   },
-   {
-    "data": "2026-08-25",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Mudança de Banco Escriturador",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1561414&numSequencia=1086120&numVersao=1"
-   },
-   {
-    "data": "2026-08-11",
-    "categoria": "Comunicado ao Mercado",
-    "assunto": "Apresentação de Resultados 2T26",
-    "link": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1555601&numSequencia=1080307&numVersao=1"
    }
   ]
  }
