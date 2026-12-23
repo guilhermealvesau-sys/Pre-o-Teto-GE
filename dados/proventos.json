@@ -18910,18 +18910,18 @@
    "tipo": "DIVIDENDO",
    "valor": 0.1458748316,
    "data_com": "2025-12-22",
-   "pagamento": "2025-12-30",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "Anual/2025"
+   "referente": ""
   },
   {
    "classe": "PN",
    "tipo": "DIVIDENDO",
    "valor": 0.1458748316,
    "data_com": "2025-12-22",
-   "pagamento": "2025-12-30",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "Anual/2025"
+   "referente": ""
   },
   {
    "classe": "ON",
@@ -19099,6 +19099,42 @@
    "tipo": "JCP",
    "valor": 0.03495670057,
    "data_com": "2026-09-22",
+   "pagamento": "2027-12-30",
+   "ano_ref": 2026,
+   "referente": "Anual/2026"
+  },
+  {
+   "classe": "ON",
+   "tipo": "JCP",
+   "valor": 0.11359686721,
+   "data_com": "2026-12-22",
+   "pagamento": "2027-06-30",
+   "ano_ref": 2026,
+   "referente": "Anual/2026"
+  },
+  {
+   "classe": "ON",
+   "tipo": "JCP",
+   "valor": 0.11359686721,
+   "data_com": "2026-12-22",
+   "pagamento": "2027-12-30",
+   "ano_ref": 2026,
+   "referente": "Anual/2026"
+  },
+  {
+   "classe": "PN",
+   "tipo": "JCP",
+   "valor": 0.11359686721,
+   "data_com": "2026-12-22",
+   "pagamento": "2027-06-30",
+   "ano_ref": 2026,
+   "referente": "Anual/2026"
+  },
+  {
+   "classe": "PN",
+   "tipo": "JCP",
+   "valor": 0.11359686721,
+   "data_com": "2026-12-22",
    "pagamento": "2027-12-30",
    "ano_ref": 2026,
    "referente": "Anual/2026"
@@ -21940,9 +21976,9 @@
    "tipo": "JCP",
    "valor": 0.3640572198,
    "data_com": "2025-12-22",
-   "pagamento": "2026-06-30",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "4º Trimestre/2025"
+   "referente": ""
   },
   {
    "classe": "ON",
@@ -21979,6 +22015,15 @@
    "pagamento": "2026-11-09",
    "ano_ref": 2026,
    "referente": "3º Trimestre/2026"
+  },
+  {
+   "classe": "ON",
+   "tipo": "JCP",
+   "valor": 0.1706161306,
+   "data_com": "2026-12-22",
+   "pagamento": "9999-12-31",
+   "ano_ref": 2026,
+   "referente": "4º Trimestre/2026"
   }
  ],
  "CXSE": [
@@ -43846,54 +43891,54 @@
    "tipo": "DIVIDENDO",
    "valor": 0.29642144,
    "data_com": "2025-12-22",
-   "pagamento": "2026-03-20",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "Anual/2025"
+   "referente": ""
   },
   {
    "classe": "ON",
    "tipo": "JCP",
    "valor": 0.17518233,
    "data_com": "2025-12-22",
-   "pagamento": "2026-03-20",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "Anual/2025"
+   "referente": ""
   },
   {
    "classe": "ON",
    "tipo": "JCP",
    "valor": 0.47160378,
    "data_com": "2025-12-22",
-   "pagamento": "2026-02-20",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "Anual/2025"
+   "referente": ""
   },
   {
    "classe": "PN",
    "tipo": "DIVIDENDO",
    "valor": 0.29642144,
    "data_com": "2025-12-22",
-   "pagamento": "2026-03-20",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "Anual/2025"
+   "referente": ""
   },
   {
    "classe": "PN",
    "tipo": "JCP",
    "valor": 0.17518233,
    "data_com": "2025-12-22",
-   "pagamento": "2026-03-20",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "Anual/2025"
+   "referente": ""
   },
   {
    "classe": "PN",
    "tipo": "JCP",
    "valor": 0.47160378,
    "data_com": "2025-12-22",
-   "pagamento": "2026-02-20",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "Anual/2025"
+   "referente": ""
   },
   {
    "classe": "ON",
@@ -50185,9 +50230,9 @@
    "tipo": "JCP",
    "valor": 0.1757968072,
    "data_com": "2025-12-22",
-   "pagamento": "2026-06-30",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "4º Trimestre/2025"
+   "referente": ""
   },
   {
    "classe": "ON",
