@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T17:00:44+00:00",
+ "gerado_em": "2026-12-24T16:45:52+00:00",
  "janela_anos": 6,
  "ativos": {
   "ABCB4": {
@@ -96,7 +96,9 @@
   "ALUP11": {
    "fator": 3,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 988.8806,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 1030.741,
@@ -180,14 +182,16 @@
       "acoes_pn": 317386323.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-23T17:00:44+00:00"
   },
   "BRSR6": {
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
     "composição do capital informada em milhares (corrigida)",
-    "3 devolução(ões) de capital fora das médias"
+    "3 devolução(ões) de capital fora das médias",
+    "mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM"
    ],
    "qtd_mi": 408.974,
    "acoes_ref": "2026-09-30",
@@ -269,13 +273,15 @@
       "acoes_pn": 203909000.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-23T17:00:44+00:00"
   },
   "BBSE3": {
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "1 devolução(ões) de capital fora das médias"
+    "1 devolução(ões) de capital fora das médias",
+    "mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM"
    ],
    "qtd_mi": 1941.2485,
    "acoes_ref": "2026-09-30",
@@ -357,13 +363,15 @@
       "acoes_pn": null
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-23T17:00:44+00:00"
   },
   "BBDC3": {
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "ações atualizadas pelo cadastro da B3: aumento de capital (subscrição de 2026-09-04) ainda fora do formulário da CVM de 2026-09-30"
+    "ações atualizadas pelo cadastro da B3: aumento de capital (subscrição de 2026-09-04) ainda fora do formulário da CVM de 2026-09-30",
+    "mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM"
    ],
    "qtd_mi": 11175.5648,
    "acoes_ref": "2026-09-30",
@@ -448,13 +456,15 @@
       "acoes_pn": 5280641247.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-23T17:00:44+00:00"
   },
   "BBDC4": {
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "ações atualizadas pelo cadastro da B3: aumento de capital (subscrição de 2026-09-04) ainda fora do formulário da CVM de 2026-09-30"
+    "ações atualizadas pelo cadastro da B3: aumento de capital (subscrição de 2026-09-04) ainda fora do formulário da CVM de 2026-09-30",
+    "mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM"
    ],
    "qtd_mi": 11175.5648,
    "acoes_ref": "2026-09-30",
@@ -539,12 +549,15 @@
       "acoes_pn": 5280641247.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-23T17:00:44+00:00"
   },
   "BBAS3": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 5709.0208,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 12665.055,
@@ -628,12 +641,15 @@
       "acoes_pn": null
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-23T17:00:44+00:00"
   },
   "BPAC11": {
    "fator": 3,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 11587.6547,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 18953.569,
@@ -717,13 +733,15 @@
       "acoes_pn": 4316310852.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-23T17:00:44+00:00"
   },
   "CXSE3": {
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "composição do capital informada em milhares (corrigida)"
+    "composição do capital informada em milhares (corrigida)",
+    "mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM"
    ],
    "qtd_mi": 3000.0,
    "acoes_ref": "2026-09-30",
@@ -805,13 +823,15 @@
       "acoes_pn": null
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-23T17:00:44+00:00"
   },
   "CMIG4": {
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "composição do capital informada em milhares (corrigida)"
+    "composição do capital informada em milhares (corrigida)",
+    "mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM"
    ],
    "qtd_mi": 2860.682,
    "acoes_ref": "2026-09-30",
@@ -896,13 +916,15 @@
       "acoes_pn": 1904080000.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-23T17:00:44+00:00"
   },
   "CMIG3": {
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "composição do capital informada em milhares (corrigida)"
+    "composição do capital informada em milhares (corrigida)",
+    "mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM"
    ],
    "qtd_mi": 2860.682,
    "acoes_ref": "2026-09-30",
@@ -987,13 +1009,15 @@
       "acoes_pn": 1904080000.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-23T17:00:44+00:00"
   },
   "CSMG3": {
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "composição do capital informada em milhares (corrigida)"
+    "composição do capital informada em milhares (corrigida)",
+    "mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM"
    ],
    "qtd_mi": 379.181,
    "acoes_ref": "2026-09-30",
@@ -1078,12 +1102,15 @@
       "acoes_pn": null
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-23T17:00:44+00:00"
   },
   "CPLE3": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 2970.1198,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 3436.827,
@@ -1167,12 +1194,15 @@
       "acoes_pn": 1.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-23T17:00:44+00:00"
   },
   "CPFE3": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 1152.2544,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 5905.499,
@@ -1253,12 +1283,15 @@
       "acoes_pn": null
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-23T17:00:44+00:00"
   },
   "ENGI4": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 2515.3314,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 1811.041,
@@ -1342,12 +1375,15 @@
       "acoes_pn": 1539093070.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-23T17:00:44+00:00"
   },
   "ENGI3": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 2515.3314,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 1811.041,
@@ -1431,12 +1467,15 @@
       "acoes_pn": 1539093070.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-23T17:00:44+00:00"
   },
   "ENGI11": {
    "fator": 5,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 2515.3314,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 1811.041,
@@ -1520,12 +1559,15 @@
       "acoes_pn": 1539093070.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-23T17:00:44+00:00"
   },
   "EGIE3": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 1416.3815,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 3935.787,
@@ -1609,7 +1651,8 @@
       "acoes_pn": null
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-23T17:00:44+00:00"
   },
   "EQTL3": {
    "fator": 1,
@@ -1632,7 +1675,7 @@
    "payout_media": 0.4974,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.3651,
-   "payout_12m_ate": "2026-12-23",
+   "payout_12m_ate": "2026-12-24",
    "pl_medio": 15.575,
    "detalhe": {
     "proventos_por_ano": {
@@ -1718,7 +1761,7 @@
    "payout_media": 0.4716,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.4882,
-   "payout_12m_ate": "2026-12-23",
+   "payout_12m_ate": "2026-12-24",
    "pl_medio": 5.491,
    "detalhe": {
     "proventos_por_ano": {
@@ -1804,7 +1847,7 @@
    "payout_media": 0.4716,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.4882,
-   "payout_12m_ate": "2026-12-23",
+   "payout_12m_ate": "2026-12-24",
    "pl_medio": 6.902,
    "detalhe": {
     "proventos_por_ano": {
@@ -1895,7 +1938,7 @@
    "payout_media": 0.5759,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.2189,
-   "payout_12m_ate": "2026-12-23",
+   "payout_12m_ate": "2026-12-24",
    "pl_medio": 7.601,
    "detalhe": {
     "proventos_por_ano": {
@@ -1986,7 +2029,7 @@
    "payout_media": 0.5759,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.2189,
-   "payout_12m_ate": "2026-12-23",
+   "payout_12m_ate": "2026-12-24",
    "pl_medio": 8.666,
    "detalhe": {
     "proventos_por_ano": {
@@ -2077,7 +2120,7 @@
    "payout_media": 0.5997,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.208,
-   "payout_12m_ate": "2026-12-23",
+   "payout_12m_ate": "2026-12-24",
    "pl_medio": 7.287,
    "detalhe": {
     "proventos_por_ano": {
@@ -2168,7 +2211,7 @@
    "payout_media": 0.5997,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.208,
-   "payout_12m_ate": "2026-12-23",
+   "payout_12m_ate": "2026-12-24",
    "pl_medio": 7.313,
    "detalhe": {
     "proventos_por_ano": {
@@ -2257,7 +2300,7 @@
    "payout_media": 0.4858,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.6066,
-   "payout_12m_ate": "2026-12-23",
+   "payout_12m_ate": "2026-12-24",
    "pl_medio": 9.387,
    "detalhe": {
     "proventos_por_ano": {
@@ -2348,7 +2391,7 @@
    "payout_media": 0.359,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.4422,
-   "payout_12m_ate": "2026-12-23",
+   "payout_12m_ate": "2026-12-24",
    "pl_medio": 10.643,
    "detalhe": {
     "proventos_por_ano": {
@@ -2437,7 +2480,7 @@
    "payout_media": 0.3079,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.3225,
-   "payout_12m_ate": "2026-12-23",
+   "payout_12m_ate": "2026-12-24",
    "pl_medio": 5.108,
    "detalhe": {
     "proventos_por_ano": {
@@ -2526,7 +2569,7 @@
    "payout_media": 0.3079,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.3225,
-   "payout_12m_ate": "2026-12-23",
+   "payout_12m_ate": "2026-12-24",
    "pl_medio": 5.056,
    "detalhe": {
     "proventos_por_ano": {
@@ -2615,7 +2658,7 @@
    "payout_media": 0.3079,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.3225,
-   "payout_12m_ate": "2026-12-23",
+   "payout_12m_ate": "2026-12-24",
    "pl_medio": 5.066,
    "detalhe": {
     "proventos_por_ano": {
@@ -2704,7 +2747,7 @@
    "payout_media": 0.6226,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.5758,
-   "payout_12m_ate": "2026-12-23",
+   "payout_12m_ate": "2026-12-24",
    "pl_medio": 8.68,
    "detalhe": {
     "proventos_por_ano": {
@@ -2793,7 +2836,7 @@
    "payout_media": 0.6226,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.5758,
-   "payout_12m_ate": "2026-12-23",
+   "payout_12m_ate": "2026-12-24",
    "pl_medio": 9.383,
    "detalhe": {
     "proventos_por_ano": {
@@ -2882,7 +2925,7 @@
    "payout_media": 0.6226,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.5758,
-   "payout_12m_ate": "2026-12-23",
+   "payout_12m_ate": "2026-12-24",
    "pl_medio": 9.018,
    "detalhe": {
     "proventos_por_ano": {
@@ -2973,7 +3016,7 @@
    "payout_media": 0.8597,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.54,
-   "payout_12m_ate": "2026-12-23",
+   "payout_12m_ate": "2026-12-24",
    "pl_medio": 15.17,
    "detalhe": {
     "proventos_por_ano": {
@@ -3059,7 +3102,7 @@
    "payout_media": 0.8038,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.4225,
-   "payout_12m_ate": "2026-12-23",
+   "payout_12m_ate": "2026-12-24",
    "pl_medio": 12.686,
    "detalhe": {
     "proventos_por_ano": {
@@ -3147,7 +3190,7 @@
    "payout_media": 0.7501,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.654,
-   "payout_12m_ate": "2026-12-23",
+   "payout_12m_ate": "2026-12-24",
    "pl_medio": 7.408,
    "detalhe": {
     "proventos_por_ano": {
@@ -3235,7 +3278,7 @@
    "payout_media": 0.7501,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.654,
-   "payout_12m_ate": "2026-12-23",
+   "payout_12m_ate": "2026-12-24",
    "pl_medio": 7.471,
    "detalhe": {
     "proventos_por_ano": {
@@ -3323,7 +3366,7 @@
    "payout_media": 0.7501,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.654,
-   "payout_12m_ate": "2026-12-23",
+   "payout_12m_ate": "2026-12-24",
    "pl_medio": 7.447,
    "detalhe": {
     "proventos_por_ano": {
@@ -3670,7 +3713,7 @@
    "payout_media": 1.0049,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.469,
-   "payout_12m_ate": "2026-12-23",
+   "payout_12m_ate": "2026-12-24",
    "pl_medio": 3.556,
    "detalhe": {
     "proventos_por_ano": {
@@ -3756,7 +3799,7 @@
    "payout_media": 1.0049,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 0.469,
-   "payout_12m_ate": "2026-12-23",
+   "payout_12m_ate": "2026-12-24",
    "pl_medio": 3.768,
    "detalhe": {
     "proventos_por_ano": {
@@ -3844,7 +3887,7 @@
    "payout_media": 0.8556,
    "payout_media_anos": "2020-2025 (média de 6 anos)",
    "payout_12m": 3.7796,
-   "payout_12m_ate": "2026-12-23",
+   "payout_12m_ate": "2026-12-24",
    "pl_medio": 8.177,
    "detalhe": {
     "proventos_por_ano": {
