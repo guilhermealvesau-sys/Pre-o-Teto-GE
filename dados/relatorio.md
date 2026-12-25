@@ -1,4 +1,4 @@
-# Coleta de 2026-12-24T16:45:52+00:00
+# Coleta de 2026-12-25T16:41:26+00:00
 
 ## Empresas na CVM
 
@@ -37,24 +37,24 @@
 
 | Papel | Ações (mi) | Lucro 12M (R$ mi) | Até | VPA | Payout | DY médio | Div. médio | % JCP | P/L médio | Avisos |
 |---|---|---|---|---|---|---|---|---|---|---|
-| ABCB4 | 266.96 | 1,036.7 | 2026-09 | 28.17 | 0.431 | 0.0745 | 1.442 | 1.00 | 5.38 | ações atualizadas pelo cadastro da B3: aumento de capital (subscrição de 2026-07-31) ainda fora do formulário da CVM de 2026-09-30; proventos da ON estimados pelos da PN (ON não negociada); mantidos os dados de 22/12/2026: falha na coleta da B3 ou da CVM |
-| ALUP11 | 988.88 | 1,030.7 | 2026-09 | 29.33 | 0.411 | 0.0434 | 1.170 | 0.00 | 8.30 | mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM |
-| BRSR6 | 408.97 | 1,360.9 | 2026-09 | 28.42 | 0.431 | 0.0838 | 1.001 | 0.91 | 5.50 | composição do capital informada em milhares (corrigida); 3 devolução(ões) de capital fora das médias; mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM |
-| BBSE3 | 1,941.25 | 9,188.3 | 2026-09 | 6.94 | 0.867 | 0.0865 | 2.692 | 0.00 | 8.34 | 1 devolução(ões) de capital fora das médias; mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM |
-| BBDC3 | 11,175.56 | 25,664.4 | 2026-09 | 16.86 | 0.591 | 0.0657 | 0.946 | 1.00 | 8.49 | ações atualizadas pelo cadastro da B3: aumento de capital (subscrição de 2026-09-04) ainda fora do formulário da CVM de 2026-09-30; mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM |
-| BBDC4 | 11,175.56 | 25,664.4 | 2026-09 | 16.86 | 0.591 | 0.0636 | 1.040 | 1.00 | 9.99 | ações atualizadas pelo cadastro da B3: aumento de capital (subscrição de 2026-09-04) ainda fora do formulário da CVM de 2026-09-30; mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM |
-| BBAS3 | 5,709.02 | 12,665.1 | 2026-09 | 31.75 | 0.388 | 0.0795 | 1.673 | 0.85 | 4.50 | mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM |
-| BPAC11 | 11,587.65 | 18,953.6 | 2026-09 | 21.14 | 0.301 | 0.0244 | 0.731 | 1.00 | 11.24 | mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM |
-| CXSE3 | 3,000.00 | 4,561.7 | 2026-09 | 4.67 | 0.861 | 0.0722 | 0.708 | 0.00 | 10.41 | composição do capital informada em milhares (corrigida); mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM |
-| CMIG4 | 2,860.68 | 5,515.3 | 2026-09 | 10.74 | 0.534 | 0.1097 | 1.088 | 0.60 | 6.04 | composição do capital informada em milhares (corrigida); mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM |
-| CMIG3 | 2,860.68 | 5,515.3 | 2026-09 | 10.74 | 0.534 | 0.0832 | 1.088 | 0.60 | 6.98 | composição do capital informada em milhares (corrigida); mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM |
-| CSMG3 | 379.18 | 1,268.0 | 2026-09 | 23.98 | 0.795 | 0.1033 | 2.011 | 0.62 | 6.95 | composição do capital informada em milhares (corrigida); mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM |
-| CPLE3 | 2,970.12 | 3,436.8 | 2026-09 | 8.36 | 0.432 | 0.0937 | 0.699 | 0.50 | 11.08 | mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM |
-| CPFE3 | 1,152.25 | 5,905.5 | 2026-09 | 20.75 | 0.587 | 0.0876 | 2.863 | 0.00 | 7.27 | mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM |
-| ENGI4 | 2,515.33 | 1,811.0 | 2026-09 | 7.94 | 0.537 | 0.0549 | 0.388 | 0.00 | 7.75 | mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM |
-| ENGI3 | 2,515.33 | 1,811.0 | 2026-09 | 7.94 | 0.537 | 0.0302 | 0.388 | 0.00 | 13.18 | mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM |
-| ENGI11 | 2,515.33 | 1,811.0 | 2026-09 | 39.70 | 0.537 | 0.0469 | 1.941 | 0.00 | 8.96 | mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM |
-| EGIE3 | 1,416.38 | 3,935.8 | 2026-09 | 15.05 | 0.594 | 0.0561 | 1.661 | 0.08 | 12.59 | mantidos os dados de 23/12/2026: falha na coleta da B3 ou da CVM |
+| ABCB4 | 266.96 | 1,036.7 | 2026-09 | 28.17 | 0.431 | 0.0745 | 1.442 | 1.00 | 5.38 | ações atualizadas pelo cadastro da B3: aumento de capital (subscrição de 2026-07-31) ainda fora do formulário da CVM de 2026-09-30; proventos da ON estimados pelos da PN (ON não negociada) |
+| ALUP11 | 988.88 | 1,030.7 | 2026-09 | 29.33 | 0.411 | 0.0434 | 1.170 | 0.00 | 8.30 |  |
+| BRSR6 | 408.97 | 1,360.9 | 2026-09 | 28.42 | 0.431 | 0.0838 | 1.001 | 0.91 | 5.50 | composição do capital informada em milhares (corrigida); 3 devolução(ões) de capital fora das médias |
+| BBSE3 | 1,941.25 | 9,188.3 | 2026-09 | 6.94 | 0.867 | 0.0865 | 2.692 | 0.00 | 8.34 | 1 devolução(ões) de capital fora das médias |
+| BBDC3 | 11,175.56 | 25,664.4 | 2026-09 | 16.86 | 0.591 | 0.0657 | 0.946 | 1.00 | 8.49 | ações atualizadas pelo cadastro da B3: aumento de capital (subscrição de 2026-09-04) ainda fora do formulário da CVM de 2026-09-30 |
+| BBDC4 | 11,175.56 | 25,664.4 | 2026-09 | 16.86 | 0.591 | 0.0636 | 1.040 | 1.00 | 9.99 | ações atualizadas pelo cadastro da B3: aumento de capital (subscrição de 2026-09-04) ainda fora do formulário da CVM de 2026-09-30 |
+| BBAS3 | 5,709.02 | 12,665.1 | 2026-09 | 31.75 | 0.388 | 0.0795 | 1.673 | 0.85 | 4.50 |  |
+| BPAC11 | 11,587.65 | 18,953.6 | 2026-09 | 21.14 | 0.301 | 0.0244 | 0.731 | 1.00 | 11.24 |  |
+| CXSE3 | 3,000.00 | 4,561.7 | 2026-09 | 4.67 | 0.861 | 0.0722 | 0.708 | 0.00 | 10.41 | composição do capital informada em milhares (corrigida) |
+| CMIG4 | 2,860.68 | 5,515.3 | 2026-09 | 10.74 | 0.534 | 0.1097 | 1.088 | 0.60 | 6.04 | composição do capital informada em milhares (corrigida) |
+| CMIG3 | 2,860.68 | 5,515.3 | 2026-09 | 10.74 | 0.534 | 0.0832 | 1.088 | 0.60 | 6.98 | composição do capital informada em milhares (corrigida) |
+| CSMG3 | 379.18 | 1,268.0 | 2026-09 | 23.98 | 0.795 | 0.1033 | 2.011 | 0.62 | 6.95 | composição do capital informada em milhares (corrigida) |
+| CPLE3 | 2,970.12 | 3,436.8 | 2026-09 | 8.36 | 0.432 | 0.0937 | 0.699 | 0.50 | 11.08 |  |
+| CPFE3 | 1,152.25 | 5,905.5 | 2026-09 | 20.75 | 0.587 | 0.0876 | 2.863 | 0.00 | 7.27 |  |
+| ENGI4 | 2,515.33 | 1,811.0 | 2026-09 | 7.94 | 0.537 | 0.0549 | 0.388 | 0.00 | 7.75 |  |
+| ENGI3 | 2,515.33 | 1,811.0 | 2026-09 | 7.94 | 0.537 | 0.0302 | 0.388 | 0.00 | 13.18 |  |
+| ENGI11 | 2,515.33 | 1,811.0 | 2026-09 | 39.70 | 0.537 | 0.0469 | 1.941 | 0.00 | 8.96 |  |
+| EGIE3 | 1,416.38 | 3,935.8 | 2026-09 | 15.05 | 0.594 | 0.0561 | 1.661 | 0.08 | 12.59 |  |
 | EQTL3 | 1,253.30 | 1,247.0 | 2026-09 | 21.46 | 0.200 | 0.0273 | 0.809 | 0.58 | 15.57 | 1 devolução(ões) de capital fora das médias |
 | ISAE4 | 703.33 | 2,946.2 | 2026-09 | 33.91 | 0.511 | 0.0828 | 1.980 | 1.00 | 5.49 |  |
 | ISAE3 | 703.33 | 2,946.2 | 2026-09 | 33.91 | 0.511 | 0.0657 | 1.980 | 1.00 | 6.90 |  |
