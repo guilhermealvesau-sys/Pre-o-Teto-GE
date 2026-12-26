@@ -18928,36 +18928,36 @@
    "tipo": "JCP",
    "valor": 0.11840131614,
    "data_com": "2025-12-23",
-   "pagamento": "2026-06-30",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "Anual/2025"
+   "referente": ""
   },
   {
    "classe": "ON",
    "tipo": "JCP",
    "valor": 0.11840131614,
    "data_com": "2025-12-23",
-   "pagamento": "2026-12-30",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "Anual/2025"
+   "referente": ""
   },
   {
    "classe": "PN",
    "tipo": "JCP",
    "valor": 0.11840131614,
    "data_com": "2025-12-23",
-   "pagamento": "2026-06-30",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "Anual/2025"
+   "referente": ""
   },
   {
    "classe": "PN",
    "tipo": "JCP",
    "valor": 0.11840131614,
    "data_com": "2025-12-23",
-   "pagamento": "2026-12-30",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "Anual/2025"
+   "referente": ""
   },
   {
    "classe": "ON",
@@ -48120,9 +48120,9 @@
    "tipo": "JCP",
    "valor": 2.64389299,
    "data_com": "2025-12-23",
-   "pagamento": "2026-04-30",
+   "pagamento": null,
    "ano_ref": 2025,
-   "referente": "Anual/2025"
+   "referente": ""
   },
   {
    "classe": "ON",
