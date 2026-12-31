@@ -1,4 +1,4 @@
-# Coleta de 2026-12-30T17:08:20+00:00
+# Coleta de 2026-12-31T17:21:43+00:00
 
 ## Empresas na CVM
 
