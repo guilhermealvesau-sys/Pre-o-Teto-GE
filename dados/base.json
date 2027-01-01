@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T17:21:43+00:00",
+ "gerado_em": "2027-01-01T18:19:13+00:00",
  "janela_anos": 6,
  "ativos": {
   "ABCB4": {
@@ -7,7 +7,8 @@
    "janela": "2020-2025",
    "avisos": [
     "ações atualizadas pelo cadastro da B3: aumento de capital (subscrição de 2027-02-04) ainda fora do formulário da CVM de 2026-09-30",
-    "proventos da ON estimados pelos da PN (ON não negociada)"
+    "proventos da ON estimados pelos da PN (ON não negociada)",
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
    ],
    "qtd_mi": 266.9558,
    "acoes_ref": "2026-09-30",
@@ -89,12 +90,15 @@
       "acoes_pn": 118201327.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "ALUP11": {
    "fator": 3,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 988.8806,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 1030.741,
@@ -178,14 +182,16 @@
       "acoes_pn": 317386323.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "BRSR6": {
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
     "composição do capital informada em milhares (corrigida)",
-    "3 devolução(ões) de capital fora das médias"
+    "3 devolução(ões) de capital fora das médias",
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
    ],
    "qtd_mi": 408.974,
    "acoes_ref": "2026-09-30",
@@ -267,13 +273,15 @@
       "acoes_pn": 203909000.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "BBSE3": {
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "1 devolução(ões) de capital fora das médias"
+    "1 devolução(ões) de capital fora das médias",
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
    ],
    "qtd_mi": 1941.2485,
    "acoes_ref": "2026-09-30",
@@ -355,13 +363,15 @@
       "acoes_pn": null
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "BBDC3": {
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "ações atualizadas pelo cadastro da B3: aumento de capital (subscrição de 2026-09-04) ainda fora do formulário da CVM de 2026-09-30"
+    "ações atualizadas pelo cadastro da B3: aumento de capital (subscrição de 2026-09-04) ainda fora do formulário da CVM de 2026-09-30",
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
    ],
    "qtd_mi": 11175.5648,
    "acoes_ref": "2026-09-30",
@@ -446,13 +456,15 @@
       "acoes_pn": 5280641247.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "BBDC4": {
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "ações atualizadas pelo cadastro da B3: aumento de capital (subscrição de 2026-09-04) ainda fora do formulário da CVM de 2026-09-30"
+    "ações atualizadas pelo cadastro da B3: aumento de capital (subscrição de 2026-09-04) ainda fora do formulário da CVM de 2026-09-30",
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
    ],
    "qtd_mi": 11175.5648,
    "acoes_ref": "2026-09-30",
@@ -537,12 +549,15 @@
       "acoes_pn": 5280641247.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "BBAS3": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 5709.0208,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 12665.055,
@@ -626,12 +641,15 @@
       "acoes_pn": null
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "BPAC11": {
    "fator": 3,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 11587.6547,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 18953.569,
@@ -715,13 +733,15 @@
       "acoes_pn": 4316310852.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "CXSE3": {
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "composição do capital informada em milhares (corrigida)"
+    "composição do capital informada em milhares (corrigida)",
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
    ],
    "qtd_mi": 3000.0,
    "acoes_ref": "2026-09-30",
@@ -803,13 +823,15 @@
       "acoes_pn": null
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "CMIG4": {
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "composição do capital informada em milhares (corrigida)"
+    "composição do capital informada em milhares (corrigida)",
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
    ],
    "qtd_mi": 2860.682,
    "acoes_ref": "2026-09-30",
@@ -894,13 +916,15 @@
       "acoes_pn": 1904080000.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "CMIG3": {
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "composição do capital informada em milhares (corrigida)"
+    "composição do capital informada em milhares (corrigida)",
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
    ],
    "qtd_mi": 2860.682,
    "acoes_ref": "2026-09-30",
@@ -985,13 +1009,15 @@
       "acoes_pn": 1904080000.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "CSMG3": {
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "composição do capital informada em milhares (corrigida)"
+    "composição do capital informada em milhares (corrigida)",
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
    ],
    "qtd_mi": 379.181,
    "acoes_ref": "2026-09-30",
@@ -1076,12 +1102,15 @@
       "acoes_pn": null
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "CPLE3": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 2970.1198,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 3436.827,
@@ -1165,12 +1194,15 @@
       "acoes_pn": 1.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "CPFE3": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 1152.2544,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 5905.499,
@@ -1251,12 +1283,15 @@
       "acoes_pn": null
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "ENGI4": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 2515.3314,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 1811.041,
@@ -1340,12 +1375,15 @@
       "acoes_pn": 1539093070.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "ENGI3": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 2515.3314,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 1811.041,
@@ -1429,12 +1467,15 @@
       "acoes_pn": 1539093070.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "ENGI11": {
    "fator": 5,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 2515.3314,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 1811.041,
@@ -1518,12 +1559,15 @@
       "acoes_pn": 1539093070.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "EGIE3": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 1416.3815,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 3935.787,
@@ -1607,13 +1651,15 @@
       "acoes_pn": null
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "EQTL3": {
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "1 devolução(ões) de capital fora das médias"
+    "1 devolução(ões) de capital fora das médias",
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
    ],
    "qtd_mi": 1253.302,
    "acoes_ref": "2026-09-30",
@@ -1695,12 +1741,15 @@
       "acoes_pn": null
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "ISAE4": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 703.3277,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 2946.198,
@@ -1781,12 +1830,15 @@
       "acoes_pn": 400945572.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "ISAE3": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 703.3277,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 2946.198,
@@ -1867,13 +1919,15 @@
       "acoes_pn": 400945572.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "ITUB3": {
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "composição do capital informada em milhares (corrigida)"
+    "composição do capital informada em milhares (corrigida)",
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
    ],
    "qtd_mi": 11022.026,
    "acoes_ref": "2026-09-30",
@@ -1958,13 +2012,15 @@
       "acoes_pn": 5408781000.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "ITUB4": {
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "composição do capital informada em milhares (corrigida)"
+    "composição do capital informada em milhares (corrigida)",
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
    ],
    "qtd_mi": 11022.026,
    "acoes_ref": "2026-09-30",
@@ -2049,13 +2105,15 @@
       "acoes_pn": 5408781000.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "ITSA4": {
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "composição do capital informada em milhares (corrigida)"
+    "composição do capital informada em milhares (corrigida)",
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
    ],
    "qtd_mi": 11207.35,
    "acoes_ref": "2026-09-30",
@@ -2140,13 +2198,15 @@
       "acoes_pn": 7357713000.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "ITSA3": {
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "composição do capital informada em milhares (corrigida)"
+    "composição do capital informada em milhares (corrigida)",
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
    ],
    "qtd_mi": 11207.35,
    "acoes_ref": "2026-09-30",
@@ -2231,12 +2291,15 @@
       "acoes_pn": 7357713000.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "PSSA3": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 634.2183,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 3691.122,
@@ -2320,12 +2383,15 @@
       "acoes_pn": null
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "SBSP3": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 3506.718,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 7265.443,
@@ -2410,12 +2476,15 @@
       "acoes_pn": 1.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "SAPR4": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 1511.2055,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 511.382,
@@ -2499,12 +2568,15 @@
       "acoes_pn": 1007470260.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "SAPR3": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 1511.2055,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 511.382,
@@ -2588,12 +2660,15 @@
       "acoes_pn": 1007470260.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "SAPR11": {
    "fator": 5,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 1511.2055,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 511.382,
@@ -2677,14 +2752,16 @@
       "acoes_pn": 1007470260.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "SANB3": {
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
     "composição do capital informada em milhares (corrigida)",
-    "2 devolução(ões) de capital fora das médias"
+    "2 devolução(ões) de capital fora das médias",
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
    ],
    "qtd_mi": 7487.693,
    "acoes_ref": "2026-09-30",
@@ -2766,14 +2843,16 @@
       "acoes_pn": 3666171000.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "SANB4": {
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
     "composição do capital informada em milhares (corrigida)",
-    "2 devolução(ões) de capital fora das médias"
+    "2 devolução(ões) de capital fora das médias",
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
    ],
    "qtd_mi": 7487.693,
    "acoes_ref": "2026-09-30",
@@ -2855,14 +2934,16 @@
       "acoes_pn": 3666171000.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "SANB11": {
    "fator": 2,
    "janela": "2020-2025",
    "avisos": [
     "composição do capital informada em milhares (corrigida)",
-    "2 devolução(ões) de capital fora das médias"
+    "2 devolução(ões) de capital fora das médias",
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
    ],
    "qtd_mi": 7487.693,
    "acoes_ref": "2026-09-30",
@@ -2944,13 +3025,15 @@
       "acoes_pn": 3666171000.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "VIVT3": {
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "3 devolução(ões) de capital fora das médias"
+    "3 devolução(ões) de capital fora das médias",
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
    ],
    "qtd_mi": 3195.6064,
    "acoes_ref": "2026-09-30",
@@ -3035,12 +3118,15 @@
       "acoes_pn": null
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "TIMS3": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 2376.7747,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 4108.679,
@@ -3121,13 +3207,15 @@
       "acoes_pn": null
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "TAEE3": {
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "composição do capital informada em milhares (corrigida)"
+    "composição do capital informada em milhares (corrigida)",
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
    ],
    "qtd_mi": 1033.497,
    "acoes_ref": "2026-09-30",
@@ -3209,13 +3297,15 @@
       "acoes_pn": 442783000.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "TAEE4": {
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "composição do capital informada em milhares (corrigida)"
+    "composição do capital informada em milhares (corrigida)",
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
    ],
    "qtd_mi": 1033.497,
    "acoes_ref": "2026-09-30",
@@ -3297,13 +3387,15 @@
       "acoes_pn": 442783000.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "TAEE11": {
    "fator": 3,
    "janela": "2020-2025",
    "avisos": [
-    "composição do capital informada em milhares (corrigida)"
+    "composição do capital informada em milhares (corrigida)",
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
    ],
    "qtd_mi": 1033.497,
    "acoes_ref": "2026-09-30",
@@ -3385,12 +3477,15 @@
       "acoes_pn": 442783000.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "KLBN4": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 6116.6768,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 69.421,
@@ -3472,12 +3567,15 @@
       "acoes_pn": 3843835480.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "KLBN11": {
    "fator": 5,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 6116.6768,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 69.421,
@@ -3559,12 +3657,15 @@
       "acoes_pn": 3843835480.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "KLBN3": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 6116.6768,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 69.421,
@@ -3646,12 +3747,15 @@
       "acoes_pn": 3843835480.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "PETR4": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 12888.7328,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 140421.0,
@@ -3732,12 +3836,15 @@
       "acoes_pn": 5446501379.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "PETR3": {
    "fator": 1,
    "janela": "2020-2025",
-   "avisos": [],
+   "avisos": [
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
+   ],
    "qtd_mi": 12888.7328,
    "acoes_ref": "2026-09-30",
    "lucro12m_mi": 140421.0,
@@ -3818,13 +3925,15 @@
       "acoes_pn": 5446501379.0
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   },
   "VALE3": {
    "fator": 1,
    "janela": "2020-2025",
    "avisos": [
-    "composição do capital informada em milhares (corrigida)"
+    "composição do capital informada em milhares (corrigida)",
+    "mantidos os dados de 31/12/2026: falha na coleta da B3 ou da CVM"
    ],
    "qtd_mi": 4072.366,
    "acoes_ref": "2026-09-30",
@@ -3906,7 +4015,8 @@
       "acoes_pn": null
      }
     }
-   }
+   },
+   "mantido_de": "2026-12-31T17:21:43+00:00"
   }
  },
  "sites": {
