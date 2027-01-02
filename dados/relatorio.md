@@ -1,4 +1,4 @@
-# Coleta de 2027-01-01T18:19:13+00:00
+# Coleta de 2027-01-02T17:06:41+00:00
 
 ## Empresas na CVM
 

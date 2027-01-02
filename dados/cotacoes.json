@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T18:19:15+00:00",
+ "gerado_em": "2027-01-02T17:06:42+00:00",
  "fonte": "B3 – COTAHIST (arquivo diário)",
  "ref": "2026-12-30",
  "cotacoes": {
@@ -180,12 +180,26 @@
    "var": -0.003074
   }
  },
- "avisos": [
-  "Selic/IPCA indisponíveis: falha em https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/1?formato=json: Expecting value: line 1 column 1 (char 0)"
- ],
+ "avisos": [],
  "ptax": {
   "valor": 5.6768,
   "data": "2026-12-31",
   "fonte": "Banco Central – PTAX venda"
+ },
+ "macro": {
+  "selic": {
+   "valor": 13.75,
+   "data": "2027-01-02",
+   "descricao": "Meta Selic definida pelo Copom (% a.a.)",
+   "serie": 432,
+   "vigente_desde": "2026-09-17"
+  },
+  "ipca12m": {
+   "valor": 4.82,
+   "data": "2026-11-01",
+   "descricao": "IPCA acumulado em 12 meses (%)",
+   "serie": 13522
+  },
+  "fonte": "Banco Central – SGS"
  }
 }
